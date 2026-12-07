@@ -1,0 +1,16 @@
+import type { Bank } from "@/lib/types";
+
+// Colours are used only to tint the illustrative card art. No bank logos are reproduced.
+export const banks: Bank[] = [
+  { slug: "hdfc", name: "HDFC Bank", type: "Private bank", website: "https://www.hdfc.bank.in/credit-cards", color: "#1c3f94" },
+  { slug: "sbi-card", name: "SBI Card", type: "Card issuer", website: "https://www.sbicard.com/en/personal/credit-cards.html", color: "#1d6fb8" },
+  { slug: "axis", name: "Axis Bank", type: "Private bank", website: "https://www.axis.bank.in/cards/credit-card", color: "#8a1538" },
+  { slug: "icici", name: "ICICI Bank", type: "Private bank", website: "https://www.icici.bank.in/personal-banking/cards/credit-card", color: "#b5461b" },
+  { slug: "idfc-first", name: "IDFC FIRST Bank", type: "Private bank", website: "https://www.idfcfirst.bank.in/credit-card", color: "#9c1c26" },
+  { slug: "amex", name: "American Express India", type: "Card issuer", website: "https://www.americanexpress.com/in/credit-cards/", color: "#2671b9" },
+  { slug: "hsbc", name: "HSBC India", type: "Foreign bank", website: "https://www.hsbc.co.in/credit-cards/", color: "#a8000b" },
+  { slug: "federal", name: "Federal Bank", type: "Private bank", website: "https://www.federal.bank.in", color: "#1b4d8f" },
+  { slug: "indian-bank", name: "Indian Bank", type: "Public sector bank", website: "https://www.indianbank.in", color: "#1f5aa6" },
+];
+
+export const bankBySlug = (slug: string) => banks.find((b) => b.slug === slug);

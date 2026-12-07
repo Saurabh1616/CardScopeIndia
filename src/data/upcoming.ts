@@ -1,0 +1,47 @@
+import type { UpcomingCard } from "@/lib/types";
+
+// Rumours are never shown as confirmed. Status reflects the strongest source we found.
+export const upcomingCards: UpcomingCard[] = [
+  {
+    slug: "air-india-sbi-card-2026",
+    name: "Air India SBI Card (new Visa co-brand)",
+    bankSlug: "sbi-card",
+    partner: "Air India (Maharaja Club)",
+    status: "Officially announced",
+    announced: "2026-10-28",
+    expectedLaunch: "Launch date not announced",
+    confirmedFeatures: ["Co-branded with Air India on the Visa network", "Aimed at Maharaja Club members — travel and lifestyle benefits"],
+    expectedFeatures: ["Maharaja Points earning on everyday and travel spends (structure not disclosed)"],
+    sourceTitle: "CardInsider — Air India and SBI Card to launch new co-branded card",
+    sourceUrl: "https://cardinsider.com/blog/air-india-sbi-card-launches-new-co-branded-credit-card",
+    sourceTier: 3,
+    lastVerified: "2026-12-08",
+  },
+  {
+    slug: "indian-bank-premium-card",
+    name: "Indian Bank premium credit card",
+    bankSlug: "indian-bank",
+    status: "Reported",
+    announced: "2026-10-21",
+    expectedLaunch: "Launch date not announced (MD's stated target: Q3 FY27, Oct–Dec 2026)",
+    confirmedFeatures: [],
+    expectedFeatures: ["Premium-segment positioning", "Product design still being revised"],
+    sourceTitle: "LoansJagat — Indian Bank premium credit card launch target",
+    sourceUrl: "https://www.loansjagat.com/news/indian-bank-premium-credit-card-launch-q3-fy27",
+    sourceTier: 3,
+    lastVerified: "2026-12-08",
+  },
+  {
+    slug: "hdfc-infinia-bharat",
+    name: "HDFC Infinia Bharat (RuPay variant)",
+    bankSlug: "hdfc",
+    status: "Rumored",
+    expectedLaunch: "Launch date not announced",
+    confirmedFeatures: [],
+    expectedFeatures: ["Speculated RuPay variant of Infinia, seen on add-on card forms"],
+    sourceTitle: "CardInsider — HDFC set to launch 'Infinia Bharat' (speculative)",
+    sourceUrl: "https://cardinsider.com/blog/hdfc-set-launch-infinia-bharat-rupay-variant-flagship-credit-card/",
+    sourceTier: 3,
+    lastVerified: "2026-12-08",
+  },
+];
