@@ -10,6 +10,8 @@ export const banks: Bank[] = [
   { slug: "amex", name: "American Express India", type: "Card issuer", website: "https://www.americanexpress.com/in/credit-cards/", color: "#2671b9" },
   { slug: "hsbc", name: "HSBC India", type: "Foreign bank", website: "https://www.hsbc.co.in/credit-cards/", color: "#a8000b" },
   { slug: "federal", name: "Federal Bank", type: "Private bank", website: "https://www.federal.bank.in", color: "#1b4d8f" },
+  { slug: "au", name: "AU Small Finance Bank", type: "Small finance bank", website: "https://www.au.bank.in/personal-banking/credit-cards", color: "#6a2c8c" },
+  { slug: "indusind", name: "IndusInd Bank", type: "Private bank", website: "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html", color: "#7a1f2b" },
   { slug: "indian-bank", name: "Indian Bank", type: "Public sector bank", website: "https://www.indianbank.in", color: "#1f5aa6" },
 ];
 

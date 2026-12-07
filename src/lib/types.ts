@@ -115,6 +115,8 @@ export interface CreditCard {
   tier: Tier;
   status: "active" | "invite-only" | "discontinued" | "not-accepting";
   officialUrl: string;
+  /** Official card image you have rights to use, e.g. "/cards/<slug>.png" or an issuer media-kit URL */
+  image?: string;
   summary: string;
   keyBenefits: string[];
   bestFor: string[];

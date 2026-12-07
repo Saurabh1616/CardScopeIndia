@@ -1,4 +1,5 @@
 import type { CreditCard, Source } from "@/lib/types";
+import { catalogCards } from "./catalog";
 
 /*
  * Seed dataset — researched 8 Dec 2026.
@@ -20,7 +21,7 @@ const s = (id: string, title: string, url: string, tier: Source["tier"], fields:
   published,
 });
 
-export const cards: CreditCard[] = [
+const researched: CreditCard[] = [
   // ───────────────────────────── HDFC ─────────────────────────────
   {
     slug: "hdfc-millennia",
@@ -1066,7 +1067,7 @@ export const cards: CreditCard[] = [
       { spend: 700000, period: "year", value: 29000, label: "₹20,000 Taj voucher + 22,500 MR at ₹7 lakh (≈₹9,000 at ₹0.40)", verification: "estimate" },
     ],
     welcome: "10,000 MR on spending ₹15,000 within 90 days.",
-    lounge: { domesticPerYear: null, internationalPerYear: null, condition: "Complimentary domestic lounge access listed by Amex; count not verified.", verification: "verified" },
+    lounge: { domesticPerYear: 8, internationalPerYear: null, condition: "8 complimentary domestic lounge visits per year (Amex listing).", verification: "verified" },
     otherBenefits: ["Taj, SeleQtions and Vivanta privileges", "Golf access (per Amex listing)"],
     drawbacks: ["Taj voucher threshold raised from ₹4 lakh to ₹7 lakh (Mar 2026)", "Amex acceptance gaps"],
     changes: [
@@ -1078,7 +1079,7 @@ export const cards: CreditCard[] = [
       s("amex-pt-list", "American Express India — card comparison", "https://www.americanexpress.com/in/credit-cards/", 1, ["₹7 lakh benefit", "lounge"]),
     ],
     lastVerified: ACCESSED,
-    notVerified: ["Base earn rate", "Forex markup", "Lounge count", "Current income criterion"],
+    notVerified: ["Base earn rate", "Forex markup", "Current income criterion"],
   },
 
   // ───────────────────────────── HSBC ─────────────────────────────
@@ -1289,5 +1290,7 @@ export const cards: CreditCard[] = [
     notVerified: ["Base earn rate", "Point value", "Income eligibility", "Lounge"],
   },
 ];
+
+export const cards: CreditCard[] = [...researched, ...catalogCards];
 
 export const cardBySlug = (slug: string) => cards.find((c) => c.slug === slug);
