@@ -12,6 +12,8 @@ export const banks: Bank[] = [
   { slug: "federal", name: "Federal Bank", type: "Private bank", website: "https://www.federal.bank.in", color: "#1b4d8f" },
   { slug: "au", name: "AU Small Finance Bank", type: "Small finance bank", website: "https://www.au.bank.in/personal-banking/credit-cards", color: "#6a2c8c" },
   { slug: "indusind", name: "IndusInd Bank", type: "Private bank", website: "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html", color: "#7a1f2b" },
+  { slug: "kotak", name: "Kotak Mahindra Bank", type: "Private bank", website: "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html", color: "#d6232a" },
+  { slug: "rbl", name: "RBL Bank", type: "Private bank", website: "https://www.rbl.bank.in/personal-banking/cards/credit-cards", color: "#21409a" },
   { slug: "indian-bank", name: "Indian Bank", type: "Public sector bank", website: "https://www.indianbank.in", color: "#1f5aa6" },
 ];
 

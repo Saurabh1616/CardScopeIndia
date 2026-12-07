@@ -1,21 +1,15 @@
 import { bankBySlug } from "@/data/banks";
 import type { CreditCard } from "@/lib/types";
 import clsx from "clsx";
-import Image from "next/image";
+import { CardImage } from "./CardImage";
 
 /** Illustrative card — not a depiction of the issued card. No logos or bank artwork are reproduced. */
-export function CardArt({ card, size = "md", className }: { card: CreditCard; size?: "sm" | "md" | "lg"; className?: string }) {
+function Illustration({ card, size = "md", className }: { card: CreditCard; size?: "sm" | "md" | "lg"; className?: string }) {
   const bank = bankBySlug(card.bankSlug);
   const color = bank?.color ?? "#334";
   const dark = card.tier === "super-premium" || card.tier === "premium";
   const short = card.name.replace(/Credit Card|Bank|\(.*?\)/g, "").replace(bank?.name ?? "", "").trim();
   const w = size === "sm" ? "w-28" : size === "lg" ? "w-full max-w-sm" : "w-full";
-  if (card.image)
-    return (
-      <div className={clsx("relative aspect-[1.586] overflow-hidden rounded-xl", w, className)}>
-        <Image src={card.image} alt={`${card.name} card`} fill sizes="(max-width: 640px) 90vw, 360px" className="object-contain" />
-      </div>
-    );
   return (
     <div
       role="img"
@@ -39,4 +33,12 @@ export function CardArt({ card, size = "md", className }: { card: CreditCard; si
       {size !== "sm" && <div className="absolute right-3 top-3 rounded bg-black/30 px-1.5 py-0.5 text-[9px] text-white/80">Illustration</div>}
     </div>
   );
+}
+
+export function CardArt(props: { card: CreditCard; size?: "sm" | "md" | "lg"; className?: string }) {
+  const { card, size = "md", className } = props;
+  const art = <Illustration {...props} />;
+  if (!card.image) return art;
+  const w = size === "sm" ? "w-28" : size === "lg" ? "w-full max-w-sm" : "w-full";
+  return <CardImage src={card.image} alt={`${card.name} — official card image`} credit={bankBySlug(card.bankSlug)?.name} showCredit={size !== "sm"} fallback={art} className={clsx(w, className)} />;
 }

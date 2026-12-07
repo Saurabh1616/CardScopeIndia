@@ -1,5 +1,7 @@
 import type { CreditCard, Source } from "@/lib/types";
 import { catalogCards } from "./catalog";
+import { catalogCards2 } from "./catalog2";
+import cardImages from "../../scripts/card-images.json";
 
 /*
  * Seed dataset — researched 8 Dec 2026.
@@ -1291,6 +1293,8 @@ const researched: CreditCard[] = [
   },
 ];
 
-export const cards: CreditCard[] = [...researched, ...catalogCards];
+/** Official card images, hot-linked from each issuer's own website (see scripts/card-images.json). */
+const images = cardImages as Record<string, string>;
+export const cards: CreditCard[] = [...researched, ...catalogCards, ...catalogCards2].map((c) => (images[c.slug] ? { ...c, image: images[c.slug] } : c));
 
 export const cardBySlug = (slug: string) => cards.find((c) => c.slug === slug);

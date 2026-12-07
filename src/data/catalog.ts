@@ -8,9 +8,9 @@ import type { CardCategory, CardChange, CreditCard, Lounge, Milestone, Network, 
  */
 
 const D = "2026-12-08";
-type Src = [id: string, title: string, url: string, fields: string[], tier?: 1 | 2 | 3];
+export type Src = [id: string, title: string, url: string, fields: string[], tier?: 1 | 2 | 3];
 
-const SRC = {
+export const SRC = {
   hdfcMitc: ["hdfc-mitc", "HDFC Bank — MITC (updated 26 Nov 2026)", "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf", ["fees", "waiver"]],
   hdfcCo: ["hdfc-co-mitc", "HDFC Bank — Co-branded cards MITC (08 May 2026)", "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/co-branded-most-important-terms-and-conditions-for-credit-cards.pdf", ["fees", "waiver"]],
   hdfcFw: ["hdfc-fee-waiver", "HDFC Bank — Fee waiver conditions (Dec 2026)", "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition", ["fees", "waiver", "activation offer"]],
@@ -62,7 +62,7 @@ interface Lite {
   drawbacks?: string[];
 }
 
-function lite(c: Lite): CreditCard {
+export function lite(c: Lite): CreditCard {
   const hasRules = !!c.rules && Object.keys(c.rules).length > 0;
   const notVerified = [
     !hasRules && "Category reward rates",
@@ -223,3 +223,13 @@ export const catalogCards: CreditCard[] = [
     lite({ slug, name, bank: "axis", cats: [slug.includes("indigo") ? "travel" : slug.includes("indianoil") ? "fuel" : tier === "entry" ? "entry-level" : tier === "premium" ? "premium" : "rewards", ...(slug.includes("indigo") || slug.includes("indianoil") ? (["co-branded"] as CardCategory[]) : [])], tier, url: "https://www.axis.bank.in/cards/credit-card", summary: "Listed on Axis Bank's credit card page. Fees and benefits not yet verified.", benefits: [], sources: [SRC.axisList] }),
   ),
 ];
+
+// Axis listing badges these cards "Lifetime free" (Dec 2026). Shown as such, with a note to confirm in the MITC.
+for (const c of catalogCards) {
+  if (["axis-privilege", "axis-my-zone", "axis-neo"].includes(c.slug)) {
+    c.fees = { ...c.fees, joining: 0, annual: 0, lifetimeFree: true, waiverNote: "Axis listing shows a 'Lifetime free' badge — may be a current offer; confirm in the MITC." };
+    c.categories = [...c.categories, "lifetime-free"];
+    c.notVerified = c.notVerified.filter((f) => f !== "Annual fee");
+    c.conflicts = [{ field: "Annual fee", detail: "Listing badge says lifetime free; the card's fee schedule was not reviewed." }];
+  }
+}
