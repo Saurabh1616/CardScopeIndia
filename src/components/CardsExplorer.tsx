@@ -1,12 +1,13 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
+import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import type { Bank, CreditCard } from "@/lib/types";
 import { CardTile } from "./CardTile";
 import { calculate, headlineRates } from "@/lib/rewards";
 import { PROFILES } from "@/lib/spend";
-import { X } from "lucide-react";
+import { Scale, X } from "lucide-react";
 
 const CATEGORY_OPTIONS = ["cashback", "rewards", "travel", "shopping", "fuel", "lifetime-free", "premium", "super-premium", "co-branded", "entry-level", "lounge", "forex", "dining", "utility", "upi"];
 
@@ -59,6 +60,10 @@ export function CardsExplorer({ cards, banks }: { cards: CreditCard[]; banks: Ba
     return list;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [params, cards, net]);
+
+  const [picked, setPicked] = useState<string[]>([]);
+  const toggle = (slug: string) =>
+    setPicked((p) => (p.includes(slug) ? p.filter((s) => s !== slug) : p.length >= 4 ? p : [...p, slug]));
 
   const active = ["q", "bank", "network", "category", "fee", "tier", "lounge", "forex", "upi"].filter((k) => params.get(k));
 
@@ -133,7 +138,42 @@ export function CardsExplorer({ cards, banks }: { cards: CreditCard[]; banks: Ba
           <p className="rounded-xl border border-dashed border-line p-10 text-center text-muted">No cards match these filters.</p>
         ) : (
           <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((c) => <CardTile key={c.slug} card={c} />)}
+            {filtered.map((c) => {
+              const on = picked.includes(c.slug);
+              const full = picked.length >= 4 && !on;
+              return (
+                <div key={c.slug} className={`relative rounded-xl ${on ? "ring-2 ring-accent" : ""}`}>
+                  <CardTile card={c} />
+                  <label
+                    className={`absolute right-3 top-3 z-10 flex cursor-pointer items-center gap-1.5 rounded-md border px-2 py-1 text-xs shadow-sm backdrop-blur ${on ? "border-accent bg-accent text-bg" : "border-line bg-surface/90"} ${full ? "cursor-not-allowed opacity-50" : ""}`}
+                    title={full ? "You can compare up to 4 cards" : "Add to compare"}
+                  >
+                    <input type="checkbox" checked={on} disabled={full} onChange={() => toggle(c.slug)} className="h-3.5 w-3.5 accent-[var(--accent)]" aria-label={`Compare ${c.name}`} />
+                    Compare
+                  </label>
+                </div>
+              );
+            })}
+          </div>
+        )}
+        {picked.length > 0 && (
+          <div className="sticky bottom-4 z-30 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line bg-surface/95 p-3 shadow-lg backdrop-blur">
+            <div className="flex flex-wrap items-center gap-2 text-sm">
+              <span className="text-muted">{picked.length}/4 selected:</span>
+              {picked.map((s) => (
+                <button key={s} onClick={() => toggle(s)} className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-xs hover:border-muted">
+                  {cards.find((c) => c.slug === s)?.name} <X size={12} />
+                </button>
+              ))}
+            </div>
+            <div className="flex items-center gap-2">
+              <button onClick={() => setPicked([])} className="text-sm text-muted hover:text-ink">Clear</button>
+              {picked.length >= 2 ? (
+                <Link href={`/compare?cards=${picked.join(",")}`} className="inline-flex items-center gap-1.5 rounded-lg bg-ink px-4 py-2 text-sm font-medium text-bg"><Scale size={15} /> Compare {picked.length} cards</Link>
+              ) : (
+                <span className="text-sm text-muted">Pick at least 2</span>
+              )}
+            </div>
           </div>
         )}
         <p className="mt-6 text-xs text-muted">“Best net value” uses the Everyday ₹40,000/month profile on the methodology page. Cards with too little verified reward data sort last.</p>

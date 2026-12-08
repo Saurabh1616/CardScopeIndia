@@ -2,6 +2,7 @@ import type { CreditCard, Source } from "@/lib/types";
 import { catalogCards } from "./catalog";
 import { catalogCards2 } from "./catalog2";
 import { catalogCards3, superMoneyPatch } from "./catalog3";
+import { applyUpdates } from "./updates";
 import cardImages from "../../scripts/card-images.json";
 
 /*
@@ -1296,7 +1297,7 @@ const researched: CreditCard[] = [
 
 /** Official card images, hot-linked from each issuer's own website (see scripts/card-images.json). */
 const images = cardImages as Record<string, string>;
-export const cards: CreditCard[] = [...researched, ...catalogCards, ...catalogCards2, ...catalogCards3].map((c) =>
+export const cards: CreditCard[] = applyUpdates([...researched, ...catalogCards, ...catalogCards2, ...catalogCards3]).map((c) =>
   c.slug === "axis-supermoney-rupay"
     ? {
         ...c,
