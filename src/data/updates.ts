@@ -1,5 +1,6 @@
 import type { CardCategory, CardChange, CreditCard, Source } from "@/lib/types";
 import { lite } from "./catalog";
+import { newCards2, patches2 } from "./updates2";
 
 /*
  * Verification pass 1 (8 Dec 2026) — fields filled from CardAdvisor (Tier 3, reputable comparison site).
@@ -187,5 +188,6 @@ export const newCards: CreditCard[] = [
 ];
 
 export function applyUpdates(cards: CreditCard[]): CreditCard[] {
-  return [...cards.map((c) => (patches[c.slug] ? patches[c.slug](c) : c)), ...newCards];
+  const p1 = cards.map((c) => (patches[c.slug] ? patches[c.slug](c) : c));
+  return [...p1.map((c) => (patches2[c.slug] ? patches2[c.slug](c) : c)), ...newCards, ...newCards2];
 }

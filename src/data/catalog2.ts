@@ -95,7 +95,7 @@ export const catalogCards2: CreditCard[] = [
     ["au-tejas", "AU Tejas Credit Card", "mid", ["cashback", "rewards"], "5 RP on AU Rewardz, up to 10% cashback on chosen categories."],
     ["au-prathama", "AU Prathama Credit Card", "entry", ["entry-level"], "Up to 2 RP on contactless spends, 1% fuel surcharge waiver."],
     ["au-instapay", "AU InstaPay RuPay Credit Card", "entry", ["upi", "lifetime-free"], "RuPay card for UPI and QR payments (lifetime free per AU listing)."],
-    ["au-nomo", "AU NOMO FD Credit Card", "entry", ["entry-level"], "FD-backed card; ₹199 one-time fee per AU listing."],
+    ["au-nomo", "AU NOMO FD Credit Card", "entry", ["entry-level"], "NRI-only, FD-backed travel card."],
     ["au-xcite", "AU SwipeUp Xcite Credit Card", "entry", ["lifetime-free", "entry-level"], "Lifetime free per AU listing."],
     ["au-xcite-ace", "AU Xcite Ace Credit Card", "entry", ["cashback"], "Cashback-focused Xcite variant."],
     ["au-xcite-ultra", "AU Xcite Ultra Credit Card", "mid", ["rewards"], "Premium Xcite variant."],
