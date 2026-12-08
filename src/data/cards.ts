@@ -1,6 +1,7 @@
 import type { CreditCard, Source } from "@/lib/types";
 import { catalogCards } from "./catalog";
 import { catalogCards2 } from "./catalog2";
+import { catalogCards3, superMoneyPatch } from "./catalog3";
 import cardImages from "../../scripts/card-images.json";
 
 /*
@@ -1295,6 +1296,19 @@ const researched: CreditCard[] = [
 
 /** Official card images, hot-linked from each issuer's own website (see scripts/card-images.json). */
 const images = cardImages as Record<string, string>;
-export const cards: CreditCard[] = [...researched, ...catalogCards, ...catalogCards2].map((c) => (images[c.slug] ? { ...c, image: images[c.slug] } : c));
+export const cards: CreditCard[] = [...researched, ...catalogCards, ...catalogCards2, ...catalogCards3].map((c) =>
+  c.slug === "axis-supermoney-rupay"
+    ? {
+        ...c,
+        ...superMoneyPatch,
+        networks: ["RuPay" as const],
+        fees: { ...c.fees, joining: 0, annual: 0, lifetimeFree: true },
+        categories: [...c.categories, "lifetime-free" as const, "cashback" as const],
+        rewards: { ...c.rewards, currency: "Cashback", pointValue: 1, pointValueBasis: "Direct cashback.", rules: { upi: { rate: 3, label: "3% on UPI", capGroup: "upi", verification: "reported" as const } }, capGroups: { upi: { monthlyCap: 500, label: "UPI cashback: ₹500 / billing cycle" } } },
+        sources: [...c.sources, { id: "sm-kiwi", title: "Kiwi blog — Best UPI credit cards 2026 (super.money details)", url: "https://gokiwi.in/blog/best-upi-credit-cards-in-india-compare-cashback-rewards-fees", tier: 3 as const, accessed: "2026-12-08", fields: ["UPI cashback", "cap", "fees"] }],
+        notVerified: c.notVerified.filter((f) => f !== "Annual fee" && f !== "Category reward rates"),
+      }
+    : c,
+).map((c) => (images[c.slug] ? { ...c, image: images[c.slug] } : c));
 
 export const cardBySlug = (slug: string) => cards.find((c) => c.slug === slug);

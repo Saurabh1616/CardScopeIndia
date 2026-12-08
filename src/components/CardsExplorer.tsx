@@ -69,7 +69,7 @@ export function CardsExplorer({ cards, banks }: { cards: CreditCard[]; banks: Ba
         <Field label="Bank">
           <select value={get("bank")} onChange={(e) => set("bank", e.target.value)} className={`${select} w-full`}>
             <option value="">All banks</option>
-            {banks.filter((b) => cards.some((c) => c.bankSlug === b.slug)).map((b) => <option key={b.slug} value={b.slug}>{b.name}</option>)}
+            {[...banks].sort((a, b) => a.name.localeCompare(b.name)).filter((b) => cards.some((c) => c.bankSlug === b.slug)).map((b) => <option key={b.slug} value={b.slug}>{b.name}</option>)}
           </select>
         </Field>
         <Field label="Category">

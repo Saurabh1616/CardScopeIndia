@@ -14,6 +14,9 @@ export const banks: Bank[] = [
   { slug: "indusind", name: "IndusInd Bank", type: "Private bank", website: "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html", color: "#7a1f2b" },
   { slug: "kotak", name: "Kotak Mahindra Bank", type: "Private bank", website: "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html", color: "#d6232a" },
   { slug: "rbl", name: "RBL Bank", type: "Private bank", website: "https://www.rbl.bank.in/personal-banking/cards/credit-cards", color: "#21409a" },
+  { slug: "yes", name: "YES Bank", type: "Private bank", website: "https://www.yesbank.in", color: "#0b3c8c" },
+  { slug: "slice", name: "slice Small Finance Bank", type: "Small finance bank", website: "https://www.prnewswire.com/in/news-releases/slice-launches-flagship-credit-card-and-indias-first-upi-powered-bank-branch-302495390.html", color: "#5b2bd6" },
+  { slug: "csb", name: "CSB Bank", type: "Private bank", website: "https://www.csb.co.in", color: "#c8102e" },
   { slug: "indian-bank", name: "Indian Bank", type: "Public sector bank", website: "https://www.indianbank.in", color: "#1f5aa6" },
 ];
 

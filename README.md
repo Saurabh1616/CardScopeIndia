@@ -10,8 +10,8 @@ An independent Indian credit card research and comparison platform: sourced card
 
 | Area | Status |
 |---|---|
-| 164 cards: 20 fully researched (category rates, caps, exclusions) + 144 catalogue entries (fees, waivers, headline benefits from issuer listings/MITC/KFS; reward tables pending) | ✅ |
-| Official card images for 115 cards, hot-linked from issuer websites (scripts/card-images.json), credited, with illustration fallback | ✅ |
+| 170 cards: 20 fully researched (category rates, caps, exclusions) + 150 catalogue entries (fees, waivers, headline benefits from issuer listings/MITC/KFS; reward tables pending) | ✅ |
+| Official card images for 118 cards, hot-linked from issuer websites (scripts/card-images.json), credited, with illustration fallback | ✅ |
 | Card profile pages (fees, category rates, caps, exclusions, lounge, eligibility, drawbacks, computed ratings, changelog, sources) | ✅ |
 | Search + filters + sorting, state kept in the URL | ✅ |
 | Compare 2–4 cards, best-in-row highlights, net-value chart, shareable URL | ✅ |

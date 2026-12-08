@@ -54,7 +54,7 @@ export const PROFILES: Record<string, { label: string; spend: SpendProfile }> = 
     label: "High spender — ₹2,00,000/month",
     spend: { amazon: 15000, flipkart: 10000, foodDelivery: 10000, onlineShopping: 25000, grocery: 20000, dining: 20000, travel: 50000, utilities: 10000, insurance: 10000, offline: 30000 },
   },
-  upi: { label: "UPI-heavy", spend: { upi: 15000, grocery: 5000, offline: 5000 } },
+  upi: { label: "UPI scan & pay — ₹20,000/month", spend: { upi: 20000 } },
 };
 
 export const inr = (n: number, opts: { compact?: boolean } = {}) => {

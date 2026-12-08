@@ -113,5 +113,8 @@
   "hdfc-regalia": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/regalia-credit-card?fmt=webp-alpha",
   "hdfc-phonepe-uno": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/card-facias/credit-card/crc-UNO.png",
   "hdfc-phonepe-ultimo": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/card-facias/credit-card/crc-ULTIMO.png",
-  "hdfc-indianoil": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/iocl-compare-card?fmt=png-alpha"
+  "hdfc-indianoil": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/iocl-compare-card?fmt=png-alpha",
+  "eternal-sbi": "https://www.sbicard.com/static-resources/img/card/product-detail-assets/all-other-cards-left-banners/eternal-sbi-card/front-eternal-card.png",
+  "phonepe-sbi-select-black": "https://www.sbicard.com/static-resources/img/card/card-face-assets/for-website/front/vertical/phonepe-select-black-card-face-min.png",
+  "phonepe-sbi-purple": "https://www.sbicard.com/static-resources/img/card/card-face-assets/for-website/front/vertical/phonepe-purple-card-face-min.png"
 }

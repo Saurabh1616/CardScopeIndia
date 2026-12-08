@@ -10,6 +10,7 @@ import { inr, PROFILES, SPEND_CATEGORIES } from "@/lib/spend";
 import { CardArt } from "./CardArt";
 import { ValueChart } from "./ValueChart";
 import { feeLabel } from "./CardTile";
+import { bankBySlug } from "@/data/banks";
 
 type Better = "high" | "low" | null;
 interface RowDef { label: string; value: (c: CreditCard) => number | null; show: (c: CreditCard) => React.ReactNode; better: Better }
@@ -97,7 +98,14 @@ export function CompareTool({ cards }: { cards: CreditCard[] }) {
     }
   };
 
+  // Grouped by issuing bank (A–Z), cards A–Z within each bank.
+  const bankName = (c: CreditCard) => bankBySlug(c.bankSlug)?.name ?? c.bankSlug;
   const available = cards.filter((c) => !selected.includes(c));
+  const groups = Object.entries(
+    available.reduce<Record<string, CreditCard[]>>((acc, c) => ((acc[bankName(c)] ??= []).push(c), acc), {}),
+  )
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([bank, list]) => [bank, list.sort((x, y) => x.name.localeCompare(y.name))] as const);
 
   return (
     <div>
@@ -107,7 +115,11 @@ export function CompareTool({ cards }: { cards: CreditCard[] }) {
             <Plus size={15} className="text-muted" />
             <select value="" onChange={(e) => add(e.target.value)} className="bg-transparent outline-none" aria-label="Add a card">
               <option value="">Add a card ({selected.length}/4)</option>
-              {available.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+              {groups.map(([bank, list]) => (
+                <optgroup key={bank} label={bank}>
+                  {list.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
+                </optgroup>
+              ))}
             </select>
           </label>
         )}
