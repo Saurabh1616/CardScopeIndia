@@ -1,14 +1,17 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { Check, Crown, Medal, PiggyBank, ShieldAlert, Sparkles } from "lucide-react";
+import { Check, Crown, Medal, PiggyBank, ShieldAlert, Sparkles, Users } from "lucide-react";
 import { getCards } from "@/lib/data";
-import { Badge, Container, PageHeader, Panel } from "@/components/ui";
+import { Container, PageHeader, Panel } from "@/components/ui";
 import { CardArt } from "@/components/CardArt";
 import { feeLabel } from "@/components/CardTile";
 import { BEST_CATEGORIES, pickHighlights, rankCards, type ScoredCard } from "@/lib/scoring";
 import { inr, PROFILES, SPEND_CATEGORIES } from "@/lib/spend";
 import { SITE } from "@/lib/site";
+import { RankingTable } from "@/components/RankingTable";
+import { bankBySlug } from "@/data/banks";
+import { COMMUNITY_PICKS, COMMUNITY_SOURCE, communityRoleFor } from "@/data/community";
 
 export function generateStaticParams() {
   return BEST_CATEGORIES.map((c) => ({ slug: c.slug }));
@@ -47,6 +50,7 @@ export default async function BestCategoryPage({ params }: { params: Promise<{ s
   const { scored, excluded, weights, profile } = rankCards(cards, cat);
   const { winner, runnerUp, budget, premium } = pickHighlights(scored);
   const prof = PROFILES[cat.profile];
+  const community = COMMUNITY_PICKS.find((p) => p.best === cat.slug);
 
   const why = winner
     ? [
@@ -64,6 +68,14 @@ export default async function BestCategoryPage({ params }: { params: Promise<{ s
         {cat.caveat && <span className="mt-2 block text-warn">{cat.caveat}</span>}
       </PageHeader>
       <Container className="py-10">
+        {community && (
+          <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-accent/30 bg-accent-soft px-4 py-3 text-sm">
+            <span className="flex items-center gap-1.5 font-medium text-accent"><Users size={15} /> Community pick</span>
+            <span>Winner: {community.winners.map((w) => <Link key={w.slug} href={`/cards/${w.slug}`} className="font-medium hover:text-accent">{w.label}</Link>).reduce<React.ReactNode[]>((a, x, i) => (i ? [...a, " / ", x] : [x]), [])}</span>
+            {community.runnersUp.length > 0 && <span className="text-muted">Runner-up: {community.runnersUp.map((w) => <Link key={w.slug} href={`/cards/${w.slug}`} className="hover:text-accent">{w.label}</Link>)}</span>}
+            <a href={COMMUNITY_SOURCE.url} target="_blank" rel="noopener noreferrer" className="ml-auto text-xs text-muted underline">r/IndianCreditCards 2026 vote</a>
+          </div>
+        )}
         {!winner ? (
           <div className="rounded-xl border border-dashed border-line p-8 text-muted">
             We don&apos;t have enough verified reward data to rank this category yet. {excluded.length} card{excluded.length === 1 ? " was" : "s were"} considered — see why below.
@@ -107,24 +119,15 @@ export default async function BestCategoryPage({ params }: { params: Promise<{ s
 
             <h2 className="mt-12 text-lg font-semibold">Full ranking and score breakdown</h2>
             <p className="mt-1 text-sm text-muted">Weights: {Object.entries(weights).map(([k, v]) => `${weightLabels[k as keyof typeof weightLabels]} ${Math.round(v * 100)}%`).join(" · ")}. {cat.lounge ? "Category benefit = verified lounge score (spend-gated lounges count 70%)." : ""}</p>
-            <div className="mt-4 overflow-x-auto rounded-xl border border-line">
-              <table className="w-full min-w-[760px] text-sm">
-                <thead className="bg-surface-2 text-left text-xs uppercase tracking-wide text-muted">
-                  <tr><th className="px-4 py-3">#</th><th className="px-4 py-3">Card</th><th className="px-4 py-3 text-right">Net/yr</th>{Object.values(weightLabels).map((l) => <th key={l} className="px-3 py-3 text-right">{l.split(" ")[0]}</th>)}<th className="px-4 py-3 text-right">Score</th></tr>
-                </thead>
-                <tbody className="divide-y divide-line">
-                  {scored.map((s, i) => (
-                    <tr key={s.card.slug}>
-                      <td className="num px-4 py-3 text-muted">{i + 1}</td>
-                      <td className="px-4 py-3"><Link href={`/cards/${s.card.slug}`} className="hover:text-accent">{s.card.name}</Link>{s.calc.usesReportedData && <Badge tone="warn" className="ml-2">reported data</Badge>}</td>
-                      <td className="num px-4 py-3 text-right">{inr(s.calc.net)}</td>
-                      {(Object.keys(weightLabels) as (keyof typeof weightLabels)[]).map((k) => <td key={k} className="num px-3 py-3 text-right text-muted">{s.parts[k].toFixed(0)}</td>)}
-                      <td className="num px-4 py-3 text-right font-semibold">{s.score.toFixed(0)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <RankingTable
+              weightLabels={weightLabels}
+              rows={scored.map((s) => ({
+                slug: s.card.slug, name: s.card.name, bank: bankBySlug(s.card.bankSlug)?.name ?? s.card.bankSlug,
+                net: s.calc.net, rate: s.calc.effectiveRate, fee: s.card.fees.lifetimeFree ? 0 : s.card.fees.annual,
+                score: s.score, parts: s.parts as unknown as Record<string, number>, reported: s.calc.usesReportedData,
+                community: communityRoleFor(cat.slug, s.card.slug),
+              }))}
+            />
           </>
         )}
 

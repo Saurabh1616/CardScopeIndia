@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   openGraph: { siteName: SITE.name, type: "website", locale: "en_IN" },
 };
 
-// Applies the saved theme before paint (dark by default).
-const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(t!=='light'){document.documentElement.classList.add('dark')}}catch(e){document.documentElement.classList.add('dark')}})();`;
+// Applies the saved theme (light / dark / system) before paint; dark by default.
+const themeScript = `(function(){var d=true;try{var t=localStorage.getItem('theme');if(t==='light')d=false;else if(t==='system')d=window.matchMedia('(prefers-color-scheme: dark)').matches}catch(e){}if(d)document.documentElement.classList.add('dark')})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

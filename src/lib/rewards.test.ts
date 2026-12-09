@@ -70,6 +70,8 @@ describe("rankCards", () => {
   });
   it("never ranks cards without a verified point value", () => {
     const { scored } = rankCards(cards, BEST_CATEGORIES[1]);
-    expect(scored.find((s) => s.card.slug === "onecard")).toBeUndefined();
+    const unvalued = cards.filter((c) => c.rewards.pointValue === null && c.rewards.pointValueVerification !== "reported");
+    expect(unvalued.length).toBeGreaterThan(0);
+    for (const c of unvalued) expect(scored.find((s) => s.card.slug === c.slug)).toBeUndefined();
   });
 });

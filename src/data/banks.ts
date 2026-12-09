@@ -17,6 +17,8 @@ export const banks: Bank[] = [
   { slug: "yes", name: "YES Bank", type: "Private bank", website: "https://www.yesbank.in", color: "#0b3c8c" },
   { slug: "slice", name: "slice Small Finance Bank", type: "Small finance bank", website: "https://www.prnewswire.com/in/news-releases/slice-launches-flagship-credit-card-and-indias-first-upi-powered-bank-branch-302495390.html", color: "#5b2bd6" },
   { slug: "csb", name: "CSB Bank", type: "Private bank", website: "https://www.csb.co.in", color: "#c8102e" },
+  { slug: "bob", name: "Bank of Baroda (BOBCARD)", type: "Public sector bank", website: "https://www.bobcard.co.in", color: "#f15a22" },
+  { slug: "standard-chartered", name: "Standard Chartered", type: "Foreign bank", website: "https://www.sc.com/in/credit-cards", color: "#0a7d3b" },
   { slug: "indian-bank", name: "Indian Bank", type: "Public sector bank", website: "https://www.indianbank.in", color: "#1f5aa6" },
 ];
 

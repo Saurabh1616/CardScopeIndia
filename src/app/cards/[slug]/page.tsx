@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { AlertTriangle, ArrowUpRight, Check, ChevronRight, Minus, Plane, Scale, ShieldAlert, X } from "lucide-react";
 import { getCard, getCards } from "@/lib/data";
 import { bankBySlug } from "@/data/banks";
+import { communityVotes } from "@/data/community";
 import { Badge, Container, NotVerified, Panel, SourceList, Stat, VerificationBadge } from "@/components/ui";
 import { CardArt } from "@/components/CardArt";
 import { ReportForm } from "@/components/ReportForm";
@@ -107,6 +108,7 @@ export default async function CardPage({ params }: { params: Promise<{ slug: str
               <div className="flex flex-wrap gap-2">
                 {card.categories.map((c) => <Badge key={c}>{c.replace("-", " ")}</Badge>)}
                 {card.status === "invite-only" && <Badge tone="warn">Invite only</Badge>}
+                {communityVotes(card.slug).map((v) => <Link key={v.id} href="/best"><Badge tone="accent">Community {v.role.toLowerCase()} · {v.title}</Badge></Link>)}
               </div>
               <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">{card.name}</h1>
               <p className="mt-3 max-w-2xl text-lg text-muted">{card.summary}</p>
