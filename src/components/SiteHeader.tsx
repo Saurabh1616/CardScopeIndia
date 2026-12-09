@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -77,7 +78,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-line bg-bg/80 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="grid h-6 w-6 place-items-center rounded-md bg-accent text-[11px] font-bold text-bg">CS</span>
+          <Image src="/logo.png" alt="CardScope India" width={28} height={28} className="h-7 w-7 rounded-md ring-1 ring-line/40" priority />
           CardScope <span className="text-muted font-normal">India</span>
         </Link>
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
