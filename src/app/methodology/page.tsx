@@ -29,7 +29,7 @@ export default async function MethodologyPage() {
             </tbody>
           </table>
           <p>Labels you&apos;ll see: <strong>Official source</strong> (Tier 1–2), <strong>Reported</strong> (Tier 3 only), <strong>Estimate</strong> (our own calculation or valuation, e.g. American Express point values) and <strong>Not verified</strong> (no source found — we never fill the gap with a guess). When sources disagree, the card shows a <strong>conflict</strong> notice and the less favourable reading is used in calculations.</p>
-          <p>The current dataset ({cards.length} cards) was researched by hand from bank documents on 8 Dec 2026. An automated discovery pipeline is planned (see the README); until it exists, nothing on this site claims to update itself.</p>
+          <p>The core dataset ({cards.length} cards) was researched by hand from bank documents, and is supplemented by a daily GitHub Actions RSS discovery &amp; link-health sync pipeline (Tier 3 reported updates and newly announced cards). Unverified fields remain marked Not verified until backed by an issuer document.</p>
 
           <h2>2. How rewards are calculated</h2>
           <p>Each card stores, per spend category, a <strong>value-back rate</strong> = points per ₹100 × rupee value per point. The value per point is shown on every card with its basis (e.g. HDFC Regalia Gold uses ₹0.50, HDFC&apos;s stated value for flight and hotel redemptions).</p>

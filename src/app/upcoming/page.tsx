@@ -54,7 +54,7 @@ export default async function UpcomingPage() {
             </Panel>
           ))}
         </div>
-        <p className="mt-8 text-sm text-muted">All three entries currently rest on publication sources (Tier 3). We list them so you can follow them — not as confirmed products. Know of an official announcement we&apos;ve missed? Use the report link on any card page.</p>
+        <p className="mt-8 text-sm text-muted">Entries above rest on publication sources (Tier 3) from curated tracking and daily RSS discovery. We list them so you can follow them — not as confirmed products. Know of an official announcement we&apos;ve missed? Use the report link on any card page.</p>
       </Container>
     </>
   );
