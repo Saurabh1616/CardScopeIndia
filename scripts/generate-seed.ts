@@ -7,6 +7,8 @@ import { join } from "node:path";
 import { cards } from "../src/data/cards";
 import { banks } from "../src/data/banks";
 import { upcomingCards } from "../src/data/upcoming";
+import liveSync from "../src/data/live-sync.json";
+import type { UpcomingCard } from "../src/lib/types";
 
 const q = (v: unknown): string => {
   if (v === null || v === undefined) return "null";
@@ -57,10 +59,16 @@ for (const c of cards) {
   out.push(`insert into card_versions (card_id, version, profile) values (${cardId(c.slug)}, 1, ${json(c)}) on conflict do nothing;`);
 }
 
-for (const u of upcomingCards)
+const seenUpcoming = new Set(upcomingCards.map((u) => u.slug));
+const allUpcoming: UpcomingCard[] = [
+  ...upcomingCards,
+  ...((liveSync.upcomingDiscovered ?? []) as UpcomingCard[]).filter((u) => !seenUpcoming.has(u.slug)),
+];
+
+for (const u of allUpcoming)
   out.push(`insert into upcoming_cards (slug, bank_id, status, announced, profile) values (${q(u.slug)}, ${bankId(u.bankSlug)}, ${q(u.status)}, ${q(u.announced ?? null)}, ${json(u)}) on conflict (slug) do update set status = excluded.status, profile = excluded.profile;`);
 
 out.push("commit;");
 const path = join(__dirname, "..", "supabase", "seed.sql");
 writeFileSync(path, out.join("\n") + "\n");
-console.log(`Wrote ${path}: ${banks.length} banks, ${cards.length} cards, ${upcomingCards.length} upcoming.`);
+console.log(`Wrote ${path}: ${banks.length} banks, ${cards.length} cards, ${allUpcoming.length} upcoming.`);

@@ -1,0 +1,312 @@
+{
+  "lastSyncedAt": "2026-12-13T14:27:25.667Z",
+  "dataDate": "13 Dec 2026",
+  "sourcesChecked": [
+    {
+      "name": "CardInsider",
+      "url": "https://cardinsider.com/feed/",
+      "ok": true,
+      "itemsFound": 10
+    },
+    {
+      "name": "CardExpert",
+      "url": "https://www.cardexpert.in/feed/",
+      "ok": true,
+      "itemsFound": 2
+    },
+    {
+      "name": "Google News India",
+      "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
+      "ok": true,
+      "itemsFound": 22
+    }
+  ],
+  "feedUpdates": [
+    {
+      "id": "cardinsider-get-10-instant-discount-on-myntra-end-of-reason-sale",
+      "title": "Get 10% Instant Discount on Myntra End of Reason Sale With Yes Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/yes-bank-credit-card-offer-myntra-end-of-reason-sale/",
+      "published": "2026-12-11",
+      "sourceTitle": "CardInsider",
+      "summary": "Myntra’s End of Reason Sale is a good opportunity to shop for winter essentials, clothing, footwear and accessories at discounted prices. Adding to the ongoing sale benefits, YES Bank credit cardholders can now enjoy...",
+      "impact": "neutral",
+      "bankSlug": "yes"
+    },
+    {
+      "id": "cardinsider-phonepe-hdfc-bank-uno-and-ultimo-credit-cards-now-li",
+      "title": "PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time",
+      "url": "https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available with zero joining and...",
+      "impact": "positive",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardinsider-idfc-first-millennia-vs-axis-my-zone-credit-card",
+      "title": "IDFC First Millennia Vs Axis My Zone Credit Card",
+      "url": "https://cardinsider.com/blog/idfc-first-millennia-vs-axis-my-zone-credit-card/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "The IDFC FIRST Millennia Credit Card is one of the top lifetime-free (LTF) credit cards available in India today. With its well-designed reward system and practical lifestyle benefits, it’s a wise choice for everyday...",
+      "impact": "neutral",
+      "bankSlug": "axis"
+    },
+    {
+      "id": "cardinsider-10-discount-on-klook-bookings-with-au-bank-credit-ca",
+      "title": "10% Discount on Klook Bookings with AU Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/au-bank-credit-card-klook-discount/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations worldwide. Under the...",
+      "impact": "neutral",
+      "bankSlug": "au"
+    },
+    {
+      "id": "cardinsider-up-to-20x-mr-points-with-american-express-reward-xce",
+      "title": "Up to 20X MR Points With American Express Reward Xcelerator – January 2027",
+      "url": "https://cardinsider.com/blog/amex-launches-reward-xcelerator-program-earn-20x-10x-rps/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "American Express has just introduced its Reward Xcelerator program in India, offering great shopping rewards. This program was previously available in other countries, and now, even Indian American Express Credit Card...",
+      "impact": "positive",
+      "bankSlug": "amex"
+    },
+    {
+      "id": "cardinsider-icici-bank-ishop-rewards-portal-january-2027-update",
+      "title": "ICICI Bank iShop Rewards Portal January 2027 Update",
+      "url": "https://cardinsider.com/blog/icici-bank-ishop-rewards-portal/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "ICICI Bank has launched its own rewards portal called iShop Rewards 360. This portal is similar to HDFC’s SmartBuy and Axis Bank’s Grab Deals portals. This is a great opportunity for ICICI Bank Credit Cardholders, as...",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardinsider-axis-bank-grab-deals-offers-january-2027",
+      "title": "Axis Bank Grab Deals Offers – January 2027",
+      "url": "https://cardinsider.com/blog/axis-bank-grab-deals/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "Axis Bank has an online shopping portal for its customers. The Axis Bank Grab Deals shopping portal works like the ICICI iShop and HDFC Bank SmartBuy portals, where customers can find great deals for some of our count...",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardinsider-axis-bank-now-offering-my-zone-credit-card-as-lifeti",
+      "title": "Axis Bank Now Offering My Zone Credit Card as LifeTime Free",
+      "url": "https://cardinsider.com/blog/axis-bank-is-now-offering-my-zone-credit-card-as-lifetime-free/",
+      "published": "2026-12-10",
+      "sourceTitle": "CardInsider",
+      "summary": "The My Zone Credit Card issued by Axis Bank is one of the most popular cards in India in the basic category. Thousands of people choose it, and now is the best time to apply if you don’t have one yet. This is because...",
+      "impact": "positive",
+      "bankSlug": "axis"
+    },
+    {
+      "id": "google-news-india-zero-forex-markup-credit-cards-in-india-2026-y",
+      "title": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMk9qOEVYb2tpbUE2OFNMU1J6X19JVEZZZUFwMjlQcWQwdXZOUU1pb3o5a0NQdTZRRDBNcVJ2ejBfTzlqV1Y5Y01icmV5TTItOURHeF9VMDRkdkktZTB2RkNQaGNLZDFwMlhBal8xbllSTVU3RGtnWkFHOWh5V3dqVTdhSTFINUJZOXN5TWZwN2tlT0hGUUZ1cjBHanAxTXVfeHloQ0hmcDQwR25jWUI3ejdnekRHNUZR0gHAAUFVX3lxTE9CTFVWTmtlRWhscEdocUhZaGdFenlwcGw1ckZsazBWWkpkTzBhSlZ4RHRhUVR5aTBZeEJodEk1c1MwekliZW0zdGRCVlZQb2hiT19Kd3BKN2J5WW9oamFsdGd0Q1E1V3hiTUZfWFRibzFzblZ3UEFDcU15bzA0WkxCTDE2SnRhaEpGTU5pVDNEUEt0LU1fc0MzbVpiYWxYdGtSVnlkVVItSkwxZFpwX0ltcjFwOWE0UFZSOVk4dWphdQ?oc=5",
+      "published": "2026-12-10",
+      "sourceTitle": "Google News India (NDTV Profit)",
+      "summary": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide NDTV Profit",
+      "impact": "positive"
+    },
+    {
+      "id": "google-news-india-government-bills-and-fees-can-now-be-paid-usin",
+      "title": "Government bills and fees can now be paid using RuPay credit cards linked to UPI; the government has made the necessary arrangements. - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQZUswcDgwc3BVMEtvbTZtU0dMV05HTEwxYUxvYzJObjNLanUycVdRSXJsOTVGbDlwWXdWQnFIR0xIbzRxUHZoTEN0NldLYWVYUmtPMEw1ZEFibEUwTDVBdFZ2bTFQa0cwSWNQSlkzdFRJTmhVdnZQa0VhOEdLN2VrdjJNa2lLZlJETXlPOUlWWGFHR1dXRV9EczB6dWVOazJNUUpSdU5pWHVMRzJIZ1c2UzVRSmNoRHM4TThrVU1UNmRkbzE3S1VBSjNyb2IyLWtiMmN3WTExcmtaVVh0V0NBWDVZbkFCRHlJV2RUNFY3ZmhabzdQX3Z4UzRFcW1WWW5TRTRMUUExTW9zYmJsTFUxWEd3UWtiV1NVUDViNzdUeFJYN2NIWGJncWtqWXZYUTU1NWFZdDNCS2ZsZVp2TVpSc1BkSFJod2RkTmhqeA?oc=5",
+      "published": "2026-12-10",
+      "sourceTitle": "Google News India (Dailyhunt)",
+      "summary": "Government bills and fees can now be paid using RuPay credit cards linked to UPI; the government has made the necessary arrangements. Dailyhunt",
+      "impact": "neutral"
+    },
+    {
+      "id": "cardinsider-delhi-airport-t3-domestic-arrival-lounge-review",
+      "title": "Delhi Airport T3 Domestic Arrival Lounge Review",
+      "url": "https://cardinsider.com/blog/delhi-airport-t3-domestic-arrival-lounge-review/",
+      "published": "2026-12-09",
+      "sourceTitle": "CardInsider",
+      "summary": "Small, comfortable, and extremely popular, the Arrival Lounge at Delhi Airport is one of the most sought-after lounges in the country. This is mainly because there are very few arrival lounges available across Indian...",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-times-internet-and-mastercard-launch",
+      "title": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2lOUl9FOHo0Q1VhYWF5dk5ZT0VDNEdNVDI1WDBSZTd2ZVd2akFrc2U5YjZZVmFfMHFIS0RUT3VvX29lNTBvUjcyeVVPMVVodXFNbnFVM3BmaVBDb19BWnBKLU56V0owbGt6emd5NUljRnFGX3BIZjZDaUt2QlU3ZGRvakVwZ1RydHZBQnBkNkE0RzU2SHd5VVprQkxtSm9BWUcydk10M2oybHFiWkpOT1BBMXcyZlNMdHkta1FmX0xmNHFDbmV4VVNrT3diM2J3YzZFVXln0gHbAUFVX3lxTFBVNHVEQUVNd29iaWtiaVhMajBvYVJQVjZHU0pDSU91TTdHdjZCWF9GYzlCYWhlVUZJaE52N2owLVZsZ0pzaUd0dS1HLXZuclFzWEUzenRpSmdZV05peVdnX3V5djJFZE9jOUNfVTRsNUx6bXFnTGRZWE1iMG9xVkw4UWN3dWNHV203cUEzenlGOW81YklpQThDZFJRVUVfd0ozM3BYVW90LWJYZ1pRRlFaUTVxaXIyeExtdHM1WnppOWxhZkNxZkZ1WDJ6dFdjYUNFckMxVVNCZk5HZw?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (CNBC TV18)",
+      "summary": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card CNBC TV18",
+      "impact": "positive",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-introducing-india-s-first-entertainment-led-cr",
+      "title": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdGl1SjdYeGxnalZGT3dodWJWeVloUkhkSmU2b2MteTJKRUVsOUc2VUpzSldBa1lGQk1oaVdPYkNyeC1XNUZVYy0yY01yQ3dhWlVjSnZQd19JVTNHSnFrU1RmZHBWTVpGeUNaelNNSWxORll3WW9UWVo3R2JYYzJreWlFWGp1REs0RTAwOUpuMGhwTDlrLTVHRTRqem5CYkUtQ1JKVWpGQ3B6X2ctRHpBdGE5MFVneGk1YXJ3dEs4YldGeHB4T05vbGplVC1tWU5vaW1UNUdSQlBjVEp2NjNUeEJKV0JVQ3FKcHBNRVdoaFd0LTExaHfSAfsBQVVfeXFMTkZ2MWl4SGxfMHVLb3BQX2ltVk1SQjJybW9hSV9YdWZ1VkZBeG5YdTBtc3RHOTlTZV9rTkJHeFEzNVhlVzRTT2V2aG5LTWVESWQ3Qjhua3hOQzFCRFVKRV83ZjNudC15a1didFBqTnJXd0VkbXVYWXpZUFpJbG9uQS1Xd3paTm9GUXhHYXlGUFE2dHdnRU9WaFJHbEJYMFE1WllYM1R6ZTg5X1dQRE1TakxmeVhJNDVfa2o2enpTSVFJeUVHYWNqQXNoSzhNNURQLWMwOXJKR3JzVFBDbkFFQW84b3BlV1loN3phTkZrREo2Y0NMcFZvZTBrWjA?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Moneycontrol.com)",
+      "summary": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard Moneycontrol.com",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
+      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - ET BFSI",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (ET BFSI)",
+      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card ET BFSI",
+      "impact": "positive",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-launches-pixel-times-credit-card-for",
+      "title": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy - Newz Daddy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Newz Daddy)",
+      "summary": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy Newz Daddy",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-times-internet-unveil-pixel-credit-c",
+      "title": "HDFC Bank, Times Internet unveil Pixel credit card - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHVpVzU3SWZWWWdWcTdvNHlOanpJR2ROTDd4WUpsQjgxck1Db1hMWlBTR3YwbHpuaFRRY2FlajhjcElfRVRDY3BMUFBZWHlVM1JqQmUtZERQVG1RRDFUYzFuMWtVYUYzNFhGd28xNkp0Rk45WUVfLWEyR0U3NWlOSkl6SURtemdGZ2ZCUnlSSGZnNmF0WDEwb3huMnNRMUNmVGd5N2pwZXptY21FQ0lFWEQyZlFkVnBFQjRWb1hCN3hqVW1KaFRTWHE3cmZlWnRYLUHSAdcBQVVfeXFMUEJnLW9pX2xOMGtpZEVtakE1NmVTc1pNbmFoRFFwdVBrcm5DbE8wcEZoc2dISjBDcS1qRUpsbjkydG1zRkJyb0lManB5aG9qU3dvU2duT0tOU1ZfZ2hTaDN2ckx5aGFKUjBWdkVGZHhYdzd1b2NjVGExM25PNmluS0dWREhsTXhJX2N2ZHp0TzFEX0Qtd2d0RDg2Ykg2a3ZpVmozV09jbG9XdEFrbGxnVjc0SklINEpzN2dLc3ZoaGNfTk5aeUo0d0tjenpsZnQ2RUNyakZ2N3c?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (The Economic Times)",
+      "summary": "HDFC Bank, Times Internet unveil Pixel credit card The Economic Times",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-launches-pixel-times-credit-card-mov",
+      "title": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHI0dG45NEVoVTNGeGczbUkwRVZpV0JWYk52TkxPVk5GRktkNkItUVFGa001NnlYZEdXYmVyQ0xOUFdwYjZZdUFsZXBISnctQ1RVNm1RdTZSQWk4c21ZTktCWDhIdzQ2OWJiYUtQaVBEMkdEUjRpMzlhOXhCYUtlMmtqRGdLYVRnQXNBbUxVcFhieG5YSFExMlY4TEdObHNLTVlhQ0xUdlVVbFcwLTVOdWZRRmo1U29zYTJoYnkteWY5aGVfSkU5aDVB0gHPAUFVX3lxTE9PTlU5SmNSY05zaG1LSER6dnB6ekg3d3JCRE41Vi1aRnZsSzM0ejFBUWhBbjVwRXVBM1h2eXBnUEVOQndKMUppRDZzblhLMlBBWG00WnhTX2pmVXN5eUZLY2hYY19RMUhsZTZfUHN1VFRhb3ZvNk1ld2JadlVqWmdCT0x0bTNQdEdDeURnbVVYX2pTdXdTV295UmJFR1RBUkxiWGl5T0ZhcWFaTnNfTndTTGpRdENwLXdDakVHVjBCTmRoTjZucmp5WVhHQnJSaw?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Free Press Journal)",
+      "summary": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer Free Press Journal",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardinsider-yes-bank-credit-cards-spend-based-offers-up-to-3-000",
+      "title": "Yes Bank Credit Cards Spend-Based Offers – Up to 3,000 Bonus Yes Rewardz Points",
+      "url": "https://cardinsider.com/blog/yes-bank-credit-cards-bonus-yes-rewardz-points-offer/",
+      "published": "2026-12-08",
+      "sourceTitle": "CardInsider",
+      "summary": "Continuing its recent trend of innovating with cards and coming up with exciting offers, Yes Bank has introduced another lucrative deal for its existing credit card customers. Yes Bank Credit Card holders can now earn...",
+      "impact": "positive",
+      "bankSlug": "yes"
+    },
+    {
+      "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
+      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+      "published": "2026-12-04",
+      "sourceTitle": "Google News India (https://safariindia.com/)",
+      "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
+    },
+    {
+      "id": "google-news-india-hsbc-india-launches-apple-pay-for-credit-card-",
+      "title": "HSBC India launches Apple Pay for credit card customers - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTk02MjRjVVNVTFNSWWFCTEktSl90cGdIRG04a0NuS2MtOEFOUnZQcVdhSDNCUG8tTFhjN3Q1OEhYdXAxZUNnMVBmampXMTN4ZlprMVQ1YkJoMEU4UHZfWHp4V2pXRnU3V0FUWFFaSFlBNmV3dXRSWlhGQThUT21XTA?oc=5",
+      "published": "2026-12-03",
+      "sourceTitle": "Google News India (Yahoo Finance)",
+      "summary": "HSBC India launches Apple Pay for credit card customers Yahoo Finance",
+      "impact": "neutral",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-hsbc-india-introduces-apple-pay-for-credit-car",
+      "title": "HSBC India Introduces Apple Pay for Credit Card Customers - Fintech Singapore",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUh0Q29QSC1aZXRXTVdMd3FGSjBKSDFubnQwRWRVNmhIaHBmand1UGlDY3NZNlZZS1dzdzRqcG9MUVo0R05fekp1U2RsM1dsbGtWaTFBT2xaUDBTTlZBMnM5T2hlWkNmalN3YVc1RHU0RzFidHQzOVJCSjJodkhTU0xYa3o?oc=5",
+      "published": "2026-12-03",
+      "sourceTitle": "Google News India (Fintech Singapore)",
+      "summary": "HSBC India Introduces Apple Pay for Credit Card Customers Fintech Singapore",
+      "impact": "positive",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-hsbc-india-rolls-out-apple-pay-for-credit-card",
+      "title": "HSBC India Rolls Out Apple Pay For Credit Card Customers - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2txU1plOElvcEJ5a1AzekxYQU81a0JlTUpiQVBfRERWRTVEa0d6eUh0ZmtPeklxS0NoS1VHZWRCZkpKR25YMFJwcXJST1A2bUhnZ0hJQXVHWWNlUVRUdk16MjZHUUtqNGdTTE1TOGRZTHJLSGt6dWVTWnJQTkt3ZDJ0OEJsNzZLXzVJVXB4eFMxeUdRek5jY0ZkQkRfZy1QMlNjeWg2T0kzTHcyenVSUk5OQQ?oc=5",
+      "published": "2026-12-02",
+      "sourceTitle": "Google News India (TradingView)",
+      "summary": "HSBC India Rolls Out Apple Pay For Credit Card Customers TradingView",
+      "impact": "positive",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-hsbc-india-rolls-out-apple-pay-for-visa-and-ma",
+      "title": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFROcVFYN1VobkR2RmQzNUk5WnpsRzJEd0MtVWs3blVIc3gydUVIQXVBa0NReDhnX1pFaVFkem0zUE5vM296U2lwZjlmc1ltU3JvekRIY1hQM2R5X2JDeUVfMWF6T3VxYnVuNWFaRlZndWFaVXI5dGdOWnRjZXlKRDUydTFUN1MzT3B0bnlnTVc4MU9taW9Lc0xmbDZBRmJ4VUE0UUcxOUgxZVZycTBLR3o5RnplcnhhMlhfU2ZCQ1hZRVZUZmxxMVItc1VjeTdyeUxHQXNn0gHbAUFVX3lxTE5TZWxQcm9XY1R5QjQ3LWhTMTJIbl9IUktkOTRxQVl0dXpVeUhCdFlTZWRJalNfdGdWZ3VSdEF5SWRXT2MtTmcydjg1Nmdtd1RDdEExVm83TnhRVllqZW4wSHp2LUFkX09Hb1BUZlYzUElnZXRwWDZlQjVvOUNMbGtFZ3dGV3VMWGJySnNCZ3FfU1VwWHFqWHV1Y2toaC10VVdsQVlqSU5wdHlQM2dZalctQmlJUlQ0REJvaUFfTHlZaUl4MWJWRXBrcXAzaFNYb00weFo2dkdKYlBxZw?oc=5",
+      "published": "2026-12-02",
+      "sourceTitle": "Google News India (Business Standard)",
+      "summary": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users Business Standard",
+      "impact": "positive",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-hsbc-rolls-out-apple-pay-for-credit-card-custo",
+      "title": "HSBC rolls out Apple Pay for credit card customers in India - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1llMnVtNTdneFNZbjZUc0hZSG9CeUpJYVRyQTh2ZVNIMzlOU3NSLWpDNTczT0pZM240cU1yM1dFNUo3WWUyelVLSHZPelNmSVJicWFnM2NRVWxLYnpVOEhXclR1WkhFRDJxeGpJNlRNX2J5Y1p1SzEzRGRlQThiMGJHQ1NEOXB3TUhOOWF0MzJzNUEtSXl5QnNwRGVFa1F4YlRRc2lLeHdaNjhJNGJTaHhLTFJVcHhMX3FKZ2FIUXh0X0tONGxKQ3ZFTUQ5RUXSAdYBQVVfeXFMTkdvRlh0S0VFbnVVaVpiek13emhQS3JUSUZkcWRMNTRSQjVjSzZBYlhFdzRna3hDalNwS01Zb0pacUJ3N01ZSlFrLVlISEFjc2JSRmN2eFJFdk50UkJsem5wNWhVLUJRSzhRUURkMGxTWFpUUXZaeWNqQ3dDbkdIQTFqbFBoMlVxang1Nk9rUkFsc2h4aThVZHFPb3loN2xON05YMjVSOXZSNGhWWVhsNjRaWTJyT3BZZ3drYW1abW9BR0lyMl9mdGZfQzJFUU9JcjdCdE5nUQ?oc=5",
+      "published": "2026-12-02",
+      "sourceTitle": "Google News India (BusinessLine)",
+      "summary": "HSBC rolls out Apple Pay for credit card customers in India BusinessLine",
+      "impact": "positive",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-hsbc-india-brings-apple-pay-to-credit-card-cus",
+      "title": "HSBC India brings Apple Pay to credit card customers after Axis Bank - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTdvcUowOVdBRGduQ3VsbERMemQxMGFhQWs4ZE9ic3lIOHh6ZlZkdVhmT0RlUW1nS2wzYTZyTllIT0hrbFhscnlZSjF0Vm5Xb2I3ajVtTlUwWU91Q1JJNXJ4LXpFUVZjOWhicFBkTU1qdThKeHNMcDBBVnFRbWtXd01zdlNiclFldE03MjRSYng3Q2JTRFZuZTJ2aDdGVGptQS1XWUVxQXVwQ0pPcXJycDF4enVJbjZnM1RJcmplSWRVMG1uaV9QLTBDRUhzRi1Kcm9sUTF2NER0UHN6YlhKUEVSMldYX3NWYTJN0gHwAUFVX3lxTE5LNWU3cWp5MFU3V25GenEwWHd4LVNxRi1TckgwWTVNOTlwVmJySFNzZmdxcXRvQkxGcExrcW1hemV6ZDBvSVV5cXctY1EyQUN4bEdSMWpXNDhxZW9NR2JYNlJRWWw2QjNGdmVGU210bGRIQ0lpVEZkZ2dDSmxtYTRLMFBFdmNyRE02YkJ6Ym1uekh3bmswN0RJWXE0Z1drTm9faXRVRE9YOXRqOHBnWFVBbFM4T1BoT3pYS2hyMTJPeTF3YTlGUmFKZ1ZJT2dOWXhETVZrWGNyNXhucnBTUm0yUDVQQjRhZms5aDBEQnJDTA?oc=5",
+      "published": "2026-12-02",
+      "sourceTitle": "Google News India (The Economic Times)",
+      "summary": "HSBC India brings Apple Pay to credit card customers after Axis Bank The Economic Times",
+      "impact": "neutral",
+      "bankSlug": "axis"
+    }
+  ],
+  "upcomingDiscovered": [
+    {
+      "slug": "live-hdfc-bank-launches-pixel-times-credit-card-for-indian-users",
+      "name": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy",
+      "bankSlug": "hdfc",
+      "status": "Officially announced",
+      "announced": "2026-12-09",
+      "expectedLaunch": "Recently announced",
+      "confirmedFeatures": [],
+      "expectedFeatures": [
+        "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy Newz Daddy"
+      ],
+      "sourceTitle": "Google News India (Newz Daddy)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
+      "sourceTier": 3,
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "slug": "live-air-india-and-sbi-card-to-launch-co-branded-credit-card",
+      "name": "Air India and SBI Card to Launch Co-Branded Credit Card",
+      "bankSlug": "sbi-card",
+      "status": "Reported",
+      "announced": "2026-12-04",
+      "expectedLaunch": "Launch timeline not yet confirmed",
+      "confirmedFeatures": [],
+      "expectedFeatures": [
+        "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
+      ],
+      "sourceTitle": "Google News India (https://safariindia.com/)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+      "sourceTier": 3,
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "linkHealth": {
+    "checkedAt": "2026-12-13T14:27:25.667Z",
+    "sampleChecked": 20,
+    "reachable": 20
+  }
+}

@@ -1,0 +1,60 @@
+name: Sync CardScopeIndia Data
+
+on:
+  schedule:
+    # Run daily at 00:45 UTC (06:15 IST)
+    - cron: "45 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-cards
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run daily credit card feed & link-health sync
+        run: npx tsx scripts/sync-cards.ts
+
+      - name: Regenerate Supabase seed SQL
+        run: npm run db:seed:generate
+
+      - name: Verify tests & typecheck
+        run: npm test && npm run typecheck
+
+      - name: Commit synced data
+        id: commit
+        run: |
+          if git diff --quiet -- src/data/live-sync.json supabase/seed.sql && [ -z "$(git ls-files --others --exclude-standard src/data/live-sync.json)" ]; then
+            echo "No data changes detected."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name  "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add src/data/live-sync.json supabase/seed.sql
+          git commit -m "chore(data): auto-sync card feeds $(date -u +%Y-%m-%d)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Trigger Vercel deploy hook (optional)
+        if: steps.commit.outputs.changed == 'true' && env.VERCEL_DEPLOY_HOOK != ''
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null && echo "Deploy triggered."

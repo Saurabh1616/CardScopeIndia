@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowDownRight, ArrowUpRight, Clock, ExternalLink, Minus } from "lucide-react";
-import { getCards } from "@/lib/data";
+import { ArrowDownRight, ArrowUpRight, Clock, ExternalLink, Minus, Radio } from "lucide-react";
+import { getCards, getLiveFeedUpdates, getSyncMeta } from "@/lib/data";
 import { allChanges } from "@/lib/changes";
 import { Badge, Container, PageHeader, Panel, VerificationBadge } from "@/components/ui";
 import { fmtDate } from "@/lib/site";
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
 
 export default async function ChangesPage() {
   const cards = await getCards();
+  const liveUpdates = getLiveFeedUpdates();
+  const syncMeta = getSyncMeta();
   const items = allChanges(cards);
   const upcoming = items.filter((c) => c.upcoming);
   const past = items.filter((c) => !c.upcoming);
@@ -53,6 +55,50 @@ export default async function ChangesPage() {
           <h2 className="text-lg font-semibold">Full changelog</h2>
           <ul className="mt-4 space-y-3">{past.map((c, i) => <ChangeRow key={i} c={c} />)}</ul>
         </section>
+
+        {liveUpdates.length > 0 && (
+          <section className="mt-12">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="flex items-center gap-2 text-lg font-semibold">
+                <Radio size={18} className="text-accent" /> Latest reported industry updates
+              </h2>
+              <span className="text-xs text-muted">Auto-synced {syncMeta.dataDate} · Tier 3 reported feeds</span>
+            </div>
+            <ul className="mt-4 space-y-3">
+              {liveUpdates.slice(0, 12).map((u) => {
+                const Icon = u.impact === "negative" ? ArrowDownRight : u.impact === "positive" ? ArrowUpRight : Minus;
+                const matchedCard = u.cardSlug ? cards.find((c) => c.slug === u.cardSlug) : undefined;
+                return (
+                  <li key={u.id} className="rounded-xl border border-line bg-surface p-4">
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="flex gap-3">
+                        <Icon size={18} className={`mt-0.5 shrink-0 ${u.impact === "negative" ? "text-bad" : u.impact === "positive" ? "text-good" : "text-muted"}`} />
+                        <div>
+                          <p className="font-medium">{u.title}</p>
+                          {matchedCard && (
+                            <Link href={`/cards/${matchedCard.slug}`} className="text-sm text-muted hover:text-accent">
+                              {matchedCard.name}
+                            </Link>
+                          )}
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <Badge>{fmtDate(u.published)}</Badge>
+                        <VerificationBadge v="reported" />
+                      </div>
+                    </div>
+                    {u.summary && u.summary !== u.title && (
+                      <p className="mt-2 pl-8 text-sm text-muted">{u.summary}</p>
+                    )}
+                    <a href={u.url} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 pl-8 text-xs text-accent">
+                      {u.sourceTitle} <ExternalLink size={11} />
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
       </Container>
     </>
   );
