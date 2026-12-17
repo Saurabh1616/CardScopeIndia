@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-16T11:56:11.797Z",
-  "dataDate": "16 Dec 2026",
+  "lastSyncedAt": "2026-12-17T06:37:19.062Z",
+  "dataDate": "17 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -18,10 +18,40 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 19
+      "itemsFound": 17
     }
   ],
   "feedUpdates": [
+    {
+      "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
+      "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
+      "published": "2026-12-16",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank is offering 50% cashback on forex markup fees charged on international transactions made using its credit cards. The campaign is valid from December 7, 2026, to January 31, 2027, and is available to sele...",
+      "impact": "neutral",
+      "bankSlug": "indusind"
+    },
+    {
+      "id": "cardinsider-earn-up-to-250-edge-reward-points-with-axis-bank-cre",
+      "title": "Earn Up to 250 EDGE Reward Points With Axis Bank Credit Card Bill Payment Offer",
+      "url": "https://cardinsider.com/blog/axis-bank-credit-card-bill-payment-offer/",
+      "published": "2026-12-16",
+      "sourceTitle": "CardInsider",
+      "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments. Whether it’s your electricity bill, water bill or gas booking, these are expenses we all h...",
+      "impact": "neutral",
+      "bankSlug": "axis"
+    },
+    {
+      "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
+      "title": "Amex Credit Card India: Cards, Fees, Eligibility and Payment - Univest",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0dYUkpCTzVvSVpEYjVNMFotTmJpcUFPbzE5V2xfdWI3emU5YVNqU0Z1RTVqZmlEYXloeGlEVVZFbUJoUEdjbzJEV3lGX3V6cVdnSmM3LXNyX1R5ZDRzRk1kOVJkd0xZR2RYb05hOFZPQQ?oc=5",
+      "published": "2026-12-16",
+      "sourceTitle": "Google News India (Univest)",
+      "summary": "Amex Credit Card India: Cards, Fees, Eligibility and Payment Univest",
+      "impact": "neutral",
+      "bankSlug": "amex"
+    },
     {
       "id": "google-news-india-credit-cards-built-for-doctors-in-india-benefi",
       "title": "Credit Cards Built for Doctors in India – Benefits, Eligibility and How to Apply - Airtel",
@@ -30,6 +60,26 @@
       "sourceTitle": "Google News India (Airtel)",
       "summary": "Credit Cards Built for Doctors in India – Benefits, Eligibility and How to Apply Airtel",
       "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-hsbc-credit-card-india-types-fees-apply-and-bi",
+      "title": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment - Univest",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDRhM1VtT2lWdzQ4Y1QzMWlXeU9QSWkxMk5DWUxLZDVrYkVZSHFhOEMxSnZRMmpaYkp1bjNYOURtTVBKR1cwbGJnYVZvcHB0VHFiQndqdFE1Q0VhbV9ic3FnZ3AzTy01Vkg3LUplUXdhNmJGdlRtMFpMZXYzUFZDMlN5RQ?oc=5",
+      "published": "2026-12-16",
+      "sourceTitle": "Google News India (Univest)",
+      "summary": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment Univest",
+      "impact": "neutral",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
+      "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VWkpVakNwR3lUejIzMEtldllzSkdySEtPalk5N29SYzNjSHVsTi0xN2NGWkxPNVBSVEpoOFZ5M1BsRW5KalJMY2MtdmNEclN5TThwWVpxUm13Wko0MmRUWHpZN3QwZllHTjBjZ29aX3dDanM?oc=5",
+      "published": "2026-12-16",
+      "sourceTitle": "Google News India (LiveChennai)",
+      "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
     },
     {
       "id": "google-news-india-pay-tax-gst-passport-fees-via-rupay-credit-car",
@@ -68,16 +118,6 @@
       "sourceTitle": "Google News India (Univest)",
       "summary": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings Univest",
       "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
-      "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ab2hKVVNmeFlUSEpuOVZMX2NSelIyMmxFNVZXTktVM3lIanVXbm1SX2tRQ1IxRUlqRVEyRzFnUEFYSXBWS1cydkNMX0ZTTC0xN1ZDdlBhMG54S3gzOHpob2Vrck43bnV0OEkzQllzem5EYmJsWE9PdWt3?oc=5",
-      "published": "2026-12-15",
-      "sourceTitle": "Google News India (LiveChennai)",
-      "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
-      "impact": "positive",
-      "bankSlug": "sbi-card"
     },
     {
       "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
@@ -158,26 +198,6 @@
       "bankSlug": "au"
     },
     {
-      "id": "cardinsider-up-to-20x-mr-points-with-american-express-reward-xce",
-      "title": "Up to 20X MR Points With American Express Reward Xcelerator – January 2027",
-      "url": "https://cardinsider.com/blog/amex-launches-reward-xcelerator-program-earn-20x-10x-rps/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "American Express has just introduced its Reward Xcelerator program in India, offering great shopping rewards. This program was previously available in other countries, and now, even Indian American Express Credit Card...",
-      "impact": "positive",
-      "bankSlug": "amex"
-    },
-    {
-      "id": "cardinsider-icici-bank-ishop-rewards-portal-january-2027-update",
-      "title": "ICICI Bank iShop Rewards Portal January 2027 Update",
-      "url": "https://cardinsider.com/blog/icici-bank-ishop-rewards-portal/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "ICICI Bank has launched its own rewards portal called iShop Rewards 360. This portal is similar to HDFC’s SmartBuy and Axis Bank’s Grab Deals portals. This is a great opportunity for ICICI Bank Credit Cardholders, as...",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
       "id": "google-news-india-zero-forex-markup-credit-cards-in-india-2026-y",
       "title": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide - NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMk9qOEVYb2tpbUE2OFNMU1J6X19JVEZZZUFwMjlQcWQwdXZOUU1pb3o5a0NQdTZRRDBNcVJ2ejBfTzlqV1Y5Y01icmV5TTItOURHeF9VMDRkdkktZTB2RkNQaGNLZDFwMlhBal8xbllSTVU3RGtnWkFHOWh5V3dqVTdhSTFINUJZOXN5TWZwN2tlT0hGUUZ1cjBHanAxTXVfeHloQ0hmcDQwR25jWUI3ejdnekRHNUZR0gHAAUFVX3lxTE9CTFVWTmtlRWhscEdocUhZaGdFenlwcGw1ckZsazBWWkpkTzBhSlZ4RHRhUVR5aTBZeEJodEk1c1MwekliZW0zdGRCVlZQb2hiT19Kd3BKN2J5WW9oamFsdGd0Q1E1V3hiTUZfWFRibzFzblZ3UEFDcU15bzA0WkxCTDE2SnRhaEpGTU5pVDNEUEt0LU1fc0MzbVpiYWxYdGtSVnlkVVItSkwxZFpwX0ltcjFwOWE0UFZSOVk4dWphdQ?oc=5",
@@ -185,26 +205,6 @@
       "sourceTitle": "Google News India (NDTV Profit)",
       "summary": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide NDTV Profit",
       "impact": "positive"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-to-issue-1-6-1-8-million-new-credit-",
-      "title": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards - Rediff MoneyWiz",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk5Ya3U5ZEVFM0ZiUkh5TDNQQVh1Um4yMXJ4SUhHZG9FUW0yZzdDZUV4bVhMWGJiTFZUd0tqaDFUNkhORXg1ZTQ2d0NZdGdPUEs1ODBUNzJQR3NyekpaSF9jcW1zWnRaZzMxVVBUSUdqLUlxZ1lZaE94Y2lGdlJpSVJJVEVyVHFaM3NvYVdiNFBWdUtJZGs1Q2w1SFozSl9CczdrOWpB0gGrAUFVX3lxTE9vMzh2SzN3eTFVVGlyUFY0Z0tBNGtHd1Q3TGNIYVo1ME50dnY4a3ZaWkVQeVVNZUZ4S1o2Q3hMd1BTdmlSZDY1bTMwVk1TVUlhaWU3Umx4RkFLc01lZ3VYTS04NFFTbko3Q0NmaThzWlNVdkdMbk1IZmtKWFI0a2h6RVlGT2Jld0pidG1OVVlKZFNRMHg3RmcwOVJadWRobE8zRTRNODdQU3M1WQ?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (Rediff MoneyWiz)",
-      "summary": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards Rediff MoneyWiz",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-s-next-credit-card-bet-is-winning-ov",
-      "title": "HDFC Bank's next credit card bet is winning over Gen Z - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDlsUThzQ2dSV3k5R1ZyMDZNR2FYNER5OG1CNGxHR2xhVUJfU0xmdVZhbTBrQ1JFZm9lem8xTDVIcFZkSXBLRml2c2pTWkw3cGVRSkFEYzgxMmhpRlFtWWRhRW01c01wQWNxRXMzbEFrOS15b0FyaW1MMnpzdExvV04xMzJ0MFRXNHBZM0ZUT04zaU5CaHpsU0x0VkNveHZlNzM1d1JCUTh4OEJNLVFncnlhanl6anhhVWw0SEJn0gHDAUFVX3lxTE41YldscURGN0diNzg4Z2tpLUh3clltX0R3YVFjU0dFRXBZLU1veXNGVDZuaTAxYWJjbWxVWWRFQzdkUWIyUjhBdHU0TGNyWTJPVzEtT3llLUo1OHdlOTRONlJtUnhHRTNmdUtNc2JuV2tFWnpOMXFuWnM5aHdiMWJ5QzM2LXZJNW5VRnhJR0QzQV8wM29OWXFLVEZHYVFTV3JNendBaTdOSFlIVVF4QW51UGdGYTE0N3VRWFRhSUsxOHdTWQ?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (Business Today)",
-      "summary": "HDFC Bank's next credit card bet is winning over Gen Z Business Today",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
     },
     {
       "id": "google-news-india-hdfc-bank-times-internet-and-mastercard-launch",
@@ -224,16 +224,6 @@
       "sourceTitle": "Google News India (Moneycontrol.com)",
       "summary": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard Moneycontrol.com",
       "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-credit-card-wi",
-      "title": "HDFC Bank, Times Internet launch credit card with entertainment benefits - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQndmUjVFNXdYdUJQcTM2MmU0cU15amxhMlV5V1Z4RW84dVFTOV90WE5qQWdPSEVVQ2xUU1Y5V0xlaThzUDRoZ0ZuNnozSzhTazRYQU5yZlRnWlp2bGl3VjJlVktrdi1jMDRwRWwxMWs2b1ZuTW5TS0N1OW5OUWRIM0M1b3QyZ3dHblVzXzgzc04zV2lCaGQzVjdZVEFTQTNvcmNRRjZsSFVILVl1cVVPNS1iMUNxbHY5cEctYmhGWm9TcnlScTJhdW9heTlGZE5TYU1samNjNNIB3AFBVV95cUxNendjRDRoc1c4eTJ3MzdlNllidFAxSS1uNHNpYTVDUzY3WEVuTnRQSHZhNVZXR1JnRVliakVzcFZpcFp2MTh6RXdGRlNlU2RmQXRWd0FDV0h3WkdndFlBWnRmMWZFZGZoUlQ1WmwyN0QwQzZZZjFWMVBFTEpJeWN4clNBMlNHVXFuZUY1Y1ZpTXQ0bEFVdTY4V3gyNjFkd0VIZzlBdFl5Wkt4UExNeWQxM1lQNGRnVzN4SkNzMFNiR3VjY3ZUbkRMeVdzUVRYalk1cDR2Vml1NHBEY1Zk?oc=5",
-      "published": "2026-12-09",
-      "sourceTitle": "Google News India (Business Standard)",
-      "summary": "HDFC Bank, Times Internet launch credit card with entertainment benefits Business Standard",
-      "impact": "positive",
       "bankSlug": "hdfc"
     },
     {
@@ -265,6 +255,16 @@
       "summary": "HDFC Bank, Times Internet unveil Pixel credit card The Economic Times",
       "impact": "neutral",
       "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-launches-pixel-times-credit-card-mov",
+      "title": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHI0dG45NEVoVTNGeGczbUkwRVZpV0JWYk52TkxPVk5GRktkNkItUVFGa001NnlYZEdXYmVyQ0xOUFdwYjZZdUFsZXBISnctQ1RVNm1RdTZSQWk4c21ZTktCWDhIdzQ2OWJiYUtQaVBEMkdEUjRpMzlhOXhCYUtlMmtqRGdLYVRnQXNBbUxVcFhieG5YSFExMlY4TEdObHNLTVlhQ0xUdlVVbFcwLTVOdWZRRmo1U29zYTJoYnkteWY5aGVfSkU5aDVB0gHPAUFVX3lxTE9PTlU5SmNSY05zaG1LSER6dnB6ekg3d3JCRE41Vi1aRnZsSzM0ejFBUWhBbjVwRXVBM1h2eXBnUEVOQndKMUppRDZzblhLMlBBWG00WnhTX2pmVXN5eUZLY2hYY19RMUhsZTZfUHN1VFRhb3ZvNk1ld2JadlVqWmdCT0x0bTNQdEdDeURnbVVYX2pTdXdTV295UmJFR1RBUkxiWGl5T0ZhcWFaTnNfTndTTGpRdENwLXdDakVHVjBCTmRoTjZucmp5WVhHQnJSaw?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Free Press Journal)",
+      "summary": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer Free Press Journal",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
     }
   ],
   "upcomingDiscovered": [
@@ -282,7 +282,7 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-17"
     },
     {
       "slug": "live-hdfc-bank-launches-pixel-times-credit-card-for-indian-users",
@@ -298,12 +298,12 @@
       "sourceTitle": "Google News India (Newz Daddy)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-16"
+      "lastVerified": "2026-12-17"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-16T11:56:11.797Z",
+    "checkedAt": "2026-12-17T06:37:19.062Z",
     "sampleChecked": 20,
-    "reachable": 19
+    "reachable": 20
   }
 }
