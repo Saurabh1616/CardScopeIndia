@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-18T05:54:34.067Z",
-  "dataDate": "18 Dec 2026",
+  "lastSyncedAt": "2026-12-19T05:43:41.541Z",
+  "dataDate": "19 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -18,7 +18,7 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 20
+      "itemsFound": 17
     }
   ],
   "feedUpdates": [
@@ -26,7 +26,7 @@
       "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
       "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
       "impact": "positive",
@@ -80,16 +80,6 @@
       "bankSlug": "axis"
     },
     {
-      "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
-      "title": "Amex Credit Card India: Cards, Fees, Eligibility and Payment - Univest",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0dYUkpCTzVvSVpEYjVNMFotTmJpcUFPbzE5V2xfdWI3emU5YVNqU0Z1RTVqZmlEYXloeGlEVVZFbUJoUEdjbzJEV3lGX3V6cVdnSmM3LXNyX1R5ZDRzRk1kOVJkd0xZR2RYb05hOFZPQQ?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "Amex Credit Card India: Cards, Fees, Eligibility and Payment Univest",
-      "impact": "neutral",
-      "bankSlug": "amex"
-    },
-    {
       "id": "google-news-india-sbi-cards-launches-co-branded-google-pay-flex-",
       "title": "SBI Cards launches co-branded Google Pay Flex SBI Card - scanx.trade",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTRjcFg5OGtSaUFCQnpCd3doSzViajNnUGpvLV9XVkdjcDZOLTBGOTVSTk00eTl6M3hNak9MdnpZUndjOGktcVhrbU9pV1BOZGRlbmx1a1V2REtZcjlURXNVd3VfMlFxeXlqdHI3eTJWcWlQSUVHVWJiZUlWRjZpa1JLNWQzc3JzTERWSWI4dWwwMm1QQW5jWDZLY3MxOVBJbUE4ejRSOHhBYWxmWUJ6Zg?oc=5",
@@ -98,6 +88,16 @@
       "summary": "SBI Cards launches co-branded Google Pay Flex SBI Card scanx.trade",
       "impact": "neutral",
       "bankSlug": "sbi-card"
+    },
+    {
+      "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
+      "title": "Amex Credit Card India: Cards, Fees, Eligibility and Payment - Univest",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0dYUkpCTzVvSVpEYjVNMFotTmJpcUFPbzE5V2xfdWI3emU5YVNqU0Z1RTVqZmlEYXloeGlEVVZFbUJoUEdjbzJEV3lGX3V6cVdnSmM3LXNyX1R5ZDRzRk1kOVJkd0xZR2RYb05hOFZPQQ?oc=5",
+      "published": "2026-12-16",
+      "sourceTitle": "Google News India (Univest)",
+      "summary": "Amex Credit Card India: Cards, Fees, Eligibility and Payment Univest",
+      "impact": "neutral",
+      "bankSlug": "amex"
     },
     {
       "id": "google-news-india-hsbc-credit-card-india-types-fees-apply-and-bi",
@@ -110,15 +110,6 @@
       "bankSlug": "hsbc"
     },
     {
-      "id": "google-news-india-credit-cards-built-for-doctors-in-india-benefi",
-      "title": "Credit Cards Built for Doctors in India – Benefits, Eligibility and How to Apply - Airtel",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxYmVYSUhWLTV2YkVja3pBSi1oM3ZlNi15NER6NGFMWjJOZ2RXcHBLM1EwVVpFbktRRTVqWFJRaDZEeEpQVGxLeHBabmQ2TVEzZDlDaWN6MDNIODVOTVNpNmdvUVUwNjJ5bFk2RnZyNE8?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (Airtel)",
-      "summary": "Credit Cards Built for Doctors in India – Benefits, Eligibility and How to Apply Airtel",
-      "impact": "neutral"
-    },
-    {
       "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
       "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McFNUSWdvT1Z3a2I0ZlhISFFKd1ZFMWJmaThBTElYZk1OYlpmNmZFTmdNY0FqZE1PMWgyTV9aQUNXSzdLdFRoU1dyeEdRS0NSQ0RKenZJcVBZcGFHTW5ta3ZpZHlwaXJ4U3lrRnlJZUFhZw?oc=5",
@@ -127,15 +118,6 @@
       "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
       "impact": "positive",
       "bankSlug": "sbi-card"
-    },
-    {
-      "id": "google-news-india-pay-tax-gst-passport-fees-via-rupay-credit-car",
-      "title": "Pay Tax, GST, Passport Fees via RuPay Credit Card on UPI - TechnoSports Media Group",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHZoN1E2dHV4RkhPdzhoN3NEQ1lBVTBlYzFvMTlHUk1wUWI2X0oyRTZfZVQyU25Udmxsem9uWU9SMVhZOEh2NnB4bml0aGRIRkxTemZVU3FldXc3aVIySTBoSUJlekQ1aTlCM3l4dE9VTDRDeGlYNjNGU1F5T09CR0VXcjh4aXNPMGc?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (TechnoSports Media Group)",
-      "summary": "Pay Tax, GST, Passport Fees via RuPay Credit Card on UPI TechnoSports Media Group",
-      "impact": "neutral"
     },
     {
       "id": "cardinsider-hdfc-bank-smartbuy-credit-card-offers",
@@ -183,15 +165,6 @@
       "published": "2026-12-14",
       "sourceTitle": "CardInsider",
       "summary": "Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up. Because of this, many travelers prefer using reliable and affordable eSIM...",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-credit-card-upi-explained-why-only-rupay-runs-",
-      "title": "Credit Card UPI Explained: Why Only RuPay Runs on UPI - Indian Television Dot Com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaUtwQy1Oc2hBZTBsWHF4aHFPVXdrdlY5X0VZb0JiZC1kMWtwQkI1cGp5a043cmlUbDZqZ0V5eXhWeEU0OEk4TERlVWxSZVVsMGVPYlhMTTd2dTZ3YV83WlRfbWJpVF9tbGQ4QVg0V1cxWFIzN3I5YVBWbXdMVnVIZjRLOFoyN3RxZ3FqWlUwNA?oc=5",
-      "published": "2026-12-14",
-      "sourceTitle": "Google News India (Indian Television Dot Com)",
-      "summary": "Credit Card UPI Explained: Why Only RuPay Runs on UPI Indian Television Dot Com",
       "impact": "neutral"
     },
     {
@@ -244,6 +217,26 @@
       "impact": "positive"
     },
     {
+      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
+      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
+      "published": "2026-12-10",
+      "sourceTitle": "Google News India (bfsi.economictimes.indiatimes.com)",
+      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com",
+      "impact": "positive",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-times-internet-unveil-pixel-credit-c",
+      "title": "HDFC Bank, Times Internet unveil Pixel credit card - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHVpVzU3SWZWWWdWcTdvNHlOanpJR2ROTDd4WUpsQjgxck1Db1hMWlBTR3YwbHpuaFRRY2FlajhjcElfRVRDY3BMUFBZWHlVM1JqQmUtZERQVG1RRDFUYzFuMWtVYUYzNFhGd28xNkp0Rk45WUVfLWEyR0U3NWlOSkl6SURtemdGZ2ZCUnlSSGZnNmF0WDEwb3huMnNRMUNmVGd5N2pwZXptY21FQ0lFWEQyZlFkVnBFQjRWb1hCN3hqVW1KaFRTWHE3cmZlWnRYLUHSAdcBQVVfeXFMUEJnLW9pX2xOMGtpZEVtakE1NmVTc1pNbmFoRFFwdVBrcm5DbE8wcEZoc2dISjBDcS1qRUpsbjkydG1zRkJyb0lManB5aG9qU3dvU2duT0tOU1ZfZ2hTaDN2ckx5aGFKUjBWdkVGZHhYdzd1b2NjVGExM25PNmluS0dWREhsTXhJX2N2ZHp0TzFEX0Qtd2d0RDg2Ykg2a3ZpVmozV09jbG9XdEFrbGxnVjc0SklINEpzN2dLc3ZoaGNfTk5aeUo0d0tjenpsZnQ2RUNyakZ2N3c?oc=5",
+      "published": "2026-12-10",
+      "sourceTitle": "Google News India (The Economic Times)",
+      "summary": "HDFC Bank, Times Internet unveil Pixel credit card The Economic Times",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
       "id": "google-news-india-hdfc-bank-times-internet-and-mastercard-launch",
       "title": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2lOUl9FOHo0Q1VhYWF5dk5ZT0VDNEdNVDI1WDBSZTd2ZVd2akFrc2U5YjZZVmFfMHFIS0RUT3VvX29lNTBvUjcyeVVPMVVodXFNbnFVM3BmaVBDb19BWnBKLU56V0owbGt6emd5NUljRnFGX3BIZjZDaUt2QlU3ZGRvakVwZ1RydHZBQnBkNkE0RzU2SHd5VVprQkxtSm9BWUcydk10M2oybHFiWkpOT1BBMXcyZlNMdHkta1FmX0xmNHFDbmV4VVNrT3diM2J3YzZFVXln0gHbAUFVX3lxTFBVNHVEQUVNd29iaWtiaVhMajBvYVJQVjZHU0pDSU91TTdHdjZCWF9GYzlCYWhlVUZJaE52N2owLVZsZ0pzaUd0dS1HLXZuclFzWEUzenRpSmdZV05peVdnX3V5djJFZE9jOUNfVTRsNUx6bXFnTGRZWE1iMG9xVkw4UWN3dWNHV203cUEzenlGOW81YklpQThDZFJRVUVfd0ozM3BYVW90LWJYZ1pRRlFaUTVxaXIyeExtdHM1WnppOWxhZkNxZkZ1WDJ6dFdjYUNFckMxVVNCZk5HZw?oc=5",
@@ -254,12 +247,22 @@
       "bankSlug": "hdfc"
     },
     {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
-      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
+      "id": "google-news-india-introducing-india-s-first-entertainment-led-cr",
+      "title": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdGl1SjdYeGxnalZGT3dodWJWeVloUkhkSmU2b2MteTJKRUVsOUc2VUpzSldBa1lGQk1oaVdPYkNyeC1XNUZVYy0yY01yQ3dhWlVjSnZQd19JVTNHSnFrU1RmZHBWTVpGeUNaelNNSWxORll3WW9UWVo3R2JYYzJreWlFWGp1REs0RTAwOUpuMGhwTDlrLTVHRTRqem5CYkUtQ1JKVWpGQ3B6X2ctRHpBdGE5MFVneGk1YXJ3dEs4YldGeHB4T05vbGplVC1tWU5vaW1UNUdSQlBjVEp2NjNUeEJKV0JVQ3FKcHBNRVdoaFd0LTExaHfSAfsBQVVfeXFMTkZ2MWl4SGxfMHVLb3BQX2ltVk1SQjJybW9hSV9YdWZ1VkZBeG5YdTBtc3RHOTlTZV9rTkJHeFEzNVhlVzRTT2V2aG5LTWVESWQ3Qjhua3hOQzFCRFVKRV83ZjNudC15a1didFBqTnJXd0VkbXVYWXpZUFpJbG9uQS1Xd3paTm9GUXhHYXlGUFE2dHdnRU9WaFJHbEJYMFE1WllYM1R6ZTg5X1dQRE1TakxmeVhJNDVfa2o2enpTSVFJeUVHYWNqQXNoSzhNNURQLWMwOXJKR3JzVFBDbkFFQW84b3BlV1loN3phTkZrREo2Y0NMcFZvZTBrWjA?oc=5",
       "published": "2026-12-09",
-      "sourceTitle": "Google News India (bfsi.economictimes.indiatimes.com)",
-      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com",
+      "sourceTitle": "Google News India (Moneycontrol.com)",
+      "summary": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard Moneycontrol.com",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-times-internet-launch-credit-card-wi",
+      "title": "HDFC Bank, Times Internet launch credit card with entertainment benefits - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQndmUjVFNXdYdUJQcTM2MmU0cU15amxhMlV5V1Z4RW84dVFTOV90WE5qQWdPSEVVQ2xUU1Y5V0xlaThzUDRoZ0ZuNnozSzhTazRYQU5yZlRnWlp2bGl3VjJlVktrdi1jMDRwRWwxMWs2b1ZuTW5TS0N1OW5OUWRIM0M1b3QyZ3dHblVzXzgzc04zV2lCaGQzVjdZVEFTQTNvcmNRRjZsSFVILVl1cVVPNS1iMUNxbHY5cEctYmhGWm9TcnlScTJhdW9heTlGZE5TYU1samNjNNIB3AFBVV95cUxNendjRDRoc1c4eTJ3MzdlNllidFAxSS1uNHNpYTVDUzY3WEVuTnRQSHZhNVZXR1JnRVliakVzcFZpcFp2MTh6RXdGRlNlU2RmQXRWd0FDV0h3WkdndFlBWnRmMWZFZGZoUlQ1WmwyN0QwQzZZZjFWMVBFTEpJeWN4clNBMlNHVXFuZUY1Y1ZpTXQ0bEFVdTY4V3gyNjFkd0VIZzlBdFl5Wkt4UExNeWQxM1lQNGRnVzN4SkNzMFNiR3VjY3ZUbkRMeVdzUVRYalk1cDR2Vml1NHBEY1Zk?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Business Standard)",
+      "summary": "HDFC Bank, Times Internet launch credit card with entertainment benefits Business Standard",
       "impact": "positive",
       "bankSlug": "hdfc"
     }
@@ -270,7 +273,7 @@
       "name": "Air India and SBI Card to Launch Co-Branded Credit Card",
       "bankSlug": "sbi-card",
       "status": "Reported",
-      "announced": "2026-12-17",
+      "announced": "2026-12-18",
       "expectedLaunch": "Launch timeline not yet confirmed",
       "confirmedFeatures": [],
       "expectedFeatures": [
@@ -279,11 +282,11 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-18"
+      "lastVerified": "2026-12-19"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-18T05:54:34.067Z",
+    "checkedAt": "2026-12-19T05:43:41.541Z",
     "sampleChecked": 20,
     "reachable": 20
   }
