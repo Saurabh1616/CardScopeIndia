@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-19T05:43:41.541Z",
-  "dataDate": "19 Dec 2026",
+  "lastSyncedAt": "2026-12-20T05:39:44.889Z",
+  "dataDate": "20 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -18,7 +18,7 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 17
+      "itemsFound": 16
     }
   ],
   "feedUpdates": [
@@ -78,16 +78,6 @@
       "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments. Whether it’s your electricity bill, water bill or gas booking, these are expenses we all h...",
       "impact": "neutral",
       "bankSlug": "axis"
-    },
-    {
-      "id": "google-news-india-sbi-cards-launches-co-branded-google-pay-flex-",
-      "title": "SBI Cards launches co-branded Google Pay Flex SBI Card - scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTRjcFg5OGtSaUFCQnpCd3doSzViajNnUGpvLV9XVkdjcDZOLTBGOTVSTk00eTl6M3hNak9MdnpZUndjOGktcVhrbU9pV1BOZGRlbmx1a1V2REtZcjlURXNVd3VfMlFxeXlqdHI3eTJWcWlQSUVHVWJiZUlWRjZpa1JLNWQzc3JzTERWSWI4dWwwMm1QQW5jWDZLY3MxOVBJbUE4ejRSOHhBYWxmWUJ6Zg?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (scanx.trade)",
-      "summary": "SBI Cards launches co-branded Google Pay Flex SBI Card scanx.trade",
-      "impact": "neutral",
-      "bankSlug": "sbi-card"
     },
     {
       "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
@@ -265,6 +255,16 @@
       "summary": "HDFC Bank, Times Internet launch credit card with entertainment benefits Business Standard",
       "impact": "positive",
       "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-launches-pixel-times-credit-card-for",
+      "title": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy - Newz Daddy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Newz Daddy)",
+      "summary": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy Newz Daddy",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
     }
   ],
   "upcomingDiscovered": [
@@ -282,11 +282,27 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-19"
+      "lastVerified": "2026-12-20"
+    },
+    {
+      "slug": "live-hdfc-bank-launches-pixel-times-credit-card-for-indian-users",
+      "name": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy",
+      "bankSlug": "hdfc",
+      "status": "Officially announced",
+      "announced": "2026-12-09",
+      "expectedLaunch": "Recently announced",
+      "confirmedFeatures": [],
+      "expectedFeatures": [
+        "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy Newz Daddy"
+      ],
+      "sourceTitle": "Google News India (Newz Daddy)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
+      "sourceTier": 3,
+      "lastVerified": "2026-12-20"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-19T05:43:41.541Z",
+    "checkedAt": "2026-12-20T05:39:44.889Z",
     "sampleChecked": 20,
     "reachable": 20
   }
