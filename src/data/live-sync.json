@@ -1,12 +1,12 @@
 {
-  "lastSyncedAt": "2026-12-20T05:39:44.889Z",
-  "dataDate": "20 Dec 2026",
+  "lastSyncedAt": "2026-12-21T06:18:58.381Z",
+  "dataDate": "21 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
       "url": "https://cardinsider.com/feed/",
       "ok": true,
-      "itemsFound": 10
+      "itemsFound": 0
     },
     {
       "name": "CardExpert",
@@ -18,10 +18,20 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 16
+      "itemsFound": 14
     }
   ],
   "feedUpdates": [
+    {
+      "id": "google-news-india-sbi-cards-launches-co-branded-google-pay-flex-",
+      "title": "SBI Cards launches co-branded Google Pay Flex SBI Card - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTRjcFg5OGtSaUFCQnpCd3doSzViajNnUGpvLV9XVkdjcDZOLTBGOTVSTk00eTl6M3hNak9MdnpZUndjOGktcVhrbU9pV1BOZGRlbmx1a1V2REtZcjlURXNVd3VfMlFxeXlqdHI3eTJWcWlQSUVHVWJiZUlWRjZpa1JLNWQzc3JzTERWSWI4dWwwMm1QQW5jWDZLY3MxOVBJbUE4ejRSOHhBYWxmWUJ6Zg?oc=5",
+      "published": "2026-12-19",
+      "sourceTitle": "Google News India (scanx.trade)",
+      "summary": "SBI Cards launches co-branded Google Pay Flex SBI Card scanx.trade",
+      "impact": "neutral",
+      "bankSlug": "sbi-card"
+    },
     {
       "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
       "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
@@ -49,35 +59,6 @@
       "sourceTitle": "Google News India (Outlook India)",
       "summary": "Lifetime Free Credit Cards In India: What They Offer And Who Should Get One Outlook India",
       "impact": "positive"
-    },
-    {
-      "id": "google-news-india-best-credit-cards-in-india-how-to-pick-the-rig",
-      "title": "Best Credit Cards In India: How To Pick The Right Card For Your Spending - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGMtRWttMExHWUx1aWlBRHU4NzE2YkNodXM3aEdhckJBdDA4ckVUWVpXclRzM0lnaDI3a09DV0IyNllraU9sSUJTeGZfVXdHTUxfcDFRTVVJTi0wOFFaZk56Qjd5TUNxMHlQQ3ZpSkZZS1BuckR6Q0c1aXV5dWNvU2Z0OURhV3A5U3pHZjB3ZERwaTVieDFhVXZNcWFqXzRENnJrMjZoVWhtTmhnU0dzb3NJX2VrNVHSAbwBQVVfeXFMT3dpRXNLOGFiQ0w1VEJVN0lrcXM3cm1EMTVUN3NWWmdNQUJ1aEs2bHFlRTF0RGlmYnYxc0F1YnJCUUF2UVVmYmVfZFJqWmxZdTVpTFF4M2RyVUhBNHZwOEMybV9zMHMtSjNnQWN1SVk1ZzQwRTFDM0YtQzFkT2xDeW9CM0RWaGFSaGIteVdaYVhxQ0VzUWZ5bzd6Rk10U2NCQVY0V291SW9mMzVRZ05EMnF5MXN3LUs0QmIzOHM?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (Free Press Journal)",
-      "summary": "Best Credit Cards In India: How To Pick The Right Card For Your Spending Free Press Journal",
-      "impact": "neutral"
-    },
-    {
-      "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
-      "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
-      "url": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
-      "published": "2026-12-16",
-      "sourceTitle": "CardInsider",
-      "summary": "IndusInd Bank is offering 50% cashback on forex markup fees charged on international transactions made using its credit cards. The campaign is valid from December 7, 2026, to January 31, 2027, and is available to sele...",
-      "impact": "neutral",
-      "bankSlug": "indusind"
-    },
-    {
-      "id": "cardinsider-earn-up-to-250-edge-reward-points-with-axis-bank-cre",
-      "title": "Earn Up to 250 EDGE Reward Points With Axis Bank Credit Card Bill Payment Offer",
-      "url": "https://cardinsider.com/blog/axis-bank-credit-card-bill-payment-offer/",
-      "published": "2026-12-16",
-      "sourceTitle": "CardInsider",
-      "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments. Whether it’s your electricity bill, water bill or gas booking, these are expenses we all h...",
-      "impact": "neutral",
-      "bankSlug": "axis"
     },
     {
       "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
@@ -110,16 +91,6 @@
       "bankSlug": "sbi-card"
     },
     {
-      "id": "cardinsider-hdfc-bank-smartbuy-credit-card-offers",
-      "title": "HDFC Bank SmartBuy Credit Card Offers",
-      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
-      "published": "2026-12-15",
-      "sourceTitle": "CardInsider",
-      "summary": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card t...",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
       "id": "google-news-india-best-fuel-credit-card-in-india-2026-rewards-fe",
       "title": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings - Univest",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wS3RSSW5jNEhhUmxXLXlWLW5FVGZWUVVEbk01LS1ROG15SF9GTVYzUFRKSmlzMzAybjEyUm5tZTQtbHBFMmx4Q0oxY00xQkhnSm1xZGNlWU5kRDUzQmRrdzhsQmZKaXU1?oc=5",
@@ -129,75 +100,6 @@
       "impact": "neutral"
     },
     {
-      "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
-      "title": "Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards",
-      "url": "https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/",
-      "published": "2026-12-14",
-      "sourceTitle": "CardInsider",
-      "summary": "For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India. This is an excellent offer for anyone planning to fly with Air India. One of the key highlights of...",
-      "impact": "neutral",
-      "bankSlug": "amex"
-    },
-    {
-      "id": "cardinsider-itq-indusind-co-branded-credit-card-launched-for-tra",
-      "title": "ITQ IndusInd Co-Branded Credit Card Launched for Travel Agencies",
-      "url": "https://cardinsider.com/blog/itq-indusind-co-branded-credit-card-launched/",
-      "published": "2026-12-14",
-      "sourceTitle": "CardInsider",
-      "summary": "IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the travel ecosystem. The ca...",
-      "impact": "neutral",
-      "bankSlug": "indusind"
-    },
-    {
-      "id": "cardinsider-get-free-esims-with-visa-and-mastercard-credit-cards",
-      "title": "Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip",
-      "url": "https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/",
-      "published": "2026-12-14",
-      "sourceTitle": "CardInsider",
-      "summary": "Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up. Because of this, many travelers prefer using reliable and affordable eSIM...",
-      "impact": "neutral"
-    },
-    {
-      "id": "cardinsider-get-10-instant-discount-on-myntra-end-of-reason-sale",
-      "title": "Get 10% Instant Discount on Myntra End of Reason Sale With Yes Bank Credit Cards",
-      "url": "https://cardinsider.com/blog/yes-bank-credit-card-offer-myntra-end-of-reason-sale/",
-      "published": "2026-12-11",
-      "sourceTitle": "CardInsider",
-      "summary": "Myntra’s End of Reason Sale is a good opportunity to shop for winter essentials, clothing, footwear and accessories at discounted prices. Adding to the ongoing sale benefits, YES Bank credit cardholders can now enjoy...",
-      "impact": "neutral",
-      "bankSlug": "yes"
-    },
-    {
-      "id": "cardinsider-phonepe-hdfc-bank-uno-and-ultimo-credit-cards-now-li",
-      "title": "PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time",
-      "url": "https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available with zero joining and...",
-      "impact": "positive",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "cardinsider-idfc-first-millennia-vs-axis-my-zone-credit-card",
-      "title": "IDFC First Millennia Vs Axis My Zone Credit Card",
-      "url": "https://cardinsider.com/blog/idfc-first-millennia-vs-axis-my-zone-credit-card/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "The IDFC FIRST Millennia Credit Card is one of the top lifetime-free (LTF) credit cards available in India today. With its well-designed reward system and practical lifestyle benefits, it’s a wise choice for everyday...",
-      "impact": "neutral",
-      "bankSlug": "axis"
-    },
-    {
-      "id": "cardinsider-10-discount-on-klook-bookings-with-au-bank-credit-ca",
-      "title": "10% Discount on Klook Bookings with AU Bank Credit Cards",
-      "url": "https://cardinsider.com/blog/au-bank-credit-card-klook-discount/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "AU Bank credit cardholders can save on their travel bookings through Klook, a platform offering travel activities, tourist attractions, transportation, and experiences across popular destinations worldwide. Under the...",
-      "impact": "neutral",
-      "bankSlug": "au"
-    },
-    {
       "id": "google-news-india-zero-forex-markup-credit-cards-in-india-2026-y",
       "title": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide - NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMk9qOEVYb2tpbUE2OFNMU1J6X19JVEZZZUFwMjlQcWQwdXZOUU1pb3o5a0NQdTZRRDBNcVJ2ejBfTzlqV1Y5Y01icmV5TTItOURHeF9VMDRkdkktZTB2RkNQaGNLZDFwMlhBal8xbllSTVU3RGtnWkFHOWh5V3dqVTdhSTFINUJZOXN5TWZwN2tlT0hGUUZ1cjBHanAxTXVfeHloQ0hmcDQwR25jWUI3ejdnekRHNUZR0gHAAUFVX3lxTE9CTFVWTmtlRWhscEdocUhZaGdFenlwcGw1ckZsazBWWkpkTzBhSlZ4RHRhUVR5aTBZeEJodEk1c1MwekliZW0zdGRCVlZQb2hiT19Kd3BKN2J5WW9oamFsdGd0Q1E1V3hiTUZfWFRibzFzblZ3UEFDcU15bzA0WkxCTDE2SnRhaEpGTU5pVDNEUEt0LU1fc0MzbVpiYWxYdGtSVnlkVVItSkwxZFpwX0ltcjFwOWE0UFZSOVk4dWphdQ?oc=5",
@@ -205,16 +107,6 @@
       "sourceTitle": "Google News India (NDTV Profit)",
       "summary": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide NDTV Profit",
       "impact": "positive"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
-      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (bfsi.economictimes.indiatimes.com)",
-      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com",
-      "impact": "positive",
-      "bankSlug": "hdfc"
     },
     {
       "id": "google-news-india-hdfc-bank-times-internet-unveil-pixel-credit-c",
@@ -239,21 +131,11 @@
     {
       "id": "google-news-india-introducing-india-s-first-entertainment-led-cr",
       "title": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdGl1SjdYeGxnalZGT3dodWJWeVloUkhkSmU2b2MteTJKRUVsOUc2VUpzSldBa1lGQk1oaVdPYkNyeC1XNUZVYy0yY01yQ3dhWlVjSnZQd19JVTNHSnFrU1RmZHBWTVpGeUNaelNNSWxORll3WW9UWVo3R2JYYzJreWlFWGp1REs0RTAwOUpuMGhwTDlrLTVHRTRqem5CYkUtQ1JKVWpGQ3B6X2ctRHpBdGE5MFVneGk1YXJ3dEs4YldGeHB4T05vbGplVC1tWU5vaW1UNUdSQlBjVEp2NjNUeEJKV0JVQ3FKcHBNRVdoaFd0LTExaHfSAfsBQVVfeXFMTkZ2MWl4SGxfMHVLb3BQX2ltVk1SQjJybW9hSV9YdWZ1VkZBeG5YdTBtc3RHOTlTZV9rTkJHeFEzNVhlVzRTT2V2aG5LTWVESWQ3Qjhua3hOQzFCRFVKRV83ZjNudC15a1didFBqTnJXd0VkbXVYWXpZUFpJbG9uQS1Xd3paTm9GUXhHYXlGUFE2dHdnRU9WaFJHbEJYMFE1WllYM1R6ZTg5X1dQRE1TakxmeVhJNDVfa2o2enpTSVFJeUVHYWNqQXNoSzhNNURQLWMwOXJKR3JzVFBDbkFFQW84b3BlV1loN3phTkZrREo2Y0NMcFZvZTBrWjA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdGl1SjdYeGxnalZGT3dodWJWeVloUkhkSmU2b2MteTJKRUVsOUc2VUpzSldBa1lGQk1oaVdPYkNyeC1XNUZVYy0yY01yQ3dhWlVjSnZQd19JVTNHSnFrU1RmZHBWTVpGeUNaelNNSWxORll3WW9UWVo3R2JYYzJreWlFWGp1REs0RTAwOUpuMGhwTDlrLTVHRTRqem5CYkUtQ1JKVWpGQ3B6X2ctRHpBdGE5MFVneGk1YXJ3dEs4YldGeHB4T05vbGplVC1tWU5vaW1UNUdSQlBjVEp2NjNUeEJKV0JVQ3FKcHBNRVdoaFd0LTExaHc?oc=5",
       "published": "2026-12-09",
       "sourceTitle": "Google News India (Moneycontrol.com)",
       "summary": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard Moneycontrol.com",
       "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-credit-card-wi",
-      "title": "HDFC Bank, Times Internet launch credit card with entertainment benefits - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQndmUjVFNXdYdUJQcTM2MmU0cU15amxhMlV5V1Z4RW84dVFTOV90WE5qQWdPSEVVQ2xUU1Y5V0xlaThzUDRoZ0ZuNnozSzhTazRYQU5yZlRnWlp2bGl3VjJlVktrdi1jMDRwRWwxMWs2b1ZuTW5TS0N1OW5OUWRIM0M1b3QyZ3dHblVzXzgzc04zV2lCaGQzVjdZVEFTQTNvcmNRRjZsSFVILVl1cVVPNS1iMUNxbHY5cEctYmhGWm9TcnlScTJhdW9heTlGZE5TYU1samNjNNIB3AFBVV95cUxNendjRDRoc1c4eTJ3MzdlNllidFAxSS1uNHNpYTVDUzY3WEVuTnRQSHZhNVZXR1JnRVliakVzcFZpcFp2MTh6RXdGRlNlU2RmQXRWd0FDV0h3WkdndFlBWnRmMWZFZGZoUlQ1WmwyN0QwQzZZZjFWMVBFTEpJeWN4clNBMlNHVXFuZUY1Y1ZpTXQ0bEFVdTY4V3gyNjFkd0VIZzlBdFl5Wkt4UExNeWQxM1lQNGRnVzN4SkNzMFNiR3VjY3ZUbkRMeVdzUVRYalk1cDR2Vml1NHBEY1Zk?oc=5",
-      "published": "2026-12-09",
-      "sourceTitle": "Google News India (Business Standard)",
-      "summary": "HDFC Bank, Times Internet launch credit card with entertainment benefits Business Standard",
-      "impact": "positive",
       "bankSlug": "hdfc"
     },
     {
@@ -265,6 +147,36 @@
       "summary": "HDFC Bank Launches Pixel Times Credit Card For Indian Users - Newz Daddy Newz Daddy",
       "impact": "neutral",
       "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-launches-pixel-times-credit-card-mov",
+      "title": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHI0dG45NEVoVTNGeGczbUkwRVZpV0JWYk52TkxPVk5GRktkNkItUVFGa001NnlYZEdXYmVyQ0xOUFdwYjZZdUFsZXBISnctQ1RVNm1RdTZSQWk4c21ZTktCWDhIdzQ2OWJiYUtQaVBEMkdEUjRpMzlhOXhCYUtlMmtqRGdLYVRnQXNBbUxVcFhieG5YSFExMlY4TEdObHNLTVlhQ0xUdlVVbFcwLTVOdWZRRmo1U29zYTJoYnkteWY5aGVfSkU5aDVB0gHPAUFVX3lxTE9PTlU5SmNSY05zaG1LSER6dnB6ekg3d3JCRE41Vi1aRnZsSzM0ejFBUWhBbjVwRXVBM1h2eXBnUEVOQndKMUppRDZzblhLMlBBWG00WnhTX2pmVXN5eUZLY2hYY19RMUhsZTZfUHN1VFRhb3ZvNk1ld2JadlVqWmdCT0x0bTNQdEdDeURnbVVYX2pTdXdTV295UmJFR1RBUkxiWGl5T0ZhcWFaTnNfTndTTGpRdENwLXdDakVHVjBCTmRoTjZucmp5WVhHQnJSaw?oc=5",
+      "published": "2026-12-09",
+      "sourceTitle": "Google News India (Free Press Journal)",
+      "summary": "HDFC Bank Launches Pixel Times Credit Card, Movie Discounts And Up To 10X Rewards On Offer Free Press Journal",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
+      "title": "Federal Bank to Acquire Standard Chartered’s Select Credit Card Customers in India",
+      "url": "https://www.cardexpert.in/federal-bank-to-buy-part-of-stan-chart-india-credit-cards/",
+      "published": "2026-04-30",
+      "sourceTitle": "CardExpert",
+      "summary": "Federal Bank said on 30th April 2026 that its board has approved a plan to buy a select portfolio of retail credit cards from Standard Chartered Bank’s India unit. The financial terms have not been shared, and Federal...",
+      "impact": "neutral",
+      "bankSlug": "federal"
+    },
+    {
+      "id": "cardexpert-best-bobcard-credit-cards-in-india",
+      "title": "Best BOBCard Credit Cards in India",
+      "url": "https://www.cardexpert.in/best-bob-credit-cards-india/",
+      "published": "2026-04-27",
+      "sourceTitle": "CardExpert",
+      "summary": "BOBCARD, the credit card arm of Bank of Baroda, is the 2nd largest public sector bank in credit card issuance and the 8th largest among all banks in India, as of writing this article. BOBCARD is aspiring to break into...",
+      "impact": "neutral",
+      "bankSlug": "bob"
     }
   ],
   "upcomingDiscovered": [
@@ -282,7 +194,7 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-21"
     },
     {
       "slug": "live-hdfc-bank-launches-pixel-times-credit-card-for-indian-users",
@@ -298,11 +210,11 @@
       "sourceTitle": "Google News India (Newz Daddy)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-20"
+      "lastVerified": "2026-12-21"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-20T05:39:44.889Z",
+    "checkedAt": "2026-12-21T06:18:58.381Z",
     "sampleChecked": 20,
     "reachable": 20
   }
