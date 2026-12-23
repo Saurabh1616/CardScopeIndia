@@ -8,8 +8,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SITE } from "@/lib/site";
 
-// Re-read data (Supabase) at most hourly; with seed data the pages are fully static.
-export const revalidate = 3600;
+// Re-read data (Supabase) at most once daily (matches sync-cards workflow); with seed data pages are static.
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
