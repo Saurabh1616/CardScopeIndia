@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-22T07:01:57.077Z",
-  "dataDate": "22 Dec 2026",
+  "lastSyncedAt": "2026-12-23T06:33:02.366Z",
+  "dataDate": "23 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -22,6 +22,34 @@
     }
   ],
   "feedUpdates": [
+    {
+      "id": "cardinsider-pnb-credit-card-christmas-spending-offer-2026-earn-u",
+      "title": "PNB Credit Card Christmas Spending Offer 2026 – Earn Up to 3,000 Bonus Reward Points",
+      "url": "https://cardinsider.com/blog/pnb-credit-card-christmas-offer-earn-bonus-reward-points/",
+      "published": "2026-12-22",
+      "sourceTitle": "CardInsider",
+      "summary": "Punjab National Bank (PNB) has rolled out a limited-period Christmas offer for its credit cardholders, allowing them to earn bonus Reward Points on eligible spending between December 19 and December 31, 2026. Under th...",
+      "impact": "positive"
+    },
+    {
+      "id": "cardinsider-earn-10x-reward-points-on-daily-spends-of-10-000-wit",
+      "title": "Earn 10X Reward Points on Daily Spends of ₹10,000 with Federal Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/federal-bank-credit-card-10x-reward-points-offer/",
+      "published": "2026-12-22",
+      "sourceTitle": "CardInsider",
+      "summary": "Federal Bank has rolled out a limited-period 10X Reward Points campaign for select credit cardholders, allowing them to earn accelerated rewards on eligible purchases made between December 21 and December 31, 2026. Un...",
+      "impact": "neutral",
+      "bankSlug": "federal"
+    },
+    {
+      "id": "google-news-india-best-lifetime-free-credit-cards-in-india-money",
+      "title": "Best Lifetime Free Credit Cards in India - Moneyexcel",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NGplVnl0WHNuOEtIc2RjSzl2WWJlWDNBbTExUkxpSVRpU0xkQnVKMnh4b3hOejF0ME0xNlhia01zZHI3c21TX3NsMkhNSUJCbjRBdEw5QnI3OTFWWW1RT3lnUDVEbGlWbHVLeFJHbUNNQQ?oc=5",
+      "published": "2026-12-22",
+      "sourceTitle": "Google News India (Moneyexcel)",
+      "summary": "Best Lifetime Free Credit Cards in India Moneyexcel",
+      "impact": "positive"
+    },
     {
       "id": "cardinsider-win-iphone-18-pro-max-apple-watch-12-airpods-5-apple",
       "title": "Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards",
@@ -68,15 +96,6 @@
       "sourceTitle": "Google News India (CNBC TV18)",
       "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 CNBC TV18",
       "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-lifetime-free-credit-cards-in-india-what-they-",
-      "title": "Lifetime Free Credit Cards In India: What They Offer And Who Should Get One - Outlook India",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLW1ZQVBhT0RIbVRDejVmQTRuUWdFVTdsZGNDQ2NjU0RvaDI5WVQyYjJibTM5TFNjQ1oydXA0MlhmSk5pMzI1WGJYME9kNmVjalBMZl9lWjVzWktrbmZLMHduS0t6cm9xNkJDeGpYYmg4cjFnMWRydjBreXBTMFlabHNwOTRkVkRtdzlmQlRzNE1uZmhTc1hjd2tGdjRUc0NoRUU1emZDNy1zQjJFQnlST0lrYzBHTEIwblpLcTZWYTl4RVNz?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (Outlook India)",
-      "summary": "Lifetime Free Credit Cards In India: What They Offer And Who Should Get One Outlook India",
-      "impact": "positive"
     },
     {
       "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
@@ -177,26 +196,6 @@
       "impact": "neutral"
     },
     {
-      "id": "cardinsider-get-10-instant-discount-on-myntra-end-of-reason-sale",
-      "title": "Get 10% Instant Discount on Myntra End of Reason Sale With Yes Bank Credit Cards",
-      "url": "https://cardinsider.com/blog/yes-bank-credit-card-offer-myntra-end-of-reason-sale/",
-      "published": "2026-12-11",
-      "sourceTitle": "CardInsider",
-      "summary": "Myntra’s End of Reason Sale is a good opportunity to shop for winter essentials, clothing, footwear and accessories at discounted prices. Adding to the ongoing sale benefits, YES Bank credit cardholders can now enjoy...",
-      "impact": "neutral",
-      "bankSlug": "yes"
-    },
-    {
-      "id": "cardinsider-phonepe-hdfc-bank-uno-and-ultimo-credit-cards-now-li",
-      "title": "PhonePe HDFC Bank Uno and Ultimo Credit Cards Now Lifetime Free for a Limited Time",
-      "url": "https://cardinsider.com/blog/phonepe-hdfc-uno-ultimo-credit-cards-lifetime-free/",
-      "published": "2026-12-10",
-      "sourceTitle": "CardInsider",
-      "summary": "PhonePe and HDFC Bank have announced a limited-period offer under which both co-branded credit cards, the PhonePe HDFC Bank Uno Credit Card and PhonePe HDFC Bank Ultimo Credit Card, are available with zero joining and...",
-      "impact": "positive",
-      "bankSlug": "hdfc"
-    },
-    {
       "id": "google-news-india-zero-forex-markup-credit-cards-in-india-2026-y",
       "title": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide - NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMk9qOEVYb2tpbUE2OFNMU1J6X19JVEZZZUFwMjlQcWQwdXZOUU1pb3o5a0NQdTZRRDBNcVJ2ejBfTzlqV1Y5Y01icmV5TTItOURHeF9VMDRkdkktZTB2RkNQaGNLZDFwMlhBal8xbllSTVU3RGtnWkFHOWh5V3dqVTdhSTFINUJZOXN5TWZwN2tlT0hGUUZ1cjBHanAxTXVfeHloQ0hmcDQwR25jWUI3ejdnekRHNUZR0gHAAUFVX3lxTE9CTFVWTmtlRWhscEdocUhZaGdFenlwcGw1ckZsazBWWkpkTzBhSlZ4RHRhUVR5aTBZeEJodEk1c1MwekliZW0zdGRCVlZQb2hiT19Kd3BKN2J5WW9oamFsdGd0Q1E1V3hiTUZfWFRibzFzblZ3UEFDcU15bzA0WkxCTDE2SnRhaEpGTU5pVDNEUEt0LU1fc0MzbVpiYWxYdGtSVnlkVVItSkwxZFpwX0ltcjFwOWE0UFZSOVk4dWphdQ?oc=5",
@@ -206,22 +205,22 @@
       "impact": "positive"
     },
     {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
-      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (bfsi.economictimes.indiatimes.com)",
-      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com",
-      "impact": "positive",
-      "bankSlug": "hdfc"
-    },
-    {
       "id": "google-news-india-hdfc-bank-times-internet-unveil-pixel-credit-c",
       "title": "HDFC Bank, Times Internet unveil Pixel credit card - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHVpVzU3SWZWWWdWcTdvNHlOanpJR2ROTDd4WUpsQjgxck1Db1hMWlBTR3YwbHpuaFRRY2FlajhjcElfRVRDY3BMUFBZWHlVM1JqQmUtZERQVG1RRDFUYzFuMWtVYUYzNFhGd28xNkp0Rk45WUVfLWEyR0U3NWlOSkl6SURtemdGZ2ZCUnlSSGZnNmF0WDEwb3huMnNRMUNmVGd5N2pwZXptY21FQ0lFWEQyZlFkVnBFQjRWb1hCN3hqVW1KaFRTWHE3cmZlWnRYLUHSAdcBQVVfeXFMUEJnLW9pX2xOMGtpZEVtakE1NmVTc1pNbmFoRFFwdVBrcm5DbE8wcEZoc2dISjBDcS1qRUpsbjkydG1zRkJyb0lManB5aG9qU3dvU2duT0tOU1ZfZ2hTaDN2ckx5aGFKUjBWdkVGZHhYdzd1b2NjVGExM25PNmluS0dWREhsTXhJX2N2ZHp0TzFEX0Qtd2d0RDg2Ykg2a3ZpVmozV09jbG9XdEFrbGxnVjc0SklINEpzN2dLc3ZoaGNfTk5aeUo0d0tjenpsZnQ2RUNyakZ2N3c?oc=5",
       "published": "2026-12-10",
       "sourceTitle": "Google News India (The Economic Times)",
       "summary": "HDFC Bank, Times Internet unveil Pixel credit card The Economic Times",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "google-news-india-hdfc-bank-to-issue-1-6-1-8-million-new-credit-",
+      "title": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk5Ya3U5ZEVFM0ZiUkh5TDNQQVh1Um4yMXJ4SUhHZG9FUW0yZzdDZUV4bVhMWGJiTFZUd0tqaDFUNkhORXg1ZTQ2d0NZdGdPUEs1ODBUNzJQR3NyekpaSF9jcW1zWnRaZzMxVVBUSUdqLUlxZ1lZaE94Y2lGdlJpSVJJVEVyVHFaM3NvYVdiNFBWdUtJZGs1Q2w1SFozSl9CczdrOWpB0gGrAUFVX3lxTE9vMzh2SzN3eTFVVGlyUFY0Z0tBNGtHd1Q3TGNIYVo1ME50dnY4a3ZaWkVQeVVNZUZ4S1o2Q3hMd1BTdmlSZDY1bTMwVk1TVUlhaWU3Umx4RkFLc01lZ3VYTS04NFFTbko3Q0NmaThzWlNVdkdMbk1IZmtKWFI0a2h6RVlGT2Jld0pidG1OVVlKZFNRMHg3RmcwOVJadWRobE8zRTRNODdQU3M1WQ?oc=5",
+      "published": "2026-12-10",
+      "sourceTitle": "Google News India (Rediff Money)",
+      "summary": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards Rediff Money",
       "impact": "neutral",
       "bankSlug": "hdfc"
     },
@@ -281,7 +280,7 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-23"
     },
     {
       "slug": "live-hdfc-bank-launches-pixel-times-credit-card-for-indian-users",
@@ -297,12 +296,12 @@
       "sourceTitle": "Google News India (Newz Daddy)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTmhYdFpGU0Q3VjNYSGtwNXBqdXhKS1ZqRi00dURROU4wSVljZXc4clNhZ0NVN0ZwMmdIclJENTNxdktzRlBHMXpVREdHSmZpN1FMZFdZdHdhVDR2eVktWl9ObmFzVS1PNHE4WVVQM0h3R1JlVk5rcXJXbUVRWFRZWkFRVmZNYUIteVJNdnVQUdIBlwFBVV95cUxNQ3UtZUtaZnZTSlZDRE81Ui04dktpenZHQnNTcTFma2UxYV9yMjNEV0tDRGJNLXoySVR2Q1RRdzRmOFNZUGxPYjUxU25iZGNRWjEzMmhXX1N0bjBlUzZCVVVSZVlSam0wUmRTRVJ5WEp2ODNLSmFFVklMdnpZTkxJdmh1WjQ1akFTeGQ4SXc1ZUhDNWhndWJz?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-23"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-22T07:01:57.077Z",
+    "checkedAt": "2026-12-23T06:33:02.366Z",
     "sampleChecked": 20,
-    "reachable": 19
+    "reachable": 20
   }
 }
