@@ -26,7 +26,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${card.name} — fees, rewards, caps & changes`,
     description: card.summary,
     alternates: { canonical: `/cards/${card.slug}` },
-    openGraph: { title: card.name, description: card.summary },
   };
 }
 

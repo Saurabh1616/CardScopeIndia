@@ -15,7 +15,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name} — Compare Indian credit cards with verified data`, template: `%s · ${SITE.name}` },
   description: "Explore, compare, and discover India's credit cards with verified benefits, transparent rewards, and intelligent recommendations.",
+  // Pages that set their own canonical replace this one; "./" resolves to the current page.
+  alternates: { canonical: "./" },
   openGraph: { siteName: SITE.name, type: "website", locale: "en_IN" },
+  twitter: { card: "summary_large_image" },
 };
 
 // Applies the saved theme (light / dark / system) before paint; dark by default.

@@ -1,0 +1,20 @@
+# CardScope India
+
+> Independent comparison of Indian credit cards: fees, rewards, benefits and recent changes.
+
+## Pages
+
+- [All cards](https://cardscopeindia.vercel.app/cards): each card has its own page
+- [Best cards](https://cardscopeindia.vercel.app/best): picks by category
+- [Compare](https://cardscopeindia.vercel.app/compare): up to four cards side by side
+- [Rewards calculator](https://cardscopeindia.vercel.app/calculator)
+- [Card finder](https://cardscopeindia.vercel.app/finder)
+- [Devaluation radar](https://cardscopeindia.vercel.app/changes): recent changes to card benefits
+- [Upcoming cards](https://cardscopeindia.vercel.app/upcoming)
+- [Issuers](https://cardscopeindia.vercel.app/banks)
+- [Methodology](https://cardscopeindia.vercel.app/methodology): sources and how scores work
+
+## Notes
+
+- For education, not financial advice. Fees and offers change; check with the issuing bank before applying.
+- [Source code](https://github.com/Saurabh1616/CardScopeIndia)
