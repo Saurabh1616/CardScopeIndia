@@ -1,12 +1,12 @@
 {
-  "lastSyncedAt": "2026-12-24T06:43:31.830Z",
-  "dataDate": "24 Dec 2026",
+  "lastSyncedAt": "2026-12-25T06:57:58.982Z",
+  "dataDate": "25 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
       "url": "https://cardinsider.com/feed/",
       "ok": true,
-      "itemsFound": 10
+      "itemsFound": 11
     },
     {
       "name": "CardExpert",
@@ -18,10 +18,20 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 15
+      "itemsFound": 13
     }
   ],
   "feedUpdates": [
+    {
+      "id": "cardinsider-indusind-bank-launches-cashin-and-cashin-plus-credit",
+      "title": "IndusInd Bank Launches Cashin and Cashin Plus Credit Cards With Up to 5% Cashback and UPI Benefits",
+      "url": "https://cardinsider.com/blog/indusind-bank-cashin-cashin-plus-credit-cards/",
+      "published": "2026-12-24",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank has introduced two new RuPay credit cards, the IndusInd Bank Cashin Credit Card and IndusInd Bank Cashin Plus Credit Card, targeting customers looking for cashback on everyday spending. Both cards offer...",
+      "impact": "neutral",
+      "bankSlug": "indusind"
+    },
     {
       "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
       "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
@@ -89,6 +99,25 @@
       "impact": "positive"
     },
     {
+      "id": "google-news-india-rupay-credit-cards-in-india-how-to-apply-link-",
+      "title": "RuPay Credit Cards in India: How to Apply, Link to UPI and Choose the Right Card - Lokmat Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUkE3R2thbGRuZmI1aXhvZUV1bk91cWtneTk1bHd3OUFEWDB5VHUyY3g4cmYwSkNSUmlnUWIwaUF2UGNrYURIVE55MGZCNFh4bm1KejkzazlEQ1FRbHRHc2t4bFp2aXlxV2JhdU1takxOSUtObVdBbFgyVkFETFF1Z3lObWFhd1FId1lRWUc5NFdSVnZnTzVGOUk5R0R5UFJOZmdGNE4wUEtpd1NMXzZxcktKZUI5N0N1eG9oZE95Z0tTWknSAcgBQVVfeXFMTWY2SndKb2FvRjdxUk85MkY5SUpRQjM4X3Z1UkpEUmNwNDhwV0FwN2lnLVRJN2t1US1rSU50enRGaTV6cFpPUjRTcTZfbjNUOGZRQWxZMVBiSlpTUFlzcklXbHZfSFJFd2pQLXVjWkY1WGxyU0dzb2dHMlU4YUdGR05oelUtVFdNcS10cGpXWDZLcVJOanpVenA2cnJteV95RzByNUxhQ1FYU1UzNWxmcjJ0TjF3OFdEVEVfaEtBSVN6VmZZenpCeGQ?oc=5",
+      "published": "2026-12-21",
+      "sourceTitle": "Google News India (Lokmat Times)",
+      "summary": "RuPay Credit Cards in India: How to Apply, Link to UPI and Choose the Right Card Lokmat Times",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
+      "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAweDJoWWpLbDhLMkt0TTRYRlRLYmFlVXZOX0dPLWpjeVRJTWtHN0dtZmc0Wm4xMFlGYkJDWnFiMjZlZERVUEJLRk1rb0ZLN1k4MXFtQ3hZY2JBZmdidlQtM01iVE96OFYzMjFDeVJ4bldiRW9GWm92a1Zn?oc=5",
+      "published": "2026-12-19",
+      "sourceTitle": "Google News India (LiveChennai)",
+      "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
+    },
+    {
       "id": "google-news-india-rupay-credit-card-launching-in-december-elets-",
       "title": "RuPay credit card launching in December - Elets BFSI",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3SXZPbkVueFRSRXlfQnV1Q21OZTJtWkU1MlJwM0t2ZzZoV005cHhKelp3OFVmN2VzOFZzOC1EZjRHWTFZdnhLQVFvVzJRNE9PSGQtMUVzcHF3bmZfSnpaOWsxbVpZM3JvVHF6VUR1SFVxYmxGYTFRXw?oc=5",
@@ -107,14 +136,13 @@
       "impact": "neutral"
     },
     {
-      "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
-      "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9td3NaNVp6Y3lBMnBFbWF2enFiMUZpY1pWQXNvN1RDZV9xLUdGbjNzVHhRelNmUHRGTGVMVklOV09XYlZYRFFPbnVNM1F6ak5Xc1VMbUlQalZsZ2pOQVJvMXZ6RlY1MjMyVGFSeHc1T1Fjc29kRUp5T0xNcw?oc=5",
+      "id": "google-news-india-best-credit-cards-in-india-how-to-pick-the-rig",
+      "title": "Best Credit Cards In India: How To Pick The Right Card For Your Spending - Free Press Journal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGMtRWttMExHWUx1aWlBRHU4NzE2YkNodXM3aEdhckJBdDA4ckVUWVpXclRzM0lnaDI3a09DV0IyNllraU9sSUJTeGZfVXdHTUxfcDFRTVVJTi0wOFFaZk56Qjd5TUNxMHlQQ3ZpSkZZS1BuckR6Q0c1aXV5dWNvU2Z0OURhV3A5U3pHZjB3ZERwaTVieDFhVXZNcWFqXzRENnJrMjZoVWhtTmhnU0dzb3NJX2VrNVHSAbwBQVVfeXFMT3dpRXNLOGFiQ0w1VEJVN0lrcXM3cm1EMTVUN3NWWmdNQUJ1aEs2bHFlRTF0RGlmYnYxc0F1YnJCUUF2UVVmYmVfZFJqWmxZdTVpTFF4M2RyVUhBNHZwOEMybV9zMHMtSjNnQWN1SVk1ZzQwRTFDM0YtQzFkT2xDeW9CM0RWaGFSaGIteVdaYVhxQ0VzUWZ5bzd6Rk10U2NCQVY0V291SW9mMzVRZ05EMnF5MXN3LUs0QmIzOHM?oc=5",
       "published": "2026-12-17",
-      "sourceTitle": "Google News India (LiveChennai)",
-      "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
-      "impact": "positive",
-      "bankSlug": "sbi-card"
+      "sourceTitle": "Google News India (Free Press Journal)",
+      "summary": "Best Credit Cards In India: How To Pick The Right Card For Your Spending Free Press Journal",
+      "impact": "neutral"
     },
     {
       "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
@@ -176,6 +204,15 @@
       "impact": "neutral"
     },
     {
+      "id": "google-news-india-india-credit-card-payment-market-size-share-gr",
+      "title": "India Credit Card Payment Market Size, Share & Growth 2035 - IMARC Group",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TWDJ3VjF2OFZwU3VBb2dUck9QRWRTcURRQ0w3RVVIQUdFaDZaYnN1LThPdnlpUVVJbWhzQ2Y3aGozNnJBSGxyckNaaDR6Q1o2WGpVUWF0NUtNSzZITDRLQjhYMDc1MzJQeThJ?oc=5",
+      "published": "2026-12-15",
+      "sourceTitle": "Google News India (IMARC Group)",
+      "summary": "India Credit Card Payment Market Size, Share & Growth 2035 IMARC Group",
+      "impact": "neutral"
+    },
+    {
       "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
       "title": "Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards",
       "url": "https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/",
@@ -214,53 +251,14 @@
       "impact": "neutral"
     },
     {
-      "id": "google-news-india-zero-forex-markup-credit-cards-in-india-2026-y",
-      "title": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMk9qOEVYb2tpbUE2OFNMU1J6X19JVEZZZUFwMjlQcWQwdXZOUU1pb3o5a0NQdTZRRDBNcVJ2ejBfTzlqV1Y5Y01icmV5TTItOURHeF9VMDRkdkktZTB2RkNQaGNLZDFwMlhBal8xbllSTVU3RGtnWkFHOWh5V3dqVTdhSTFINUJZOXN5TWZwN2tlT0hGUUZ1cjBHanAxTXVfeHloQ0hmcDQwR25jWUI3ejdnekRHNUZR0gHAAUFVX3lxTE9CTFVWTmtlRWhscEdocUhZaGdFenlwcGw1ckZsazBWWkpkTzBhSlZ4RHRhUVR5aTBZeEJodEk1c1MwekliZW0zdGRCVlZQb2hiT19Kd3BKN2J5WW9oamFsdGd0Q1E1V3hiTUZfWFRibzFzblZ3UEFDcU15bzA0WkxCTDE2SnRhaEpGTU5pVDNEUEt0LU1fc0MzbVpiYWxYdGtSVnlkVVItSkwxZFpwX0ltcjFwOWE0UFZSOVk4dWphdQ?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (NDTV Profit)",
-      "summary": "Zero Forex Markup Credit Cards In India 2026: Your Complete Guide NDTV Profit",
-      "impact": "positive"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-times-internet-launch-entertainment-",
-      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (bfsi.economictimes.indiatimes.com)",
-      "summary": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com",
-      "impact": "positive",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-times-internet-unveil-pixel-credit-c",
-      "title": "HDFC Bank, Times Internet unveil Pixel credit card - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHVpVzU3SWZWWWdWcTdvNHlOanpJR2ROTDd4WUpsQjgxck1Db1hMWlBTR3YwbHpuaFRRY2FlajhjcElfRVRDY3BMUFBZWHlVM1JqQmUtZERQVG1RRDFUYzFuMWtVYUYzNFhGd28xNkp0Rk45WUVfLWEyR0U3NWlOSkl6SURtemdGZ2ZCUnlSSGZnNmF0WDEwb3huMnNRMUNmVGd5N2pwZXptY21FQ0lFWEQyZlFkVnBFQjRWb1hCN3hqVW1KaFRTWHE3cmZlWnRYLUHSAdcBQVVfeXFMUEJnLW9pX2xOMGtpZEVtakE1NmVTc1pNbmFoRFFwdVBrcm5DbE8wcEZoc2dISjBDcS1qRUpsbjkydG1zRkJyb0lManB5aG9qU3dvU2duT0tOU1ZfZ2hTaDN2ckx5aGFKUjBWdkVGZHhYdzd1b2NjVGExM25PNmluS0dWREhsTXhJX2N2ZHp0TzFEX0Qtd2d0RDg2Ykg2a3ZpVmozV09jbG9XdEFrbGxnVjc0SklINEpzN2dLc3ZoaGNfTk5aeUo0d0tjenpsZnQ2RUNyakZ2N3c?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (The Economic Times)",
-      "summary": "HDFC Bank, Times Internet unveil Pixel credit card The Economic Times",
+      "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
+      "title": "Federal Bank to Acquire Standard Chartered’s Select Credit Card Customers in India",
+      "url": "https://www.cardexpert.in/federal-bank-to-buy-part-of-stan-chart-india-credit-cards/",
+      "published": "2026-04-30",
+      "sourceTitle": "CardExpert",
+      "summary": "Federal Bank said on 30th April 2026 that its board has approved a plan to buy a select portfolio of retail credit cards from Standard Chartered Bank’s India unit. The financial terms have not been shared, and Federal...",
       "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-hdfc-bank-to-issue-1-6-1-8-million-new-credit-",
-      "title": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk5Ya3U5ZEVFM0ZiUkh5TDNQQVh1Um4yMXJ4SUhHZG9FUW0yZzdDZUV4bVhMWGJiTFZUd0tqaDFUNkhORXg1ZTQ2d0NZdGdPUEs1ODBUNzJQR3NyekpaSF9jcW1zWnRaZzMxVVBUSUdqLUlxZ1lZaE94Y2lGdlJpSVJJVEVyVHFaM3NvYVdiNFBWdUtJZGs1Q2w1SFozSl9CczdrOWpB0gGrAUFVX3lxTE9vMzh2SzN3eTFVVGlyUFY0Z0tBNGtHd1Q3TGNIYVo1ME50dnY4a3ZaWkVQeVVNZUZ4S1o2Q3hMd1BTdmlSZDY1bTMwVk1TVUlhaWU3Umx4RkFLc01lZ3VYTS04NFFTbko3Q0NmaThzWlNVdkdMbk1IZmtKWFI0a2h6RVlGT2Jld0pidG1OVVlKZFNRMHg3RmcwOVJadWRobE8zRTRNODdQU3M1WQ?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (Rediff Money)",
-      "summary": "HDFC Bank to Issue 1.6-1.8 Million New Credit Cards Rediff Money",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-introducing-india-s-first-entertainment-led-cr",
-      "title": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard - The Blunt Times",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDZfRktTX3U3QmNfRTM5Y09nV2tkdXdxRlhEbGdPNWJLRnRDRmhFbWRKa0pnTlotbWN0LWNZWXppRGI1Vy03OFk2ZkJxenFkZXUwakZpYTJZUS1VbjFLeW1vMG1VS1VGY2xMQ0R1SG5Id3NrU0E3YzFidTcySFhXWWE0X1dtYkI3NU1fYjdxb1JybmtmZ3RsdWpxX0VubUozUVNIWm1QYVpvVUlUUDNYaGJBWk5fWlJDWm96bE9LMzYxdlpJY1J4RWNpNA?oc=5",
-      "published": "2026-12-10",
-      "sourceTitle": "Google News India (The Blunt Times)",
-      "summary": "Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard The Blunt Times",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
+      "bankSlug": "federal"
     }
   ],
   "upcomingDiscovered": [
@@ -278,11 +276,11 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-25"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-24T06:43:31.830Z",
+    "checkedAt": "2026-12-25T06:57:58.982Z",
     "sampleChecked": 20,
     "reachable": 20
   }
