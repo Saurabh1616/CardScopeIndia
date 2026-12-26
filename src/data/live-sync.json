@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-25T06:57:58.982Z",
-  "dataDate": "25 Dec 2026",
+  "lastSyncedAt": "2026-12-26T06:39:20.061Z",
+  "dataDate": "26 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -43,13 +43,14 @@
       "bankSlug": "sbi-card"
     },
     {
-      "id": "google-news-india-rupay-credit-cards-link-to-upi-for-merchant-qr",
-      "title": "RuPay Credit Cards Link to UPI for Merchant QR Payments - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMk5WMEJ1bGEzLThKbkNKRy1PWml6a3ptWWNWemY2SExoMjJhRjJGOTdiTmJycHdBbXNleTN3dV9XZTZiWUdfSzB4Q3F6REJJLVNCbDJfWE1Sdk9XOFVncGZ6dU5VMXlpQy10cjF0a3E2SVJQNVd4TUJ3YWVpcTlHai1RU1M?oc=5",
+      "id": "google-news-india-sbi-card-and-google-pay-launch-co-branded-cred",
+      "title": "SBI Card and Google Pay Launch Co-Branded Credit Card with Rewards and UPI Integration - LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BdWgzY3JRRmt5VDJ1aV9tcTF5a3E5UTJKZnAtN1ZscUJadUtUbjR6NHE2eUJPZEN5LVVPQ2RQek9aamo2dlVjUmc0S2JUMV9HWXVfeElwYkdJRUNBLWdsSE5hVE16aFVOck9jeHE4TlNVdFdHajY0bFRGcw?oc=5",
       "published": "2026-12-23",
-      "sourceTitle": "Google News India (JournalArta)",
-      "summary": "RuPay Credit Cards Link to UPI for Merchant QR Payments JournalArta",
-      "impact": "neutral"
+      "sourceTitle": "Google News India (LiveChennai)",
+      "summary": "SBI Card and Google Pay Launch Co-Branded Credit Card with Rewards and UPI Integration LiveChennai",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
     },
     {
       "id": "cardinsider-pnb-credit-card-christmas-spending-offer-2026-earn-u",
@@ -128,6 +129,15 @@
     },
     {
       "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
+      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18 - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlBqeVlMRjVIeW5aYmJOOXI0cTQ3QWZXaHhObVlQaHdhZXR5NUdEV3BOZjdNNHRaWEVjNDgyQkF5ckpVWmtkU2VibjhsR09QbGN4OHJWUXR0aGZzaDl6LTdGNzVrTEdtWklSNlhPVUxyYTBpa21GMW02enR6TE9oY3prNjJMbFBxcy01a0h1cGxhYmMtQ0I2TW1QNVRUc3pnU1AxN0V2U2MtV1A4S1pXQ0VoMDdsZw?oc=5",
+      "published": "2026-12-17",
+      "sourceTitle": "Google News India (LinkedIn)",
+      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18 LinkedIn",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
       "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnpvM1FIbThpczBUUXFWcUFPd0VIQTh0QktsU1l6dHhQNjRJMmtDZU84aWdOdlZkZi1ZNUtxZ1F2YWlYTWI3OWE4MW9mN25QQXhYSU5GNzZZbWZ6SDc5dXp5clRESjhWVTcxbWF2ZXg1eWZwVm1yOExVWC1raEZZVzdKWC1WTGxrNzRfVHIxU1hWZ0hzUWVNU2tvM2RfbkVyM29BUXRRam1uUGxPcERfQWMtNnlKalVILXFCa09XeVFVal9MckxYajg4ZG5rZ9IB0wFBVV95cUxOVjhOSm5zd0xWRnVnc1RlSXNrU0N6U1RValJuR3gwc3BxeG8zX0lXRHdGWlBmTkc5aUl6Y3kwcWRrZVRsZklLZDB5UnZSUlBKVGRhSzZzMnpQZF8tc1EtYVlabVpsSEcxYXhVWFFVaGw5RHJEX1lMeGJVSGVadk1udEwwc2EwdkdkQV9YakhHZ3ctZ19ibFJDR2dJN1BvMmdwTEwxZnJpSTlzbVBkd2hESm4taG91QUFfMHJuQUV6SGpzeWtjLXdDeUk3ZXVrSEw0NXJv?oc=5",
       "published": "2026-12-17",
@@ -193,15 +203,6 @@
       "summary": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card t...",
       "impact": "neutral",
       "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-best-fuel-credit-card-in-india-2026-rewards-fe",
-      "title": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings - Univest",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wS3RSSW5jNEhhUmxXLXlWLW5FVGZWUVVEbk01LS1ROG15SF9GTVYzUFRKSmlzMzAybjEyUm5tZTQtbHBFMmx4Q0oxY00xQkhnSm1xZGNlWU5kRDUzQmRrdzhsQmZKaXU1?oc=5",
-      "published": "2026-12-15",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings Univest",
-      "impact": "neutral"
     },
     {
       "id": "google-news-india-india-credit-card-payment-market-size-share-gr",
@@ -276,11 +277,11 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-26"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-25T06:57:58.982Z",
+    "checkedAt": "2026-12-26T06:39:20.061Z",
     "sampleChecked": 20,
     "reachable": 20
   }
