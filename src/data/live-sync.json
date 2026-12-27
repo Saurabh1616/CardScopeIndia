@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-26T06:39:20.061Z",
-  "dataDate": "26 Dec 2026",
+  "lastSyncedAt": "2026-12-27T06:34:03.427Z",
+  "dataDate": "27 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -18,10 +18,20 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 13
+      "itemsFound": 12
     }
   ],
   "feedUpdates": [
+    {
+      "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
+      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+      "published": "2026-12-25",
+      "sourceTitle": "Google News India (https://safariindia.com/)",
+      "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
+    },
     {
       "id": "cardinsider-indusind-bank-launches-cashin-and-cashin-plus-credit",
       "title": "IndusInd Bank Launches Cashin and Cashin Plus Credit Cards With Up to 5% Cashback and UPI Benefits",
@@ -31,16 +41,6 @@
       "summary": "IndusInd Bank has introduced two new RuPay credit cards, the IndusInd Bank Cashin Credit Card and IndusInd Bank Cashin Plus Credit Card, targeting customers looking for cashback on everyday spending. Both cards offer...",
       "impact": "neutral",
       "bankSlug": "indusind"
-    },
-    {
-      "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
-      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
-      "published": "2026-12-23",
-      "sourceTitle": "Google News India (https://safariindia.com/)",
-      "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
-      "impact": "positive",
-      "bankSlug": "sbi-card"
     },
     {
       "id": "google-news-india-sbi-card-and-google-pay-launch-co-branded-cred",
@@ -243,15 +243,6 @@
       "impact": "neutral"
     },
     {
-      "id": "google-news-india-iob-plans-subsidiary-for-credit-card-business-",
-      "title": "IOB plans subsidiary for credit card business; to raise Rs 5,000 crore in mid-Jan - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdm5yRGs0YUhRcVpwTXZoZ2FXMVlsdXE3Ym5tanRtSFFJdEJ3WldOd0gtTkxvUlFnRGdHaWZVSW5hbVNORnZhT3l0LWlMTDNjNEQzNkdXQnlaNU1kSTlheDF1NmhvZ3d6RG9wZGVTREpGVkRjNklyR3FVZGM5bGRQbEJUVTRvRDJsUXF5cjRWMzM5U2pabTNhcEZNVWdQUDBrZlBNeEhaNnRmd1lMQVdLMkI3UnBWb002UDNoTlp0cVVWWExTQ2U3dDFseFBuRWR2RkhkcnY3RWVpS25NUERZTGpSZDV3cE9oTkHSAe8BQVVfeXFMTWNlVzBKRUt1dnRycjdhdHhmTVg5YkNZRE9fOV9UTktZLTRfcmk1cWs4NFQyTkFKVDFYYVFGdXI0TkN5WkxTRDN6by1sbTAxU2Z3X25TNkxhc2RUWTZmdUViWWtYbmphdzd3RGU2TEdGZVZ2WXFhV1d1RDVra3dCdUc4UlRJRnVGYmtTNnVDQ3cxTVZ2VFpCc2JUR3lRVGZJZHhXcFdfR1hTbXRfeE5uWGdDd3BWYU5DYVZrY3A5bFFsRTBjaG1EbVBRek9GNTdzRlJUX3ZhdVU4VThwS21hYjdpU21uSFM0WUlCUU5hMW8?oc=5",
-      "published": "2026-12-12",
-      "sourceTitle": "Google News India (The Times of India)",
-      "summary": "IOB plans subsidiary for credit card business; to raise Rs 5,000 crore in mid-Jan The Times of India",
-      "impact": "neutral"
-    },
-    {
       "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
       "title": "Federal Bank to Acquire Standard Chartered’s Select Credit Card Customers in India",
       "url": "https://www.cardexpert.in/federal-bank-to-buy-part-of-stan-chart-india-credit-cards/",
@@ -260,6 +251,16 @@
       "summary": "Federal Bank said on 30th April 2026 that its board has approved a plan to buy a select portfolio of retail credit cards from Standard Chartered Bank’s India unit. The financial terms have not been shared, and Federal...",
       "impact": "neutral",
       "bankSlug": "federal"
+    },
+    {
+      "id": "cardexpert-best-bobcard-credit-cards-in-india",
+      "title": "Best BOBCard Credit Cards in India",
+      "url": "https://www.cardexpert.in/best-bob-credit-cards-india/",
+      "published": "2026-04-27",
+      "sourceTitle": "CardExpert",
+      "summary": "BOBCARD, the credit card arm of Bank of Baroda, is the 2nd largest public sector bank in credit card issuance and the 8th largest among all banks in India, as of writing this article. BOBCARD is aspiring to break into...",
+      "impact": "neutral",
+      "bankSlug": "bob"
     }
   ],
   "upcomingDiscovered": [
@@ -268,7 +269,7 @@
       "name": "Air India and SBI Card to Launch Co-Branded Credit Card",
       "bankSlug": "sbi-card",
       "status": "Reported",
-      "announced": "2026-12-23",
+      "announced": "2026-12-25",
       "expectedLaunch": "Launch timeline not yet confirmed",
       "confirmedFeatures": [],
       "expectedFeatures": [
@@ -277,11 +278,11 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-26T06:39:20.061Z",
+    "checkedAt": "2026-12-27T06:34:03.427Z",
     "sampleChecked": 20,
     "reachable": 20
   }
