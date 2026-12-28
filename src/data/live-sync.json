@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-27T06:34:03.427Z",
-  "dataDate": "27 Dec 2026",
+  "lastSyncedAt": "2026-12-28T07:23:59.617Z",
+  "dataDate": "28 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -17,20 +17,20 @@
     {
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "itemsFound": 12
+      "ok": false,
+      "itemsFound": 0
     }
   ],
   "feedUpdates": [
     {
-      "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
-      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
-      "published": "2026-12-25",
-      "sourceTitle": "Google News India (https://safariindia.com/)",
-      "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
+      "id": "cardinsider-indusind-bank-kiwi-credit-card-launched-earn-up-to-1",
+      "title": "IndusInd Bank Kiwi Credit Card Launched – Earn Up to 1.5% Cashback on UPI Payments",
+      "url": "https://cardinsider.com/blog/indusind-bank-kiwi-credit-card-upi-cashback/",
+      "published": "2026-12-28",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank has entered into a partnership with Kiwi to launch the new IndusInd Bank Kiwi Co-branded Credit Card, becoming the fourth card issuer in India to partner with Kiwi. Before IndusInd Bank, Kiwi had partner...",
       "impact": "positive",
-      "bankSlug": "sbi-card"
+      "bankSlug": "indusind"
     },
     {
       "id": "cardinsider-indusind-bank-launches-cashin-and-cashin-plus-credit",
@@ -41,16 +41,6 @@
       "summary": "IndusInd Bank has introduced two new RuPay credit cards, the IndusInd Bank Cashin Credit Card and IndusInd Bank Cashin Plus Credit Card, targeting customers looking for cashback on everyday spending. Both cards offer...",
       "impact": "neutral",
       "bankSlug": "indusind"
-    },
-    {
-      "id": "google-news-india-sbi-card-and-google-pay-launch-co-branded-cred",
-      "title": "SBI Card and Google Pay Launch Co-Branded Credit Card with Rewards and UPI Integration - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BdWgzY3JRRmt5VDJ1aV9tcTF5a3E5UTJKZnAtN1ZscUJadUtUbjR6NHE2eUJPZEN5LVVPQ2RQek9aamo2dlVjUmc0S2JUMV9HWXVfeElwYkdJRUNBLWdsSE5hVE16aFVOck9jeHE4TlNVdFdHajY0bFRGcw?oc=5",
-      "published": "2026-12-23",
-      "sourceTitle": "Google News India (LiveChennai)",
-      "summary": "SBI Card and Google Pay Launch Co-Branded Credit Card with Rewards and UPI Integration LiveChennai",
-      "impact": "positive",
-      "bankSlug": "sbi-card"
     },
     {
       "id": "cardinsider-pnb-credit-card-christmas-spending-offer-2026-earn-u",
@@ -72,15 +62,6 @@
       "bankSlug": "federal"
     },
     {
-      "id": "google-news-india-best-lifetime-free-credit-cards-in-india-money",
-      "title": "Best Lifetime Free Credit Cards in India - Moneyexcel",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NGplVnl0WHNuOEtIc2RjSzl2WWJlWDNBbTExUkxpSVRpU0xkQnVKMnh4b3hOejF0ME0xNlhia01zZHI3c21TX3NsMkhNSUJCbjRBdEw5QnI3OTFWWW1RT3lnUDVEbGlWbHVLeFJHbUNNQQ?oc=5",
-      "published": "2026-12-22",
-      "sourceTitle": "Google News India (Moneyexcel)",
-      "summary": "Best Lifetime Free Credit Cards in India Moneyexcel",
-      "impact": "positive"
-    },
-    {
       "id": "cardinsider-win-iphone-18-pro-max-apple-watch-12-airpods-5-apple",
       "title": "Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards",
       "url": "https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/",
@@ -98,61 +79,6 @@
       "sourceTitle": "CardInsider",
       "summary": "While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked. JCB periodically rolls out some interesting and rewarding offers for its cardholders,...",
       "impact": "positive"
-    },
-    {
-      "id": "google-news-india-rupay-credit-cards-in-india-how-to-apply-link-",
-      "title": "RuPay Credit Cards in India: How to Apply, Link to UPI and Choose the Right Card - Lokmat Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUkE3R2thbGRuZmI1aXhvZUV1bk91cWtneTk1bHd3OUFEWDB5VHUyY3g4cmYwSkNSUmlnUWIwaUF2UGNrYURIVE55MGZCNFh4bm1KejkzazlEQ1FRbHRHc2t4bFp2aXlxV2JhdU1takxOSUtObVdBbFgyVkFETFF1Z3lObWFhd1FId1lRWUc5NFdSVnZnTzVGOUk5R0R5UFJOZmdGNE4wUEtpd1NMXzZxcktKZUI5N0N1eG9oZE95Z0tTWknSAcgBQVVfeXFMTWY2SndKb2FvRjdxUk85MkY5SUpRQjM4X3Z1UkpEUmNwNDhwV0FwN2lnLVRJN2t1US1rSU50enRGaTV6cFpPUjRTcTZfbjNUOGZRQWxZMVBiSlpTUFlzcklXbHZfSFJFd2pQLXVjWkY1WGxyU0dzb2dHMlU4YUdGR05oelUtVFdNcS10cGpXWDZLcVJOanpVenA2cnJteV95RzByNUxhQ1FYU1UzNWxmcjJ0TjF3OFdEVEVfaEtBSVN6VmZZenpCeGQ?oc=5",
-      "published": "2026-12-21",
-      "sourceTitle": "Google News India (Lokmat Times)",
-      "summary": "RuPay Credit Cards in India: How to Apply, Link to UPI and Choose the Right Card Lokmat Times",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-sbi-card-and-eternal-launch-co-branded-credit-",
-      "title": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAweDJoWWpLbDhLMkt0TTRYRlRLYmFlVXZOX0dPLWpjeVRJTWtHN0dtZmc0Wm4xMFlGYkJDWnFiMjZlZERVUEJLRk1rb0ZLN1k4MXFtQ3hZY2JBZmdidlQtM01iVE96OFYzMjFDeVJ4bldiRW9GWm92a1Zn?oc=5",
-      "published": "2026-12-19",
-      "sourceTitle": "Google News India (LiveChennai)",
-      "summary": "SBI Card and Eternal Launch Co-Branded Credit Card with Discounts and Cashback LiveChennai",
-      "impact": "positive",
-      "bankSlug": "sbi-card"
-    },
-    {
-      "id": "google-news-india-rupay-credit-card-launching-in-december-elets-",
-      "title": "RuPay credit card launching in December - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3SXZPbkVueFRSRXlfQnV1Q21OZTJtWkU1MlJwM0t2ZzZoV005cHhKelp3OFVmN2VzOFZzOC1EZjRHWTFZdnhLQVFvVzJRNE9PSGQtMUVzcHF3bmZfSnpaOWsxbVpZM3JvVHF6VUR1SFVxYmxGYTFRXw?oc=5",
-      "published": "2026-12-18",
-      "sourceTitle": "Google News India (Elets BFSI)",
-      "summary": "RuPay credit card launching in December Elets BFSI",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
-      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18 - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlBqeVlMRjVIeW5aYmJOOXI0cTQ3QWZXaHhObVlQaHdhZXR5NUdEV3BOZjdNNHRaWEVjNDgyQkF5ckpVWmtkU2VibjhsR09QbGN4OHJWUXR0aGZzaDl6LTdGNzVrTEdtWklSNlhPVUxyYTBpa21GMW02enR6TE9oY3prNjJMbFBxcy01a0h1cGxhYmMtQ0I2TW1QNVRUc3pnU1AxN0V2U2MtV1A4S1pXQ0VoMDdsZw?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (LinkedIn)",
-      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18 LinkedIn",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
-      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnpvM1FIbThpczBUUXFWcUFPd0VIQTh0QktsU1l6dHhQNjRJMmtDZU84aWdOdlZkZi1ZNUtxZ1F2YWlYTWI3OWE4MW9mN25QQXhYSU5GNzZZbWZ6SDc5dXp5clRESjhWVTcxbWF2ZXg1eWZwVm1yOExVWC1raEZZVzdKWC1WTGxrNzRfVHIxU1hWZ0hzUWVNU2tvM2RfbkVyM29BUXRRam1uUGxPcERfQWMtNnlKalVILXFCa09XeVFVal9MckxYajg4ZG5rZ9IB0wFBVV95cUxOVjhOSm5zd0xWRnVnc1RlSXNrU0N6U1RValJuR3gwc3BxeG8zX0lXRHdGWlBmTkc5aUl6Y3kwcWRrZVRsZklLZDB5UnZSUlBKVGRhSzZzMnpQZF8tc1EtYVlabVpsSEcxYXhVWFFVaGw5RHJEX1lMeGJVSGVadk1udEwwc2EwdkdkQV9YakhHZ3ctZ19ibFJDR2dJN1BvMmdwTEwxZnJpSTlzbVBkd2hESm4taG91QUFfMHJuQUV6SGpzeWtjLXdDeUk3ZXVrSEw0NXJv?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (CNBC TV18)",
-      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 CNBC TV18",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-best-credit-cards-in-india-how-to-pick-the-rig",
-      "title": "Best Credit Cards In India: How To Pick The Right Card For Your Spending - Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGMtRWttMExHWUx1aWlBRHU4NzE2YkNodXM3aEdhckJBdDA4ckVUWVpXclRzM0lnaDI3a09DV0IyNllraU9sSUJTeGZfVXdHTUxfcDFRTVVJTi0wOFFaZk56Qjd5TUNxMHlQQ3ZpSkZZS1BuckR6Q0c1aXV5dWNvU2Z0OURhV3A5U3pHZjB3ZERwaTVieDFhVXZNcWFqXzRENnJrMjZoVWhtTmhnU0dzb3NJX2VrNVHSAbwBQVVfeXFMT3dpRXNLOGFiQ0w1VEJVN0lrcXM3cm1EMTVUN3NWWmdNQUJ1aEs2bHFlRTF0RGlmYnYxc0F1YnJCUUF2UVVmYmVfZFJqWmxZdTVpTFF4M2RyVUhBNHZwOEMybV9zMHMtSjNnQWN1SVk1ZzQwRTFDM0YtQzFkT2xDeW9CM0RWaGFSaGIteVdaYVhxQ0VzUWZ5bzd6Rk10U2NCQVY0V291SW9mMzVRZ05EMnF5MXN3LUs0QmIzOHM?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (Free Press Journal)",
-      "summary": "Best Credit Cards In India: How To Pick The Right Card For Your Spending Free Press Journal",
-      "impact": "neutral"
     },
     {
       "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
@@ -175,26 +101,6 @@
       "bankSlug": "axis"
     },
     {
-      "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
-      "title": "Amex Credit Card India: Cards, Fees, Eligibility and Payment - Univest",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0dYUkpCTzVvSVpEYjVNMFotTmJpcUFPbzE5V2xfdWI3emU5YVNqU0Z1RTVqZmlEYXloeGlEVVZFbUJoUEdjbzJEV3lGX3V6cVdnSmM3LXNyX1R5ZDRzRk1kOVJkd0xZR2RYb05hOFZPQQ?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "Amex Credit Card India: Cards, Fees, Eligibility and Payment Univest",
-      "impact": "neutral",
-      "bankSlug": "amex"
-    },
-    {
-      "id": "google-news-india-hsbc-credit-card-india-types-fees-apply-and-bi",
-      "title": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment - Univest",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDRhM1VtT2lWdzQ4Y1QzMWlXeU9QSWkxMk5DWUxLZDVrYkVZSHFhOEMxSnZRMmpaYkp1bjNYOURtTVBKR1cwbGJnYVZvcHB0VHFiQndqdFE1Q0VhbV9ic3FnZ3AzTy01Vkg3LUplUXdhNmJGdlRtMFpMZXYzUFZDMlN5RQ?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment Univest",
-      "impact": "neutral",
-      "bankSlug": "hsbc"
-    },
-    {
       "id": "cardinsider-hdfc-bank-smartbuy-credit-card-offers",
       "title": "HDFC Bank SmartBuy Credit Card Offers",
       "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
@@ -203,15 +109,6 @@
       "summary": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card t...",
       "impact": "neutral",
       "bankSlug": "hdfc"
-    },
-    {
-      "id": "google-news-india-india-credit-card-payment-market-size-share-gr",
-      "title": "India Credit Card Payment Market Size, Share & Growth 2035 - IMARC Group",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TWDJ3VjF2OFZwU3VBb2dUck9QRWRTcURRQ0w3RVVIQUdFaDZaYnN1LThPdnlpUVVJbWhzQ2Y3aGozNnJBSGxyckNaaDR6Q1o2WGpVUWF0NUtNSzZITDRLQjhYMDc1MzJQeThJ?oc=5",
-      "published": "2026-12-15",
-      "sourceTitle": "Google News India (IMARC Group)",
-      "summary": "India Credit Card Payment Market Size, Share & Growth 2035 IMARC Group",
-      "impact": "neutral"
     },
     {
       "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
@@ -234,15 +131,6 @@
       "bankSlug": "indusind"
     },
     {
-      "id": "cardinsider-get-free-esims-with-visa-and-mastercard-credit-cards",
-      "title": "Get Free eSIMs with Visa and Mastercard Credit Cards for Your Next International Trip",
-      "url": "https://cardinsider.com/blog/free-esims-visa-mastercard-credit-cards-international-travel/",
-      "published": "2026-12-14",
-      "sourceTitle": "CardInsider",
-      "summary": "Those who frequently travel abroad know how quickly international roaming charges, global data packs, and other connectivity costs can add up. Because of this, many travelers prefer using reliable and affordable eSIM...",
-      "impact": "neutral"
-    },
-    {
       "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
       "title": "Federal Bank to Acquire Standard Chartered’s Select Credit Card Customers in India",
       "url": "https://www.cardexpert.in/federal-bank-to-buy-part-of-stan-chart-india-credit-cards/",
@@ -263,26 +151,9 @@
       "bankSlug": "bob"
     }
   ],
-  "upcomingDiscovered": [
-    {
-      "slug": "live-air-india-and-sbi-card-to-launch-co-branded-credit-card",
-      "name": "Air India and SBI Card to Launch Co-Branded Credit Card",
-      "bankSlug": "sbi-card",
-      "status": "Reported",
-      "announced": "2026-12-25",
-      "expectedLaunch": "Launch timeline not yet confirmed",
-      "confirmedFeatures": [],
-      "expectedFeatures": [
-        "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
-      ],
-      "sourceTitle": "Google News India (https://safariindia.com/)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
-      "sourceTier": 3,
-      "lastVerified": "2026-12-27"
-    }
-  ],
+  "upcomingDiscovered": [],
   "linkHealth": {
-    "checkedAt": "2026-12-27T06:34:03.427Z",
+    "checkedAt": "2026-12-28T07:23:59.617Z",
     "sampleChecked": 20,
     "reachable": 20
   }
