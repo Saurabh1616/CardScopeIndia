@@ -1,12 +1,12 @@
 {
-  "lastSyncedAt": "2026-12-29T07:40:19.391Z",
-  "dataDate": "29 Dec 2026",
+  "lastSyncedAt": "2026-12-30T07:16:36.241Z",
+  "dataDate": "30 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
       "url": "https://cardinsider.com/feed/",
       "ok": true,
-      "itemsFound": 0
+      "itemsFound": 11
     },
     {
       "name": "CardExpert",
@@ -17,103 +17,117 @@
     {
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "itemsFound": 10
+      "ok": false,
+      "itemsFound": 0
     }
   ],
   "feedUpdates": [
     {
-      "id": "google-news-india-upcoming-changes-from-january-to-december-2027",
-      "title": "Upcoming Changes From January To December 2027: Financial Calendar, Budget, ITR Deadlines, Credit Card Fees And RBI Rules For Taxpayers And Salaried Employees - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNRUlDMGZBRzR4eWlGcEFrZWg5LTlob2ZTVnhjUWNsbi1GSXM3SVBHekhGUngzRy1kaDZHVDNhUmdwbGQwQ1BadHJqR2E0TW0yakVqNEVMR2NBNW9DTmtCclF6V0I1R0xuRDBnUVRaejZCUUlrWnVBS2dDN1libW9qa0NFcl9IcE5paHRZeDZkcHpGYjhZbmJfeWZnS29ab0pYd0lIT0VmTVZxcm1nY29RTGQ3Q0R2Q2NaeDEzLXpjeFphREpDNEgwV3EzYmZiWmNIdHhjQTQteGIyb0Zua0RrMmFGc3ZrRGFYeFVlSU1lWUQzUUdacGliaVFqd3NVeVViLUh6c1lfdkk5VFREa0JvSHFKNXhfT01rTTRCYVVLVzdKV2xRNWl0Qm1rSkFGM1M3bTBkaFVKONIBvgJBVV95cUxNS1dnSE5XRGtqRWZDalBWQU9HWVJ2ekJ4Tm9wUTg1WE5UUlhsWGtmMjBFbzF0bU1RRml6Wi1aTnA2cGx0X1pmZk1yY2hISEdPVEtVOWVITHM4UXZXaWxvYmN5MnhHODk0XzlrRXNpQ21YejNPSHU4dmZsWmhzVFlfWkQ2Sk82Wjc3QU85UTZVS2haNXREMXZiSFNtT3NiX05pc2tCcnZRSU8wMzl1aXVvNFlKbzVKZHhnWWpJMk14cEU5NGVVTVAxMUxUUVdjdTRxVWM2U0FNeEsxOXBuVDZBTjJpNFBNUjd6U0pRVkg5bzFhTzVhbUU3M011ZFZ0TmlCU2pjLU1TN09lR3hDczV1RDBFV2EyN09fNmxYNXFEMkYydlFMZUtsM01IdmJodDVKNmFCcWcxNzZjUEotTVE?oc=5",
-      "published": "2026-12-29",
-      "sourceTitle": "Google News India (Jagran Josh)",
-      "summary": "Upcoming Changes From January To December 2027: Financial Calendar, Budget, ITR Deadlines, Credit Card Fees And RBI Rules For Taxpayers And Salaried Employees Jagran Josh",
+      "id": "cardinsider-korea-visa-applicants-holding-select-premium-credit-",
+      "title": "Korea Visa Applicants Holding Select Premium Credit Cards Can Skip ITR and Bank Statements From January 2027",
+      "url": "https://cardinsider.com/blog/korea-visa-premium-credit-card-itr-bank-statements-waiver/",
+      "published": "2026-12-28",
+      "sourceTitle": "CardInsider",
+      "summary": "Applicants applying for a short-term visa to South Korea may soon have fewer financial documents to submit if they hold certain premium credit cards. According to an important notice dated 24 December 2026, holders of...",
       "impact": "neutral"
     },
     {
-      "id": "google-news-india-credit-card-where-rupay-fits-in-india-s-digita",
-      "title": "Credit Card: Where RuPay Fits in India’s Digital Payment Ecosystem - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTVubm1FRHdrVU4wZWVXb1VnWnFydW04S3Z3cHlfWWRXeEtLYjZKZ1NSbHlTRmtJMnMxMVo0YklIWFpRX1BMeUlRUFRjTmgyaTNJSWNMSmRORDV5Qy0wcVZTUVltV0tJXzNWQjBRWTNsVXFaVTJmVlZiUWVJaGI5QjMxUjNzeHJKU1lERl93WkUwaW1fZnFIMWlyQ2FMc282bXNJYUxPTDZCd2ZyVzVsWnVlOG81Sk0?oc=5",
-      "published": "2026-12-23",
-      "sourceTitle": "Google News India (Livemint)",
-      "summary": "Credit Card: Where RuPay Fits in India’s Digital Payment Ecosystem Livemint",
-      "impact": "neutral"
+      "id": "cardinsider-indusind-bank-kiwi-credit-card-launched-earn-up-to-1",
+      "title": "IndusInd Bank Kiwi Credit Card Launched – Earn Up to 1.5% Cashback on UPI Payments",
+      "url": "https://cardinsider.com/blog/indusind-bank-kiwi-credit-card-upi-cashback/",
+      "published": "2026-12-28",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank has entered into a partnership with Kiwi to launch the new IndusInd Bank Kiwi Co-branded Credit Card, becoming the fourth card issuer in India to partner with Kiwi. Before IndusInd Bank, Kiwi had partner...",
+      "impact": "positive",
+      "bankSlug": "indusind"
     },
     {
-      "id": "google-news-india-best-lifetime-free-credit-cards-in-india-money",
-      "title": "Best Lifetime Free Credit Cards in India - Moneyexcel",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NGplVnl0WHNuOEtIc2RjSzl2WWJlWDNBbTExUkxpSVRpU0xkQnVKMnh4b3hOejF0ME0xNlhia01zZHI3c21TX3NsMkhNSUJCbjRBdEw5QnI3OTFWWW1RT3lnUDVEbGlWbHVLeFJHbUNNQQ?oc=5",
+      "id": "cardinsider-indusind-bank-launches-cashin-and-cashin-plus-credit",
+      "title": "IndusInd Bank Launches Cashin and Cashin Plus Credit Cards With Up to 5% Cashback and UPI Benefits",
+      "url": "https://cardinsider.com/blog/indusind-bank-cashin-cashin-plus-credit-cards/",
+      "published": "2026-12-24",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank has introduced two new RuPay credit cards, the IndusInd Bank Cashin Credit Card and IndusInd Bank Cashin Plus Credit Card, targeting customers looking for cashback on everyday spending. Both cards offer...",
+      "impact": "neutral",
+      "bankSlug": "indusind"
+    },
+    {
+      "id": "cardinsider-pnb-credit-card-christmas-spending-offer-2026-earn-u",
+      "title": "PNB Credit Card Christmas Spending Offer 2026 – Earn Up to 3,000 Bonus Reward Points",
+      "url": "https://cardinsider.com/blog/pnb-credit-card-christmas-offer-earn-bonus-reward-points/",
       "published": "2026-12-22",
-      "sourceTitle": "Google News India (Moneyexcel)",
-      "summary": "Best Lifetime Free Credit Cards in India Moneyexcel",
+      "sourceTitle": "CardInsider",
+      "summary": "Punjab National Bank (PNB) has rolled out a limited-period Christmas offer for its credit cardholders, allowing them to earn bonus Reward Points on eligible spending between December 19 and December 31, 2026. Under th...",
       "impact": "positive"
     },
     {
-      "id": "google-news-india-rupay-credit-card-launching-in-december-elets-",
-      "title": "RuPay credit card launching in December - Elets BFSI",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3SXZPbkVueFRSRXlfQnV1Q21OZTJtWkU1MlJwM0t2ZzZoV005cHhKelp3OFVmN2VzOFZzOC1EZjRHWTFZdnhLQVFvVzJRNE9PSGQtMUVzcHF3bmZfSnpaOWsxbVpZM3JvVHF6VUR1SFVxYmxGYTFRXw?oc=5",
-      "published": "2026-12-18",
-      "sourceTitle": "Google News India (Elets BFSI)",
-      "summary": "RuPay credit card launching in December Elets BFSI",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
-      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnpvM1FIbThpczBUUXFWcUFPd0VIQTh0QktsU1l6dHhQNjRJMmtDZU84aWdOdlZkZi1ZNUtxZ1F2YWlYTWI3OWE4MW9mN25QQXhYSU5GNzZZbWZ6SDc5dXp5clRESjhWVTcxbWF2ZXg1eWZwVm1yOExVWC1raEZZVzdKWC1WTGxrNzRfVHIxU1hWZ0hzUWVNU2tvM2RfbkVyM29BUXRRam1uUGxPcERfQWMtNnlKalVILXFCa09XeVFVal9MckxYajg4ZG5rZ9IB0wFBVV95cUxOVjhOSm5zd0xWRnVnc1RlSXNrU0N6U1RValJuR3gwc3BxeG8zX0lXRHdGWlBmTkc5aUl6Y3kwcWRrZVRsZklLZDB5UnZSUlBKVGRhSzZzMnpQZF8tc1EtYVlabVpsSEcxYXhVWFFVaGw5RHJEX1lMeGJVSGVadk1udEwwc2EwdkdkQV9YakhHZ3ctZ19ibFJDR2dJN1BvMmdwTEwxZnJpSTlzbVBkd2hESm4taG91QUFfMHJuQUV6SGpzeWtjLXdDeUk3ZXVrSEw0NXJv?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (CNBC TV18)",
-      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 CNBC TV18",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-how-to-close-sbi-credit-card-online-and-offlin",
-      "title": "How to Close SBI Credit Card Online and Offline in Easy Steps - Airtel",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0pyN1l4S2Z0TFh0QkRWN2JiYjVPd3YyMjJWRllpM29HSm5tWi1pX1FsM3JtMHlWR2VrLXBQSTB4LWNONXBpbndScERFXy1hTHphSG9MNGJBRWlvc3VsaWZRb0VUVXh6Rmg4M2x3dG9pckR1bTJidkJIS1ZHaFAxZi1rbGsyMFlhcDM1T2dn?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (Airtel)",
-      "summary": "How to Close SBI Credit Card Online and Offline in Easy Steps Airtel",
+      "id": "cardinsider-earn-10x-reward-points-on-daily-spends-of-10-000-wit",
+      "title": "Earn 10X Reward Points on Daily Spends of ₹10,000 with Federal Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/federal-bank-credit-card-10x-reward-points-offer/",
+      "published": "2026-12-22",
+      "sourceTitle": "CardInsider",
+      "summary": "Federal Bank has rolled out a limited-period 10X Reward Points campaign for select credit cardholders, allowing them to earn accelerated rewards on eligible purchases made between December 21 and December 31, 2026. Un...",
       "impact": "neutral",
-      "bankSlug": "sbi-card"
+      "bankSlug": "federal"
     },
     {
-      "id": "google-news-india-amex-credit-card-india-cards-fees-eligibility-",
-      "title": "Amex Credit Card India: Cards, Fees, Eligibility and Payment - Univest",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0dYUkpCTzVvSVpEYjVNMFotTmJpcUFPbzE5V2xfdWI3emU5YVNqU0Z1RTVqZmlEYXloeGlEVVZFbUJoUEdjbzJEV3lGX3V6cVdnSmM3LXNyX1R5ZDRzRk1kOVJkd0xZR2RYb05hOFZPQQ?oc=5",
+      "id": "cardinsider-win-iphone-18-pro-max-apple-watch-12-airpods-5-apple",
+      "title": "Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/",
+      "published": "2026-12-21",
+      "sourceTitle": "CardInsider",
+      "summary": "As the festive season kicks in, so do the spend-based offers from banks and credit card issuers. Whether it’s Diwali, Christmas or New Year, issuers often roll out exciting campaigns to encourage higher spending by re...",
+      "impact": "neutral",
+      "bankSlug": "icici"
+    },
+    {
+      "id": "cardinsider-get-50-off-uae-tourist-visas-and-30-off-dubai-attrac",
+      "title": "Get 50% Off UAE Tourist Visas and 30% Off Dubai Attractions with JCB Cards",
+      "url": "https://cardinsider.com/blog/jcb-uae-visa-dubai-attraction-offers/",
+      "published": "2026-12-21",
+      "sourceTitle": "CardInsider",
+      "summary": "While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked. JCB periodically rolls out some interesting and rewarding offers for its cardholders,...",
+      "impact": "positive"
+    },
+    {
+      "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
+      "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
       "published": "2026-12-16",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "Amex Credit Card India: Cards, Fees, Eligibility and Payment Univest",
+      "sourceTitle": "CardInsider",
+      "summary": "IndusInd Bank is offering 50% cashback on forex markup fees charged on international transactions made using its credit cards. The campaign is valid from December 7, 2026, to January 31, 2027, and is available to sele...",
+      "impact": "neutral",
+      "bankSlug": "indusind"
+    },
+    {
+      "id": "cardinsider-earn-up-to-250-edge-reward-points-with-axis-bank-cre",
+      "title": "Earn Up to 250 EDGE Reward Points With Axis Bank Credit Card Bill Payment Offer",
+      "url": "https://cardinsider.com/blog/axis-bank-credit-card-bill-payment-offer/",
+      "published": "2026-12-16",
+      "sourceTitle": "CardInsider",
+      "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments. Whether it’s your electricity bill, water bill or gas booking, these are expenses we all h...",
+      "impact": "neutral",
+      "bankSlug": "axis"
+    },
+    {
+      "id": "cardinsider-hdfc-bank-smartbuy-credit-card-offers",
+      "title": "HDFC Bank SmartBuy Credit Card Offers",
+      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
+      "published": "2026-12-15",
+      "sourceTitle": "CardInsider",
+      "summary": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card t...",
+      "impact": "neutral",
+      "bankSlug": "hdfc"
+    },
+    {
+      "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
+      "title": "Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards",
+      "url": "https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/",
+      "published": "2026-12-14",
+      "sourceTitle": "CardInsider",
+      "summary": "For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India. This is an excellent offer for anyone planning to fly with Air India. One of the key highlights of...",
       "impact": "neutral",
       "bankSlug": "amex"
-    },
-    {
-      "id": "google-news-india-hsbc-credit-card-india-types-fees-apply-and-bi",
-      "title": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment - Univest",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDRhM1VtT2lWdzQ4Y1QzMWlXeU9QSWkxMk5DWUxLZDVrYkVZSHFhOEMxSnZRMmpaYkp1bjNYOURtTVBKR1cwbGJnYVZvcHB0VHFiQndqdFE1Q0VhbV9ic3FnZ3AzTy01Vkg3LUplUXdhNmJGdlRtMFpMZXYzUFZDMlN5RQ?oc=5",
-      "published": "2026-12-16",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment Univest",
-      "impact": "neutral",
-      "bankSlug": "hsbc"
-    },
-    {
-      "id": "google-news-india-best-fuel-credit-card-in-india-2026-rewards-fe",
-      "title": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings - Univest",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wS3RSSW5jNEhhUmxXLXlWLW5FVGZWUVVEbk01LS1ROG15SF9GTVYzUFRKSmlzMzAybjEyUm5tZTQtbHBFMmx4Q0oxY00xQkhnSm1xZGNlWU5kRDUzQmRrdzhsQmZKaXU1?oc=5",
-      "published": "2026-12-15",
-      "sourceTitle": "Google News India (Univest)",
-      "summary": "Best Fuel Credit Card in India 2026: Rewards, Fees and Savings Univest",
-      "impact": "neutral"
-    },
-    {
-      "id": "google-news-india-india-credit-card-payment-market-size-share-gr",
-      "title": "India Credit Card Payment Market Size, Share & Growth 2035 - IMARC Group",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TWDJ3VjF2OFZwU3VBb2dUck9QRWRTcURRQ0w3RVVIQUdFaDZaYnN1LThPdnlpUVVJbWhzQ2Y3aGozNnJBSGxyckNaaDR6Q1o2WGpVUWF0NUtNSzZITDRLQjhYMDc1MzJQeThJ?oc=5",
-      "published": "2026-12-15",
-      "sourceTitle": "Google News India (IMARC Group)",
-      "summary": "India Credit Card Payment Market Size, Share & Growth 2035 IMARC Group",
-      "impact": "neutral"
     },
     {
       "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
@@ -138,8 +152,8 @@
   ],
   "upcomingDiscovered": [],
   "linkHealth": {
-    "checkedAt": "2026-12-29T07:40:19.391Z",
+    "checkedAt": "2026-12-30T07:16:36.241Z",
     "sampleChecked": 20,
-    "reachable": 17
+    "reachable": 20
   }
 }
