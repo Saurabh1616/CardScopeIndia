@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-30T07:16:36.241Z",
-  "dataDate": "30 Dec 2026",
+  "lastSyncedAt": "2026-12-31T07:21:10.156Z",
+  "dataDate": "31 Dec 2026",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -17,11 +17,87 @@
     {
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": false,
-      "itemsFound": 0
+      "ok": true,
+      "itemsFound": 9
     }
   ],
   "feedUpdates": [
+    {
+      "id": "cardinsider-yes-bank-credit-cards-to-charge-a-1-fee-on-internati",
+      "title": "YES BANK Credit Cards to Charge a 1% Fee on International Refunds From February 2027",
+      "url": "https://cardinsider.com/blog/yes-bank-credit-card-international-refund-charges/",
+      "published": "2026-12-30",
+      "sourceTitle": "CardInsider",
+      "summary": "YES BANK has announced changes to the charges applicable to international refund transactions made on its credit cards. As per an email communication sent to cardholders on December 29, 2026, the bank will introduce a...",
+      "impact": "neutral",
+      "bankSlug": "yes"
+    },
+    {
+      "id": "cardinsider-free-flipkart-e-gift-vouchers-on-online-spends-in-fo",
+      "title": "FREE Flipkart E-Gift Vouchers on Online Spends in Foreign Currency with SBI Credit Cards",
+      "url": "https://cardinsider.com/blog/exclusive-e-gift-vouchers-on-online-spends-in-foreign-currency-with-sbi-credit-cards/",
+      "published": "2026-12-30",
+      "sourceTitle": "CardInsider",
+      "summary": "SBI Card is one of India’s leading credit card issuers, offering a wide range of cards to cater to different customer segments. Its cardholders enjoy access to several exclusive offers, rewards and privileges througho...",
+      "impact": "neutral",
+      "bankSlug": "sbi-card"
+    },
+    {
+      "id": "google-news-india-air-india-and-sbi-card-to-launch-co-branded-cr",
+      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+      "published": "2026-12-30",
+      "sourceTitle": "Google News India (https://safariindia.com/)",
+      "summary": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/",
+      "impact": "positive",
+      "bankSlug": "sbi-card"
+    },
+    {
+      "id": "google-news-india-south-korea-eases-visa-rules-for-indians-holdi",
+      "title": "South Korea Eases Visa Rules for Indians Holding Three Premium Credit Cards from January 2027 - IndianEagle",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHVVMm9PbXlGbHRnRWlSRjI2ZUtLVHFhNEJwU2JxS3VtNUhqbFhETUJDT3VLN1I1eURrcnM4RTYwbmM1MUstUTNMbjVxYVpXOTM4SW1SaTBLUlFkTHJFT2poUklzRjExUWhxX1lFZUkwUnN2T1NWYjRtTXFmTGpIUGNiTVhTbTRrd0c1WFFWUHZuLTAxSXF0TFdSWmxZdw?oc=5",
+      "published": "2026-12-30",
+      "sourceTitle": "Google News India (IndianEagle)",
+      "summary": "South Korea Eases Visa Rules for Indians Holding Three Premium Credit Cards from January 2027 IndianEagle",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-india-financial-changes-from-january-2027-7-ke",
+      "title": "India Financial Changes From January 2027:7 Key Banking, Credit Card and Tax Rules You Should Know - Dainik Jagran MP CG",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYm84clZQZ05SQTJiUmEteEdBTHpoZWkxSFlKX3lqQ2ZoczZjNUVvaHZ3VjRpWW53ZTlUWDhWdlBhTnQ1YkNseU5rUTRFa2NVXzRPZUlIeEdiMGVqQkVvNDdpT20xUGZRTlB3aUJLc2ZuZ1RadW5ISExZZWYzSGl2YUdZOUpnRzR2VE9rNDN6VngxT0FZNmozTlJuYXhfS1I3UHBaTW1SLVVjTk43S0x6eDd5SC10VUFlS0tN?oc=5",
+      "published": "2026-12-30",
+      "sourceTitle": "Google News India (Dainik Jagran MP CG)",
+      "summary": "India Financial Changes From January 2027:7 Key Banking, Credit Card and Tax Rules You Should Know Dainik Jagran MP CG",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-upcoming-changes-from-january-to-december-2027",
+      "title": "Upcoming Changes From January To December 2027: Financial Calendar, Budget, ITR Deadlines, Credit Card Fees And RBI Rules For Taxpayers And Salaried Employees - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNRUlDMGZBRzR4eWlGcEFrZWg5LTlob2ZTVnhjUWNsbi1GSXM3SVBHekhGUngzRy1kaDZHVDNhUmdwbGQwQ1BadHJqR2E0TW0yakVqNEVMR2NBNW9DTmtCclF6V0I1R0xuRDBnUVRaejZCUUlrWnVBS2dDN1libW9qa0NFcl9IcE5paHRZeDZkcHpGYjhZbmJfeWZnS29ab0pYd0lIT0VmTVZxcm1nY29RTGQ3Q0R2Q2NaeDEzLXpjeFphREpDNEgwV3EzYmZiWmNIdHhjQTQteGIyb0Zua0RrMmFGc3ZrRGFYeFVlSU1lWUQzUUdacGliaVFqd3NVeVViLUh6c1lfdkk5VFREa0JvSHFKNXhfT01rTTRCYVVLVzdKV2xRNWl0Qm1rSkFGM1M3bTBkaFVKONIBvgJBVV95cUxNS1dnSE5XRGtqRWZDalBWQU9HWVJ2ekJ4Tm9wUTg1WE5UUlhsWGtmMjBFbzF0bU1RRml6Wi1aTnA2cGx0X1pmZk1yY2hISEdPVEtVOWVITHM4UXZXaWxvYmN5MnhHODk0XzlrRXNpQ21YejNPSHU4dmZsWmhzVFlfWkQ2Sk82Wjc3QU85UTZVS2haNXREMXZiSFNtT3NiX05pc2tCcnZRSU8wMzl1aXVvNFlKbzVKZHhnWWpJMk14cEU5NGVVTVAxMUxUUVdjdTRxVWM2U0FNeEsxOXBuVDZBTjJpNFBNUjd6U0pRVkg5bzFhTzVhbUU3M011ZFZ0TmlCU2pjLU1TN09lR3hDczV1RDBFV2EyN09fNmxYNXFEMkYydlFMZUtsM01IdmJodDVKNmFCcWcxNzZjUEotTVE?oc=5",
+      "published": "2026-12-29",
+      "sourceTitle": "Google News India (Jagran Josh)",
+      "summary": "Upcoming Changes From January To December 2027: Financial Calendar, Budget, ITR Deadlines, Credit Card Fees And RBI Rules For Taxpayers And Salaried Employees Jagran Josh",
+      "impact": "neutral"
+    },
+    {
+      "id": "google-news-india-hsbc-credit-card-india-types-fees-apply-and-bi",
+      "title": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment - Univest",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDRhM1VtT2lWdzQ4Y1QzMWlXeU9QSWkxMk5DWUxLZDVrYkVZSHFhOEMxSnZRMmpaYkp1bjNYOURtTVBKR1cwbGJnYVZvcHB0VHFiQndqdFE1Q0VhbV9ic3FnZ3AzTy01Vkg3LUplUXdhNmJGdlRtMFpMZXYzUFZDMlN5RQ?oc=5",
+      "published": "2026-12-29",
+      "sourceTitle": "Google News India (Univest)",
+      "summary": "HSBC Credit Card India: Types, Fees, Apply and Bill Payment Univest",
+      "impact": "neutral",
+      "bankSlug": "hsbc"
+    },
+    {
+      "id": "google-news-india-best-credit-cards-for-mobile-recharges-in-indi",
+      "title": "Best Credit Cards for Mobile Recharges in India (2027 Guide) - PaidFreeDroid",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanFtY0VtR0hpOEJCUWQzbGhrYjRUb2x6Rm9DVllGc3pGcGgzbXEySXY0aERtMTRWR2R2ZG1MdnQtSkVvbUV1VzhjSkI2Y281NmlNdi1SMmJBRWtMOXhIVWUxUG1yRldVZ05pc08wcXZjcWxqVmkwNDlqel8tWndMbDBCSFQ5eUdyRXdld0FJMk8xaXJMTlc2YXYxNFV0Y1l0UkQwb0E1U3NaQQ?oc=5",
+      "published": "2026-12-29",
+      "sourceTitle": "Google News India (PaidFreeDroid)",
+      "summary": "Best Credit Cards for Mobile Recharges in India (2027 Guide) PaidFreeDroid",
+      "impact": "neutral"
+    },
     {
       "id": "cardinsider-korea-visa-applicants-holding-select-premium-credit-",
       "title": "Korea Visa Applicants Holding Select Premium Credit Cards Can Skip ITR and Bank Statements From January 2027",
@@ -40,6 +116,15 @@
       "summary": "IndusInd Bank has entered into a partnership with Kiwi to launch the new IndusInd Bank Kiwi Co-branded Credit Card, becoming the fourth card issuer in India to partner with Kiwi. Before IndusInd Bank, Kiwi had partner...",
       "impact": "positive",
       "bankSlug": "indusind"
+    },
+    {
+      "id": "google-news-india-zee-business-credit-card-bill-cash-emi-minimum",
+      "title": "Zee Business. . पूरा Credit Card Bill भर दिया, फिर भी बैंक आपके पैसे काट सकता है! Cash निकालना, EMI और सिर्फ Minimum Amount भरना पड़ सकता है महंगा। ये 5 Charges जान लीजिए, वरना समय पर Bill भरने के बाद भी जेब ढीली हो सकती है। #creditcard #CreditCardCharges #PersonalFinance #RBI #ZeeBusiness - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxPWWYyOTBBZUFGYXhkWC1iZ2NybFlFMHFUUlRzYmJISWVBTEQ0QWs4UkVCN2pCYWI5RVpIQTQ4THBUd2JPZFVQYnM3Q2l2NkQ5RXFOdnAtZlIxVFd3OG82UDZRUFJGVHFNd3M5MWVWczFUUEI1QVp0TFJfTC1KRzZGMWo3V3JOcHZ4SjJ0bzB2eVJJV2F1NFEwT2pGbV9wUWN5dUhSYlR0cHdOdHU2c2hZWEtTaksyMFBwWGJpZXhtN0xYVk1NVXczMUQ1VEp6M3UtZkVVSy1yYktwX201UnZWQ0V6bXhHTUlXaXF3b0FlaHBqNjJ6RjR3MDJmTUdUbjRkRTRVY3J0RGw3QUVrOE13VVpXdU0wMnY2eTdacmptMjVjdkZLRF9BOHhSMXdseUxJaU96Y0xRY256cUVlQ2xJZmVoSEgwM0hXMHMxc0NvUlVUVXNpdTJXSlJ0dHZLMUZyMjRVdk80eFhtUFNWdkdVVXh2dXdkSWVRaFJ4Ul80T2xrZDFmeTdEa0ZiMV8tV1lTSmVfa0RSSFhVY0w3Q2lyQ0ZibWlrM3FtbHdiMld4RmZCQXp2Uk9YRVZrVklSdDFmQ18yUE1UTS1xWVhveEt2cVdDT0dxVlNVWjI5ZmtjTkRCdHI2dWpyUHdqd0VTcVFMNF9IQ1ZpaDhXbXhSU0RLRWdGY2lCYklXVU5uR3A0a3VYdjZlZHdHV3BlTlM3b3dLWExWTmRlVkpKZV9zQ2NGdmxRemxzMHdRMzlrZ3pvWU44Qll4X0RxWF9aNHhhd2pVRGlLcE5fcUwtVmp6aGlxSkFfVGZqeldmSVNjbXBObFJydnpQRExxUEVmYm05RS1Jdm5KLW5aSGpXQkltc2FJS215RTRtckk5cy05d0daV1BnYzdyLWQyY2w2V08?oc=5",
+      "published": "2026-12-27",
+      "sourceTitle": "Google News India (Facebook)",
+      "summary": "Zee Business. . पूरा Credit Card Bill भर दिया, फिर भी बैंक आपके पैसे काट सकता है! Cash निकालना, EMI और सिर्फ Minimum Amount भरना पड़ सकता है महंगा। ये 5 Charges जान लीजिए, वरना समय पर Bill भरने के बाद भी जेब ढीली हो स...",
+      "impact": "neutral"
     },
     {
       "id": "cardinsider-indusind-bank-launches-cashin-and-cashin-plus-credit",
@@ -71,6 +156,15 @@
       "bankSlug": "federal"
     },
     {
+      "id": "google-news-india-best-lifetime-free-credit-cards-in-india-money",
+      "title": "Best Lifetime Free Credit Cards in India - Moneyexcel",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NGplVnl0WHNuOEtIc2RjSzl2WWJlWDNBbTExUkxpSVRpU0xkQnVKMnh4b3hOejF0ME0xNlhia01zZHI3c21TX3NsMkhNSUJCbjRBdEw5QnI3OTFWWW1RT3lnUDVEbGlWbHVLeFJHbUNNQQ?oc=5",
+      "published": "2026-12-22",
+      "sourceTitle": "Google News India (Moneyexcel)",
+      "summary": "Best Lifetime Free Credit Cards in India Moneyexcel",
+      "impact": "positive"
+    },
+    {
       "id": "cardinsider-win-iphone-18-pro-max-apple-watch-12-airpods-5-apple",
       "title": "Win iPhone 18 Pro Max, Apple Watch 12, AirPods 5 & Apple Vouchers with ICICI Bank Credit Cards",
       "url": "https://cardinsider.com/blog/icici-bank-credit-card-top-spender-offer/",
@@ -88,6 +182,15 @@
       "sourceTitle": "CardInsider",
       "summary": "While we may not come across the JCB network as frequently when discussing credit cards, it is certainly not one to be overlooked. JCB periodically rolls out some interesting and rewarding offers for its cardholders,...",
       "impact": "positive"
+    },
+    {
+      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
+      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnpvM1FIbThpczBUUXFWcUFPd0VIQTh0QktsU1l6dHhQNjRJMmtDZU84aWdOdlZkZi1ZNUtxZ1F2YWlYTWI3OWE4MW9mN25QQXhYSU5GNzZZbWZ6SDc5dXp5clRESjhWVTcxbWF2ZXg1eWZwVm1yOExVWC1raEZZVzdKWC1WTGxrNzRfVHIxU1hWZ0hzUWVNU2tvM2RfbkVyM29BUXRRam1uUGxPcERfQWMtNnlKalVILXFCa09XeVFVal9MckxYajg4ZG5rZ9IB0wFBVV95cUxOVjhOSm5zd0xWRnVnc1RlSXNrU0N6U1RValJuR3gwc3BxeG8zX0lXRHdGWlBmTkc5aUl6Y3kwcWRrZVRsZklLZDB5UnZSUlBKVGRhSzZzMnpQZF8tc1EtYVlabVpsSEcxYXhVWFFVaGw5RHJEX1lMeGJVSGVadk1udEwwc2EwdkdkQV9YakhHZ3ctZ19ibFJDR2dJN1BvMmdwTEwxZnJpSTlzbVBkd2hESm4taG91QUFfMHJuQUV6SGpzeWtjLXdDeUk3ZXVrSEw0NXJv?oc=5",
+      "published": "2026-12-17",
+      "sourceTitle": "Google News India (CNBC TV18)",
+      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 CNBC TV18",
+      "impact": "neutral"
     },
     {
       "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
@@ -110,26 +213,6 @@
       "bankSlug": "axis"
     },
     {
-      "id": "cardinsider-hdfc-bank-smartbuy-credit-card-offers",
-      "title": "HDFC Bank SmartBuy Credit Card Offers",
-      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
-      "published": "2026-12-15",
-      "sourceTitle": "CardInsider",
-      "summary": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card t...",
-      "impact": "neutral",
-      "bankSlug": "hdfc"
-    },
-    {
-      "id": "cardinsider-up-to-10-000-off-on-air-india-flight-bookings-with-a",
-      "title": "Up to ₹10,000 Off on Air India Flight Bookings With American Express Credit Cards",
-      "url": "https://cardinsider.com/blog/discount-air-india-american-express-credit-cards/",
-      "published": "2026-12-14",
-      "sourceTitle": "CardInsider",
-      "summary": "For a limited time, American Express Credit Cardholders can enjoy up to ₹10,000 off on flight bookings with Air India. This is an excellent offer for anyone planning to fly with Air India. One of the key highlights of...",
-      "impact": "neutral",
-      "bankSlug": "amex"
-    },
-    {
       "id": "cardexpert-federal-bank-to-acquire-standard-chartered-s-select-c",
       "title": "Federal Bank to Acquire Standard Chartered’s Select Credit Card Customers in India",
       "url": "https://www.cardexpert.in/federal-bank-to-buy-part-of-stan-chart-india-credit-cards/",
@@ -150,9 +233,26 @@
       "bankSlug": "bob"
     }
   ],
-  "upcomingDiscovered": [],
+  "upcomingDiscovered": [
+    {
+      "slug": "live-air-india-and-sbi-card-to-launch-co-branded-credit-card",
+      "name": "Air India and SBI Card to Launch Co-Branded Credit Card",
+      "bankSlug": "sbi-card",
+      "status": "Reported",
+      "announced": "2026-12-30",
+      "expectedLaunch": "Launch timeline not yet confirmed",
+      "confirmedFeatures": [],
+      "expectedFeatures": [
+        "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
+      ],
+      "sourceTitle": "Google News India (https://safariindia.com/)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+      "sourceTier": 3,
+      "lastVerified": "2026-12-31"
+    }
+  ],
   "linkHealth": {
-    "checkedAt": "2026-12-30T07:16:36.241Z",
+    "checkedAt": "2026-12-31T07:21:10.156Z",
     "sampleChecked": 20,
     "reachable": 20
   }
