@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-31T07:21:10.156Z",
-  "dataDate": "31 Dec 2026",
+  "lastSyncedAt": "2027-01-01T07:38:52.127Z",
+  "dataDate": "1 Jan 2027",
   "sourcesChecked": [
     {
       "name": "CardInsider",
@@ -18,7 +18,7 @@
       "name": "Google News India",
       "url": "https://news.google.com/rss/search?q=credit+card+devaluation+OR+launch+OR+fees+India+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
-      "itemsFound": 9
+      "itemsFound": 8
     }
   ],
   "feedUpdates": [
@@ -91,11 +91,11 @@
     },
     {
       "id": "google-news-india-best-credit-cards-for-mobile-recharges-in-indi",
-      "title": "Best Credit Cards for Mobile Recharges in India (2027 Guide) - PaidFreeDroid",
+      "title": "Best Credit Cards for Mobile Recharges in India (2027): 5% to 16.67% Cashback, Caps & Gift Card Rules - PaidFreeDroid",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanFtY0VtR0hpOEJCUWQzbGhrYjRUb2x6Rm9DVllGc3pGcGgzbXEySXY0aERtMTRWR2R2ZG1MdnQtSkVvbUV1VzhjSkI2Y281NmlNdi1SMmJBRWtMOXhIVWUxUG1yRldVZ05pc08wcXZjcWxqVmkwNDlqel8tWndMbDBCSFQ5eUdyRXdld0FJMk8xaXJMTlc2YXYxNFV0Y1l0UkQwb0E1U3NaQQ?oc=5",
       "published": "2026-12-29",
       "sourceTitle": "Google News India (PaidFreeDroid)",
-      "summary": "Best Credit Cards for Mobile Recharges in India (2027 Guide) PaidFreeDroid",
+      "summary": "Best Credit Cards for Mobile Recharges in India (2027): 5% to 16.67% Cashback, Caps & Gift Card Rules PaidFreeDroid",
       "impact": "neutral"
     },
     {
@@ -184,15 +184,6 @@
       "impact": "positive"
     },
     {
-      "id": "google-news-india-upi-alerts-rbi-rules-credit-card-updates-and-i",
-      "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnpvM1FIbThpczBUUXFWcUFPd0VIQTh0QktsU1l6dHhQNjRJMmtDZU84aWdOdlZkZi1ZNUtxZ1F2YWlYTWI3OWE4MW9mN25QQXhYSU5GNzZZbWZ6SDc5dXp5clRESjhWVTcxbWF2ZXg1eWZwVm1yOExVWC1raEZZVzdKWC1WTGxrNzRfVHIxU1hWZ0hzUWVNU2tvM2RfbkVyM29BUXRRam1uUGxPcERfQWMtNnlKalVILXFCa09XeVFVal9MckxYajg4ZG5rZ9IB0wFBVV95cUxOVjhOSm5zd0xWRnVnc1RlSXNrU0N6U1RValJuR3gwc3BxeG8zX0lXRHdGWlBmTkc5aUl6Y3kwcWRrZVRsZklLZDB5UnZSUlBKVGRhSzZzMnpQZF8tc1EtYVlabVpsSEcxYXhVWFFVaGw5RHJEX1lMeGJVSGVadk1udEwwc2EwdkdkQV9YakhHZ3ctZ19ibFJDR2dJN1BvMmdwTEwxZnJpSTlzbVBkd2hESm4taG91QUFfMHJuQUV6SGpzeWtjLXdDeUk3ZXVrSEw0NXJv?oc=5",
-      "published": "2026-12-17",
-      "sourceTitle": "Google News India (CNBC TV18)",
-      "summary": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 CNBC TV18",
-      "impact": "neutral"
-    },
-    {
       "id": "cardinsider-50-cashback-on-forex-markup-fees-for-indusind-bank-c",
       "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
       "url": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
@@ -248,12 +239,12 @@
       "sourceTitle": "Google News India (https://safariindia.com/)",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "sourceTier": 3,
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     }
   ],
   "linkHealth": {
-    "checkedAt": "2026-12-31T07:21:10.156Z",
+    "checkedAt": "2027-01-01T07:38:52.127Z",
     "sampleChecked": 20,
-    "reachable": 20
+    "reachable": 17
   }
 }
